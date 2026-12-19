@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MK Shadow Optimizer v6.4 — تطوير Mk Sizaro</title>
+  <meta name="description" content="MK Shadow Optimizer v6.4 لويندوز 10 و 11 من تطوير Mk Sizaro (MK442). تصوير ألعاب حتى 180 FPS و 4K بدون استهلاك كرت خارج اللعب، معرض لقطات سريع بضغط ديسكورد تحت 10MB، حماية تطبيقات مجمّعة من Task Manager، تخصيص عدّاد Alt+R، ومكسر مايك تجريبي." />
+  <meta name="theme-color" content="#0A0B0E" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0A0B0E;
+      --bg-elevated: #111318;
+      --bg-panel: #161920;
+      --bg-hover: #1C2029;
+      --border: rgba(255, 255, 255, 0.085);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #F3F4F6;
+      --text-secondary: #A1A8B6;
+      --text-muted: #6E7687;
+      --accent: #F3F4F6;
+      --accent-ink: #0A0B0E;
+      --green: #22C55E;
+      --green-soft: rgba(34, 197, 94, 0.12);
+      --green-border: rgba(34, 197, 94, 0.34);
+      --amber: #EAB308;
+      --amber-soft: rgba(234, 179, 8, 0.12);
+      --amber-border: rgba(234, 179, 8, 0.32);
+      --blue: #60A5FA;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 7px;
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --sans: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle architectural top grid — crisp, monochrome, zero neon blur */
+    .top-grid-bg {
+      background-image:
+        linear-gradient(to left, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      background-position: top center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(10, 11, 14, 0.94);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .brand img {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: #0F1116;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .ver-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 5px;
+      direction: ltr;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      text-decoration: none;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .nav-btn:hover { color: var(--text); background: rgba(255, 255, 255, 0.04); }
+    .nav-btn.active { color: var(--text); background: var(--bg-panel); border-color: var(--border); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .code-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .code-chip:hover { border-color: var(--border-strong); color: var(--text); }
+    .code-chip .mono { color: var(--text); font-weight: 600; }
+
+    .nav-dl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .nav-dl:hover { opacity: 0.88; }
+
+    /* Views */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4.6vw, 48px);
+      font-weight: 700;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 650px;
+      margin-bottom: 28px;
+      line-height: 1.78;
+    }
+
+    .cta-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-md);
+      background: var(--accent);
+      color: var(--accent-ink);
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover { background: #FFFFFF; transform: translateY(-1px); }
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-ghost:hover { background: var(--bg-hover); border-color: rgba(255, 255, 255, 0.28); }
+
+    .meta-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .meta-sep {
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: var(--text-muted);
+      opacity: 0.6;
+    }
+
+    /* Authentic Desktop App Interactive Window */
+    .app-frame-wrap {
+      margin-top: 38px;
+    }
+
+    .app-window {
+      background: #0E1015;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+    }
+
+    .win-titlebar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 14px;
+      background: #13161D;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .win-title-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .win-title-right img {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+    }
+
+    .win-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      direction: ltr;
+    }
+
+    .win-body {
+      display: grid;
+      grid-template-columns: 215px 1fr;
+      min-height: 350px;
+    }
+
+    .win-sidebar {
+      background: #101218;
+      border-left: 1px solid var(--border);
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .win-side-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .win-side-lbl {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 4px 8px 2px;
+    }
+
+    .win-nav-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 7px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      text-align: right;
+      cursor: pointer;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .win-nav-item:hover { background: rgba(255, 255, 255, 0.04); color: var(--text); }
+    .win-nav-item.active { background: var(--bg-panel); border-color: var(--border-strong); color: var(--text); font-weight: 600; }
+
+    .win-nav-static {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .beta-pill {
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--amber);
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      direction: ltr;
+    }
+
+    .win-main {
+      padding: 18px 20px;
+      background: #0C0E13;
+    }
+
+    .sim-pane { display: none; }
+    .sim-pane.active { display: block; }
+
+    .pane-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding-bottom: 11px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pane-head h3 { font-size: 15px; font-weight: 600; color: var(--text); }
+    .pane-head span { font-size: 12px; color: var(--text-muted); }
+
+    /* Interactive Pane 1: Smart Capture Advisor */
+    .advisor-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-right: 3px solid var(--green);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+
+    .advisor-score {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .advisor-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .sim-controls-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .sim-field label {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .sim-select {
+      width: 100%;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      outline: none;
+      cursor: pointer;
+    }
+
+    .sim-select:focus { border-color: rgba(255, 255, 255, 0.35); }
+
+    .sim-foot-note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .small-btn {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.14s ease;
+    }
+
+    .small-btn:hover { background: var(--bg-hover); }
+
+    /* Interactive Pane 2: Task Manager Suite Grouping */
+    .tm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+
+    .tm-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .tm-item:hover { border-color: var(--border-strong); }
+    .tm-item.is-on { border-color: var(--green-border); background: rgba(34, 197, 94, 0.06); }
+
+    .tm-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .tm-check {
+      width: 19px;
+      height: 19px;
+      border-radius: 5px;
+      border: 1.5px solid var(--border-strong);
+      background: #0D0F14;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: transparent;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .tm-item.is-on .tm-check {
+      background: var(--green);
+      border-color: var(--green);
+      color: #07130B;
+    }
+
+    .tm-name { font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tm-meta { font-size: 11px; color: var(--text-muted); }
+
+    .tm-state {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .tm-item.is-on .tm-state { color: var(--green); }
+
+    /* Interactive Pane 3: Alt+R HUD Customizer */
+    .hud-stage-box {
+      background: #08090C;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      min-height: 92px;
+    }
+
+    .live-hud-pill {
+      direction: ltr;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(12, 14, 20, 0.88);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
+    }
+
+    .hud-kv { display: inline-flex; align-items: baseline; gap: 4px; }
+    .hud-k { font-size: 10px; color: #8A93A5; font-weight: 500; }
+
+    .hud-controls {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .range-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 7px 10px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .range-wrap input[type="range"] {
+      flex: 1;
+      accent-color: #F3F4F6;
+      cursor: pointer;
+    }
+
+    .check-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Technical Specs Strip */
+    .specs-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .spec-cell {
+      padding: 22px 18px;
+      border-left: 1px solid var(--border);
+    }
+
+    .spec-cell:last-child { border-left: none; }
+
+    .spec-val {
+      font-family: var(--mono);
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--text);
+      direction: ltr;
+      margin-bottom: 3px;
+    }
+
+    .spec-lbl {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Editorial Sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 620px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Asymmetric Feature Modules */
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .module-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.16s ease;
+    }
+
+    .module-card:hover { border-color: var(--border-strong); }
+
+    .module-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .module-num {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .module-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--text);
+    }
+
+    .module-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .module-card p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .spec-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .spec-list li::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--text-muted);
+      margin-top: 9px;
+      flex-shrink: 0;
+    }
+
+    /* Optional BETA Feature Callout Strip */
+    .beta-strip {
+      margin-top: 16px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .beta-strip-text {
+      max-width: 720px;
+    }
+
+    .beta-strip-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .beta-strip h3 { font-size: 16px; font-weight: 700; color: var(--text); }
+    .beta-strip p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.72; }
+
+    /* Minimal Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--bg-elevated);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: #13161C;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    td:first-child { font-weight: 600; color: var(--text); }
+    td.col-old { color: var(--text-muted); }
+    td.col-mk { color: var(--text); font-weight: 500; }
+
+    /* Changelog Strip */
+    .changelog-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .release-row {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 18px;
+      padding: 18px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      align-items: start;
+    }
+
+    .release-tag {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      direction: ltr;
+      text-align: right;
+    }
+
+    .release-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .release-notes {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    /* Final Download & Footer */
+    .dl-band {
+      padding: 56px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dl-band h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .dl-band p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    footer {
+      padding: 28px 0 42px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.14s ease;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    /* Documentation / Guide View */
+    .guide-wrap {
+      padding: 40px 0 64px;
+    }
+
+    .guide-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .guide-head h1 { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+    .guide-head p { font-size: 14px; color: var(--text-secondary); }
+
+    .doc-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .doc-tab {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .doc-tab:hover { color: var(--text); border-color: var(--border-strong); }
+    .doc-tab.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+
+    .doc-panel { display: none; }
+    .doc-panel.active { display: block; }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-row {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 14px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      align-items: start;
+    }
+
+    .step-idx {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      margin-top: 2px;
+    }
+
+    .step-row h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .step-row p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.75; }
+
+    .kbd-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .kbd-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kbd-label { font-size: 13px; color: var(--text-secondary); }
+
+    kbd {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      border-bottom-width: 2px;
+      padding: 3px 8px;
+      border-radius: 5px;
+      direction: ltr;
+      white-space: nowrap;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .faq-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .faq-card h3 { font-size: 14.5px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+    .faq-card p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.72; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translate3d(-50%, 16px, 0);
+      background: #1A1D26;
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.2s ease;
+      z-index: 80;
+    }
+
+    .toast.show { opacity: 1; transform: translate3d(-50%, 0, 0); }
+
+    @media (max-width: 860px) {
+      .win-body, .modules-grid, .faq-grid, .release-row { grid-template-columns: 1fr; }
+      .win-sidebar { border-left: none; border-bottom: 1px solid var(--border); }
+      .specs-strip { grid-template-columns: repeat(2, 1fr); }
+      .spec-cell { border-bottom: 1px solid var(--border); }
+      .sim-controls-grid, .hud-controls, .tm-grid, .kbd-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 42px 0 36px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header>
+    <div class="nav-bar">
+      <a class="brand" onclick="openView('home')" href="#top">
+        <img src="data:image/png;base64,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" alt="MK Shadow" width="30" height="30" />
+        <span class="brand-title">MK Shadow</span>
+        <span class="ver-tag">v6.4</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل">
+        <button id="navHome" class="nav-btn active" onclick="openView('home')">الرئيسية</button>
+        <a class="nav-btn" href="#features" onclick="openView('home', false)">المميزات</a>
+        <a class="nav-btn" href="#changelog" onclick="openView('home', false)">سجل الإصدار</a>
+        <button id="navGuide" class="nav-btn" onclick="openView('guide')">الشرح والاختصارات</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="code-chip" onclick="copyCode()" title="نسخ كود الشوب">
+          <span>كود الشوب</span>
+          <span class="mono">MK442</span>
+        </button>
+        <a class="nav-dl"
+           href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+           onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.4)')">
+          تحميل
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== الصفحة الرئيسية ==================== -->
+  <main id="view-home" class="view active">
+
+    <section class="top-grid-bg" id="top">
+      <div class="container hero">
+        <div class="hero-inner">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>الإصدار 6.4 متاح الآن لويندوز 10 و 11</span>
+          </div>
+
+          <h1>
+            تصوير الألعاب وتخفيف النظام،<br />
+            <span>في أداة واحدة خفيفة ومستقرة.</span>
+          </h1>
+
+          <p class="hero-desc">
+            بديل عملي لـ NVIDIA App وبرامج التصوير الثقيلة. يعمل بصفر استهلاك لكرت الشاشة خارج اللعب،
+            مع معرض لقطات سريع يضغط المقاطع للديسكورد تحت 10MB، حماية تلقائية لملحقات ألعابك من Task Manager،
+            وتحكم كامل بالكيبورد ويد PS5.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn-primary"
+               href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (الإصدار v6.4)')">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>تحميل لنظام Windows</span>
+              <span class="mono" style="font-size:12px; opacity:0.75;">v6.4</span>
+            </a>
+
+            <button class="btn-ghost" onclick="openView('guide')">
+              <span>الشرح والاختصارات</span>
+            </button>
+
+            <a class="btn-ghost" href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases" target="_blank" rel="noopener">
+              <span>إصدارات GitHub</span>
+            </a>
+          </div>
+
+          <div class="meta-line">
+            <span>ملف EXE واحد</span>
+            <span class="meta-sep"></span>
+            <span>لا يحقن ملفات DLL في الألعاب</span>
+            <span class="meta-sep"></span>
+            <span>تحديث تلقائي مباشر</span>
+            <span class="meta-sep"></span>
+            <span>تطوير <strong style="color:var(--text);">Mk Sizaro</strong></span>
+          </div>
+        </div>
+
+        <!-- معاينة تفاعلية واقعية لواجهة التطبيق -->
+        <div class="app-frame-wrap">
+          <div class="app-window">
+            <div class="win-titlebar">
+              <div class="win-title-right">
+                <img src="data:image/png;base64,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" alt="" width="16" height="16" />
+                <span>MK Shadow Optimizer v6.4 — By Mk Sizaro (MK442)</span>
+              </div>
+              <div class="win-controls" aria-hidden="true">
+                <span>—</span>
+                <span>□</span>
+                <span>✕</span>
+              </div>
+            </div>
+
+            <div class="win-body">
+              <aside class="win-sidebar">
+                <div class="win-side-group">
+                  <div class="win-side-lbl">جرّب الواجهة</div>
+                  <button class="win-nav-item active" onclick="switchSim('capture', this)">
+                    <span>التصوير والمحلّل الذكي</span>
+                    <span class="mono" style="font-size:10.5px; color:var(--green);">98%</span>
+                  </button>
+                  <button class="win-nav-item" onclick="switchSim('protect', this)">
+                    <span>حماية الألعاب (Task Mgr)</span>
+                    <span class="mono" style="font-size:10.5px; color:var(--text-muted);">✓</span>
+                  </button>
+                  <button class="win-nav-item" onclick="switchSim('hud', this)">
+                    <span>تخصيص عدّاد Alt+R</span>
+                    <span class="mono" style="font-size:10.5px; color:var(--text-muted);">HUD</span>
+                  </button>
+                </div>
+
+                <div class="win-side-group" style="border-top:1px solid var(--border); padding-top:8px;">
+                  <div class="win-nav-static">
+                    <span>مكتبة الألعاب (Game Hub)</span>
+                    <span class="mono" style="font-size:10px;">Alt+G</span>
+                  </div>
+                  <div class="win-nav-static">
+                    <span>معرض الصور والمقاطع</span>
+                    <span class="mono" style="font-size:10px;">Alt+C</span>
+                  </div>
+                  <div class="win-nav-static">
+                    <span>مكسر المايك والساوندبورد</span>
+                    <span class="beta-pill">BETA</span>
+                  </div>
+                </div>
+              </aside>
+
+              <div class="win-main">
+                <!-- واجهة 1: المحلّل الذكي للتصوير -->
+                <div id="sim-capture" class="sim-pane active">
+                  <div class="pane-head">
+                    <h3>التصوير والمحلّل الذكي للتوافق</h3>
+                    <span>يحسب نسبة السلاسة على جهازك قبل التصوير</span>
+                  </div>
+
+                  <div id="advisorBox" class="advisor-box">
+                    <div>
+                      <div id="advisorScore" class="advisor-score">التقييم المتوقع: ممتاز ومستقر (98%)</div>
+                      <div id="advisorSub" class="advisor-sub">مناسب لجهاز RTX 2070 SUPER / شاشة 180Hz — تصوير سلس بدون ضغط على اللعبة.</div>
+                    </div>
+                    <button class="small-btn" onclick="autoTuneSim()">ضبط أفضل إعداد</button>
+                  </div>
+
+                  <div class="sim-controls-grid">
+                    <div class="sim-field">
+                      <label for="simRes">دقة الفيديو</label>
+                      <select id="simRes" class="sim-select" onchange="recalcAdvisor()">
+                        <option value="720">720p (خفيف جداً)</option>
+                        <option value="1080" selected>1080p (Full HD — موصى به)</option>
+                        <option value="1440">1440p (2K QHD)</option>
+                        <option value="2160">2160p (4K فائق)</option>
+                      </select>
+                    </div>
+                    <div class="sim-field">
+                      <label for="simFps">الفريمات (FPS)</label>
+                      <select id="simFps" class="sim-select" onchange="recalcAdvisor()">
+                        <option value="30">30 FPS</option>
+                        <option value="60" selected>60 FPS (موصى به)</option>
+                        <option value="120">120 FPS</option>
+                        <option value="180">180 FPS</option>
+                      </select>
+                    </div>
+                    <div class="sim-field">
+                      <label for="simDisp">شاشة التصوير</label>
+                      <select id="simDisp" class="sim-select" onchange="recalcAdvisor()">
+                        <option value="primary" selected>الشاشة الرئيسية فقط</option>
+                        <option value="all">جميع الشاشات معاً (3 شاشات)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="sim-foot-note">
+                    <span>المخزن الدائري يعمل داخل الألعاب فقط (0% كرت على سطح المكتب)</span>
+                    <span class="mono">D:\MK_Captures</span>
+                  </div>
+                </div>
+
+                <!-- واجهة 2: حماية التطبيقات وملحقاتها -->
+                <div id="sim-protect" class="sim-pane">
+                  <div class="pane-head">
+                    <h3>حماية الألعاب والتطبيقات من Task Manager</h3>
+                    <span>تحديد التطبيق يحمي كل ملحقاته وعملياته تلقائياً</span>
+                  </div>
+
+                  <div class="tm-grid">
+                    <div class="tm-item is-on" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">SteelSeries GG &amp; Sonar</div>
+                          <div class="tm-meta">4 عمليات ملحقة • 118 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">محمي بالكامل</span>
+                    </div>
+
+                    <div class="tm-item is-on" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">Roblox — روبلوكس</div>
+                          <div class="tm-meta">كل ملحقات اللعبة • 480 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">محمي بالكامل</span>
+                    </div>
+
+                    <div class="tm-item is-on" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">Discord — الديسكورد</div>
+                          <div class="tm-meta">3 عمليات ملحقة • 195 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">محمي بالكامل</span>
+                    </div>
+
+                    <div class="tm-item" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">Google Chrome</div>
+                          <div class="tm-meta">14 عملية متصفح • 1,140 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">قابل للإغلاق</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- واجهة 3: تخصيص عدّاد Alt+R -->
+                <div id="sim-hud" class="sim-pane">
+                  <div class="pane-head">
+                    <h3>تخصيص عدّاد الأداء (Alt + R)</h3>
+                    <span>شفافية حتى 0%، تكبير، تغيير اللون، وسحب بالماوس لأي مكان</span>
+                  </div>
+
+                  <div class="hud-stage-box">
+                    <div id="liveHudPill" class="live-hud-pill">
+                      <span class="hud-kv"><span class="hud-k">FPS</span><span id="hFps" style="color:#4ADE80;">240</span></span>
+                      <span class="hud-kv"><span class="hud-k">GPU</span><span id="hGpu" style="color:#60A5FA;">58%</span></span>
+                      <span class="hud-kv"><span class="hud-k">TEMP</span><span id="hTmp" style="color:#4ADE80;">61°C</span></span>
+                      <span class="hud-kv"><span class="hud-k">CPU</span><span id="hCpu" style="color:#C084FC;">34%</span></span>
+                      <span class="hud-kv"><span class="hud-k">PING</span><span id="hPng" style="color:#4ADE80;">24ms</span></span>
+                    </div>
+                  </div>
+
+                  <div class="hud-controls">
+                    <div class="range-wrap">
+                      <span>شفافية الخلفية</span>
+                      <input id="simHudOpacity" type="range" min="0" max="100" value="85" oninput="updateHudSim()" />
+                      <span id="simHudOpVal" class="mono">85%</span>
+                    </div>
+
+                    <label class="check-pill">
+                      <input id="simHudNumOnly" type="checkbox" onchange="updateHudSim()" />
+                      <span>الأرقام فقط (بدون مربع)</span>
+                    </label>
+
+                    <select id="simHudColor" class="sim-select" onchange="updateHudSim()">
+                      <option value="">لون الأرقام: تلقائي</option>
+                      <option value="#FFFFFF">أبيض ناصع</option>
+                      <option value="#4ADE80">أخضر</option>
+                      <option value="#60A5FA">سماوي</option>
+                      <option value="#FACC15">أصفر</option>
+                    </select>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط المواصفات الأساسية -->
+    <div class="container">
+      <div class="specs-strip">
+        <div class="spec-cell">
+          <div class="spec-val">0% GPU</div>
+          <div class="spec-lbl">المخزن يتوقف تلقائياً خارج الألعاب</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">24–180 FPS</div>
+          <div class="spec-lbl">دقة حتى 4K مع مزامنة صوت دقيقة</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">&lt; 10 MB</div>
+          <div class="spec-lbl">ضغط فوري لمقاطع الديسكورد</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">12 Hotkeys</div>
+          <div class="spec-lbl">كل اختصار قابل للتخصيص + يد PS5</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- المميزات الرئيسية -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 / المعمارية والمميزات</span>
+          <h2>مبني للأداء الفعلي بدون زحمة أو ثقل</h2>
+          <p>كل أداة داخل التطبيق لها وظيفة واضحة، وتعمل فقط عندما تحتاجها حتى لا تسحب من فريمات ألعابك.</p>
+        </div>
+
+        <div class="modules-grid">
+          <article class="module-card">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 7l-7 5 7 5V7z" />
+                    <rect x="1" y="5" width="15" height="14" rx="2" />
+                  </svg>
+                </div>
+                <span class="module-num">01</span>
+              </div>
+              <h3>التصوير المرن والمخزن الدائري الذكي</h3>
+              <p>يستخدم ترميز كرت الشاشة (NVENC / AMF / QSV) بأولوية آمنة لا تجمّد الألعاب الثقيلة حتى في المقاطع الطويلة التي تتجاوز 30 دقيقة.</p>
+            </div>
+            <ul class="spec-list">
+              <li>اختيار شاشة التصوير: الشاشة الرئيسية فقط (يمنع جليتش 3 شاشات) أو جميع الشاشات معاً.</li>
+              <li>المحلّل الذكي يحسب نسبة التوافق على جهازك قبل التصوير مع زر ضبط تلقائي.</li>
+              <li>نقل حفظ المقاطع والملفات القديمة إلى أي قرص (D: / E: / G:) مع شريط مزامنة الصوت (ms).</li>
+            </ul>
+          </article>
+
+          <article class="module-card">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                  </svg>
+                </div>
+                <span class="module-num">02</span>
+              </div>
+              <h3>معرض اللقطات وضغط الديسكورد</h3>
+              <p>تصفّح صورك ومقاطعك مرتّبة تلقائياً حسب اسم كل لعبة، مع مشغّل مدمج سلس بدون تقطيع صوت عند التقديم والترجيع.</p>
+            </div>
+            <ul class="spec-list">
+              <li>قصّ سريع للمقاطع بدون فقدان جودة، وضغط مضمون أقل من 10MB يُنسخ تلقائياً للحافظة.</li>
+              <li>صور مصغّرة حقيقية حتى للمقاطع الضخمة (1GB–3GB+).</li>
+              <li>التحكم بسرعة التشغيل (0.5x إلى 2x)، تكرار تلقائي، التقاط إطار PNG، واستخراج صوت MP3.</li>
+            </ul>
+          </article>
+
+          <article class="module-card">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <polyline points="9 12 11 14 15 10" />
+                  </svg>
+                </div>
+                <span class="module-num">03</span>
+              </div>
+              <h3>تخفيف النظام وحماية الألعاب من Task Manager</h3>
+              <p>يُغلق عمليات الخلفية الثقيلة وتطبيق NVIDIA App بضغطة زر مع إبقاء النظام والألعاب والبرامج التي تحدّدها آمنة تماماً.</p>
+            </div>
+            <ul class="spec-list">
+              <li>تجميع ذكي للملحقات: تحديد Chrome أو SteelSeries أو Discord يحمي كل عملياته التابعة دفعة واحدة.</li>
+              <li>إقلاع سريع ثم هبوط تلقائي لـ BelowNormal وتفريغ ذاكرة الإقلاع (مع وضع الريشة 0% مؤثرات).</li>
+              <li>مركز زيادة الفريمات بأكثر من 20 تعديل آمن، إيقاف تحديثات ويندوز، منظّف Temp، ومؤقت إغلاق البيسي.</li>
+            </ul>
+          </article>
+
+          <article class="module-card">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="6" width="20" height="12" rx="6" />
+                    <path d="M7 12h4M9 10v4" />
+                    <circle cx="15.5" cy="11" r="0.8" fill="currentColor" />
+                    <circle cx="17.5" cy="13" r="0.8" fill="currentColor" />
+                  </svg>
+                </div>
+                <span class="module-num">04</span>
+              </div>
+              <h3>الأوفرلي، عدّاد Alt+R، ومكتبة Game Hub</h3>
+              <p>أوفرلي هادئ بصف أدوات واحد يفتح فوق اللعبة بـ <span class="mono">Alt+Z</span> أو زر الشير بيد PS5، مع دعم كامل للتنقل بالأسهم و <span class="mono">Enter</span>.</p>
+            </div>
+            <ul class="spec-list">
+              <li>تخصيص كامل لعدّاد Alt+R: شفافية 0% (أرقام فقط)، تكبير حتى 1.8x، ألوان، وسحب حر بالماوس.</li>
+              <li>مكتبة ألعاب MK Game Hub ببوسترات ألعابك وأصوات نظام PS5 وفحص تلقائي لـ Steam و Epic و Roblox.</li>
+              <li>12 اختصاراً قابلاً للتعديل بالكامل + الضغط التلقائي (F6) + نقطة تصويب + فاحص بنق.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- شريط ميزة مكسر المايك التجريبية الاختيارية -->
+        <div class="beta-strip">
+          <div class="beta-strip-text">
+            <div class="beta-strip-head">
+              <h3>مكسر المايك والساوندبورد (اختياري)</h3>
+              <span class="beta-pill">BETA</span>
+            </div>
+            <p>
+              ميزة اختيارية مخفية ومطفّأة افتراضياً حتى لا تستهلك أي موارد. عند تفعيلها من الإعدادات تمنحك 10 مؤثرات صوتية حية
+              (صدى، كهف، ثقيل، راديو، روبوت، فضائي، شبح، جليتش، وعالي) مع ساوندبورد لملفات <span class="mono">MP3/WAV</span>،
+              إطفاء سماع صوتك بنفسك، وربط مباشر بالديسكورد عبر تعريف <span class="mono">MK Shadow Virtual Mic</span>.
+            </p>
+          </div>
+          <button class="btn-ghost" onclick="openView('guide'); openDocTab('mixer', document.getElementById('tabBtnMixer'));">
+            طريقة ربطه بالديسكورد
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- مقارنة واضحة -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 / المقارنة العملية</span>
+          <h2>الفرق بين MK Shadow والبرامج المعتادة</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الجانب</th>
+                <th>برامج التصوير والتخفيف المعتادة</th>
+                <th>MK Shadow Optimizer v6.4</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>الاستهلاك خارج اللعب</td>
+                <td class="col-old">عمليات خلفية مستمرة تستهلك كرت الشاشة والرام</td>
+                <td class="col-mk">0% كرت شاشة على سطح المكتب مع هبوط تلقائي لـ BelowNormal</td>
+              </tr>
+              <tr>
+                <td>حماية البرامج عند التخفيف</td>
+                <td class="col-old">تغلق برامج السماعة أو الديسكورد أو تحتاج إضافة كل ملف يدوياً</td>
+                <td class="col-mk">تجميع تلقائي لكل ملحقات التطبيق (Chrome / Sonar / Discord) بصح واحد</td>
+              </tr>
+              <tr>
+                <td>مشاركة اللقطات في الديسكورد</td>
+                <td class="col-old">مقاطع ضخمة تحتاج برامج مونتاج أو مواقع ضغط خارجية</td>
+                <td class="col-mk">قصّ فوري وضغط مضمون تحت 10MB مع نسخ تلقائي للحافظة</td>
+              </tr>
+              <tr>
+                <td>التحديث وتنظيم الملفات</td>
+                <td class="col-old">تحديثات يدوية وملفات إعدادات مبعثرة</td>
+                <td class="col-mk">تحديث تلقائي مباشر من GitHub وملفات محفوظة داخل AppData فقط</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- سجل الإصدارات -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 / سجل التحديثات</span>
+          <h2>أحدث التعديلات في الإصدارات الأخيرة</h2>
+        </div>
+
+        <div class="changelog-list">
+          <div class="release-row">
+            <div>
+              <div class="release-tag">v6.4 Ultimate</div>
+              <div class="release-sub">الإصدار الحالي</div>
+            </div>
+            <div class="release-notes">
+              ترقية مكسر المايك (BETA) بنظام احتياطي من 4 طبقات للإدخال والإخراج (WASAPI / DirectSound / WinMM) لحل خطأ <span class="mono">0x8889000A</span>، إضافة زر «فك قفل الصوت» ومؤشر إشارة حي، إخفاء الميزة تلقائياً وهي مطفّأة، وتحديث هوية المطور إلى <strong>Mk Sizaro</strong>.
+            </div>
+          </div>
+
+          <div class="release-row">
+            <div>
+              <div class="release-tag">v6.0 – v6.2</div>
+              <div class="release-sub">تحديث رئيسي</div>
+            </div>
+            <div class="release-notes">
+              إعادة ترتيب القائمة الجانبية بالكامل، إصلاح التحديث التلقائي من GitHub بـ 3 طبقات، تخصيص كامل لعدّاد <span class="mono">Alt+R</span> (أرقام فقط، تكبير، تحريك حر بالماوس)، 12 اختصاراً قابلاً للتعديل، التحكم بالأسهم و <span class="mono">Enter</span>، وخطوة تثبيت/إعادة تثبيت محرك الفيديو داخل الشرح.
+            </div>
+          </div>
+
+          <div class="release-row">
+            <div>
+              <div class="release-tag">v5.3 – v5.5</div>
+              <div class="release-sub">استقرار وتصوير</div>
+            </div>
+            <div class="release-notes">
+              منع تعليق الألعاب الثقيلة والمقاطع الطويلة (+30 دقيقة)، حل جليتش تصوير الـ 3 شاشات مع خيار رسمي للشاشة الرئيسية أو الكل، تشغيل سلس لمعرض اللقطات بدون تقطيع صوت، المحلّل الذكي لنسبة التوافق، وتجميع ملحقات التطبيقات في الحماية.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- دعوة التحميل والفوتر -->
+    <div class="container">
+      <div class="dl-band">
+        <div>
+          <h2>حمّل MK Shadow Optimizer v6.4</h2>
+          <p>مجاني بالكامل لويندوز 10 و 11 — بدون حسابات أو إعلانات، مع تحديث تلقائي من GitHub.</p>
+        </div>
+        <div class="cta-row" style="margin-bottom:0;">
+          <a class="btn-primary"
+             href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+             onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.4)')">
+            <span>تحميل مباشر (.exe)</span>
+          </a>
+          <button class="btn-ghost" onclick="copyCode()">نسخ كود الشوب MK442</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://www.tiktok.com/@mk442.tv" target="_blank" rel="noopener">تيك توك</a>
+            <a href="https://www.youtube.com/@majd442" target="_blank" rel="noopener">يوتيوب</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================== صفحة الشرح والاختصارات ==================== -->
+  <main id="view-guide" class="view">
+    <div class="container guide-wrap">
+      <div class="guide-head">
+        <div>
+          <h1>الشرح والاختصارات — v6.4</h1>
+          <p>دليل التشغيل السريع، قائمة الاختصارات الكاملة، إعداد مكسر المايك للديسكورد، والأسئلة الشائعة.</p>
+        </div>
+        <button class="btn-ghost" onclick="openView('home')">العودة للرئيسية</button>
+      </div>
+
+      <div class="doc-tabs" role="tablist">
+        <button class="doc-tab active" onclick="openDocTab('setup', this)">التشغيل والإعداد</button>
+        <button class="doc-tab" onclick="openDocTab('hotkeys', this)">الاختصارات ويد PS5</button>
+        <button id="tabBtnMixer" class="doc-tab" onclick="openDocTab('mixer', this)">مكسر المايك (BETA)</button>
+        <button class="doc-tab" onclick="openDocTab('faq', this)">الأسئلة الشائعة</button>
+      </div>
+
+      <!-- تبويب 1: التشغيل -->
+      <div id="doc-setup" class="doc-panel active">
+        <div class="step-list">
+          <div class="step-row">
+            <div class="step-idx">1</div>
+            <div>
+              <h3>تنزيل وتشغيل الملف</h3>
+              <p>حمّل <span class="mono">MKOptimizerOverlay.exe</span> وشغّله من أي مجلد. التطبيق يحفظ إعداداته ومحرك <span class="mono">FFmpeg</span> في <span class="mono">AppData</span> ولا ينشئ ملفات على سطح المكتب. في حال ظهور نافذة Windows SmartScreen أول مرة، اضغط <strong>More info</strong> ثم <strong>Run anyway</strong>.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">2</div>
+            <div>
+              <h3>جولة الإعداد وتثبيت محرك الفيديو</h3>
+              <p>عند التشغيل الأول يمر معك التطبيق بجولة سريعة لتثبيت محرك الفيديو (أو حذف النسخة القديمة وتحميل أحدث نسخة)، إغلاق أوفرلي NVIDIA المتعارض، واختيار ألعابك المحمية بالصح الأخضر من Task Manager.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">3</div>
+            <div>
+              <h3>ضبط التصوير والقرص عبر المحلّل الذكي</h3>
+              <p>ادخل صفحة <strong>التصوير والصوت</strong>، اختر قرص الحفظ (<span class="mono">D:</span> أو <span class="mono">E:</span>)، واضغط <strong>ضبط أفضل إعداد لجهازي</strong> ليضبط الدقة والفريمات المناسبة لقطع جهازك مع إبقاء خيار «داخل الألعاب فقط» مفعّلاً.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">4</div>
+            <div>
+              <h3>التحديث التلقائي</h3>
+              <p>عند توفر أي إصدار جديد على GitHub يصلك إشعار داخل التطبيق ويمكنك التحديث بضغطة زر؛ كما يمكنك الفحص اليدوي بأي وقت من نافذة <strong>حساباتي والدعم والحقوق</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- تبويب 2: الاختصارات -->
+      <div id="doc-hotkeys" class="doc-panel">
+        <p style="font-size:13.5px; color:var(--text-secondary); margin-bottom:14px;">جميع اختصارات الكيبورد الافتراضية التالية قابلة للتغيير لأي زر تريده من <strong>الإعدادات ← اختصارات الأزرار</strong>:</p>
+        <div class="kbd-grid">
+          <div class="kbd-box"><span class="kbd-label">فتح وإغلاق الأوفرلي</span><kbd>F8 / Alt+Z</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">عدّاد الأداء والفريمات</span><kbd>Alt + R</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تبديل وضع الريشة</span><kbd>Alt + F</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تخفيف فوري للجهاز</span><kbd>Alt + B</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">لقطة شاشة فورية</span><kbd>F9</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">بدء / إيقاف التسجيل</span><kbd>F10</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">حفظ آخر لقطة لعب</span><kbd>F11</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">كتم المايك بالمقاطع</span><kbd>Alt + M</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">الضغط التلقائي</span><kbd>F6</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">مكتبة الألعاب Hub</span><kbd>Alt + G</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">معرض اللقطات</span><kbd>Alt + C</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">مكسر المايك (BETA)</span><kbd>Alt + V</kbd></div>
+        </div>
+
+        <p style="font-size:13.5px; color:var(--text-secondary); margin-bottom:14px;">التحكم بيد البلايستيشن 5 (<span class="mono">DualSense / DualShock 4</span>) والتنقل بالكيبورد:</p>
+        <div class="kbd-grid">
+          <div class="kbd-box"><span class="kbd-label">فتح شريط PS5</span><kbd>Create / Share</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">التنقّل واللف المستمر</span><kbd>◀ ▶ ▲ ▼</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تأكيد / رجوع</span><kbd>✕ / ◯</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">ترجيع وتقديم الفيديو</span><kbd>L2 / R2</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">ملء الشاشة بالمعرض</span><kbd>Options</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تنقل النوافذ بالكيبورد</span><kbd>Arrows / Enter</kbd></div>
+        </div>
+      </div>
+
+      <!-- تبويب 3: مكسر المايك -->
+      <div id="doc-mixer" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row">
+            <div class="step-idx">1</div>
+            <div>
+              <h3>تفعيل الميزة من الإعدادات</h3>
+              <p>الميزة مخفية افتراضياً للحفاظ على خفّة التطبيق. افتح <strong>الإعدادات ← المظهر والأداء</strong> وفعّل خيار <strong>تفعيل مكسر المايك والساوندبورد [BETA]</strong> ليظهر الزر في القائمة الجانبية.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">2</div>
+            <div>
+              <h3>إنشاء مايك MK Shadow الافتراضي</h3>
+              <p>اضغط زر <strong>إنشاء مايك MK Shadow الافتراضي</strong> في أعلى نافذة المكسر لتثبيت تعريف الصوت المعتمد (<span class="mono">VB-Cable</span>) وتسميته في نظام ويندوز، ثم اختر <span class="mono">CABLE Input</span> (أو <span class="mono">MK Shadow Audio</span>) في خانة «مخرج الديسكورد».</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">3</div>
+            <div>
+              <h3>اختياره في الديسكورد بدون سماع صوتك</h3>
+              <p>تأكد من إطفاء خيار <strong>أسمع صوتي بنفسي</strong>، ثم افتح إعدادات الديسكورد (<span class="mono">Voice &amp; Video → Input Device</span>) واختر <span class="mono">CABLE Output</span> (أو <span class="mono">MK Shadow Virtual Mic</span>). لو ظهر قفل صوتي من ويندوز اضغط <strong>فك قفل الصوت</strong> داخل المكسر.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- تبويب 4: الأسئلة الشائعة -->
+      <div id="doc-faq" class="doc-panel">
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3>هل التطبيق آمن مع مكافحة الغش؟</h3>
+            <p>نعم، آمن 100%. التطبيق لا يحقن أي ملفات DLL داخل الألعاب ولا يعدّل ذاكرة الألعاب؛ يعتمد فقط على واجهات ويندوز الرسمية للعرض والصوت.</p>
+          </div>
+          <div class="faq-card">
+            <h3>كيف أتأكد أنه لا يستهلك الكرت خارج الألعاب؟</h3>
+            <p>خيار «داخل الألعاب فقط» مفعّل تلقائياً بحيث يتوقف المخزن الدائري تماماً عند الخروج لسطح المكتب أو المتصفح ويعود استهلاك الكرت إلى 0%.</p>
+          </div>
+          <div class="faq-card">
+            <h3>كيف أحمي برنامج السماعة أو الديسكورد من الإغلاق؟</h3>
+            <p>من نافذة <strong>حماية الألعاب</strong> حدّد البرنامج بصح أخضر واحد، وسيتعرف التطبيق تلقائياً على جميع ملحقاته وعملياته الفرعية ويستثنيها بالكامل.</p>
+          </div>
+          <div class="faq-card">
+            <h3>هل يمكن التراجع عن تعديلات مركز الفريمات؟</h3>
+            <p>نعم، يتوفر زر استعادة إعدادات ويندوز الافتراضية داخل مركز زيادة الفريمات في أي وقت، كما تتوفر أداة استئناف تحديثات ويندوز بضغطة واحدة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.4)')">تحميل مباشر v6.4</a>
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    function openView(name, scrollTop = true) {
+      const home = document.getElementById('view-home');
+      const guide = document.getElementById('view-guide');
+      const navHome = document.getElementById('navHome');
+      const navGuide = document.getElementById('navGuide');
+
+      const isGuide = name === 'guide';
+      home.classList.toggle('active', !isGuide);
+      guide.classList.toggle('active', isGuide);
+      navHome.classList.toggle('active', !isGuide);
+      navGuide.classList.toggle('active', isGuide);
+
+      if (isGuide) {
+        if (location.hash !== '#guide') history.replaceState(null, '', '#guide');
+      } else if (location.hash === '#guide') {
+        history.replaceState(null, '', '#top');
+      }
+
+      if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openDocTab(id, btn) {
+      document.querySelectorAll('.doc-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.doc-tab').forEach(b => b.classList.remove('active'));
+      const panel = document.getElementById('doc-' + id);
+      if (panel) panel.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    function switchSim(id, btn) {
+      document.querySelectorAll('.sim-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.win-nav-item').forEach(b => b.classList.remove('active'));
+      const pane = document.getElementById('sim-' + id);
+      if (pane) pane.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    function recalcAdvisor() {
+      const res = parseInt(document.getElementById('simRes').value, 10);
+      const fps = parseInt(document.getElementById('simFps').value, 10);
+      const disp = document.getElementById('simDisp').value;
+      const box = document.getElementById('advisorBox');
+      const scoreEl = document.getElementById('advisorScore');
+      const subEl = document.getElementById('advisorSub');
+
+      let score = 98;
+      let msg = 'مناسب لجهاز RTX 2070 SUPER / شاشة 180Hz — تصوير سلس بدون ضغط على اللعبة.';
+
+      if (res === 2160 && fps >= 120) {
+        score = 52;
+        msg = 'دقة 4K مع ' + fps + ' FPS ثقيلة على معظم الكروت — يُنصح بـ 1080p أو 1440p عند 60 FPS.';
+      } else if (res === 2160) {
+        score = 72;
+        msg = 'دقة 4K تستهلك مساحة تخزين وأداء أعلى؛ مناسبة للمقاطع القصيرة فقط.';
+      } else if (res === 1440 && fps >= 120) {
+        score = 76;
+        msg = 'جيد مع كروت الفئة المتوسطة والعالية — يفضّل 60 FPS للألعاب الثقيلة مثل TLOU2.';
+      } else if (fps === 180) {
+        score = 81;
+        msg = '180 FPS يعطي سلاسة عالية جداً لكنه يضاعف حجم الملف؛ 60 FPS هو الأكثر توازناً.';
+      }
+
+      if (disp === 'all') {
+        score = Math.max(48, score - 12);
+        msg = 'وضع جميع الشاشات يلتقط مساحة العرض كاملة (مناسب للشروحات، ويحد الفريمات تلقائياً إلى 60 FPS للاستقرار).';
+      }
+
+      const color = score >= 90 ? '#22C55E' : (score >= 75 ? '#60A5FA' : '#EAB308');
+      const label = score >= 90 ? 'ممتاز ومستقر' : (score >= 75 ? 'جيد ومتوازن' : 'ضغط ملحوظ');
+      box.style.borderRightColor = color;
+      scoreEl.textContent = 'التقييم المتوقع: ' + label + ' (' + score + '%)';
+      subEl.textContent = msg;
+    }
+
+    function autoTuneSim() {
+      document.getElementById('simRes').value = '1080';
+      document.getElementById('simFps').value = '60';
+      document.getElementById('simDisp').value = 'primary';
+      recalcAdvisor();
+      showToast('تم تطبيق أفضل إعداد موزون (1080p • 60 FPS • الشاشة الرئيسية)');
+    }
+
+    function toggleTmItem(el) {
+      const on = el.classList.toggle('is-on');
+      const st = el.querySelector('.tm-state');
+      if (st) st.textContent = on ? 'محمي بالكامل' : 'قابل للإغلاق';
+    }
+
+    function updateHudSim() {
+      const op = parseInt(document.getElementById('simHudOpacity').value, 10);
+      const numOnly = document.getElementById('simHudNumOnly').checked || op === 0;
+      const col = document.getElementById('simHudColor').value;
+      const pill = document.getElementById('liveHudPill');
+      document.getElementById('simHudOpVal').textContent = op + '%';
+
+      if (numOnly) {
+        pill.style.backgroundColor = 'transparent';
+        pill.style.borderColor = 'transparent';
+      } else {
+        pill.style.backgroundColor = 'rgba(12, 14, 20, ' + (op / 100).toFixed(2) + ')';
+        pill.style.borderColor = 'rgba(255, 255, 255, ' + Math.max(0.05, (op / 100) * 0.18).toFixed(2) + ')';
+      }
+
+      const defaults = { hFps: '#4ADE80', hGpu: '#60A5FA', hTmp: '#4ADE80', hCpu: '#C084FC', hPng: '#4ADE80' };
+      Object.keys(defaults).forEach(id => {
+        document.getElementById(id).style.color = col || defaults[id];
+      });
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyCode() {
+      const code = 'MK442';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code)
+          .then(() => showToast('تم نسخ كود الشوب MK442'))
+          .catch(() => fallbackCopy(code));
+      } else {
+        fallbackCopy(code);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast('تم نسخ كود الشوب MK442');
+    }
+
+    if (location.hash === '#guide') openView('guide', false);
+  </script>
+</body>
+</html>
