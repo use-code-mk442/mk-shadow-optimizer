@@ -1,0 +1,2533 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MK Shadow Optimizer v6.5 — Mk Sizaro</title>
+  <meta name="description" content="MK Shadow Optimizer v6.5 لويندوز 10 و 11 من تطوير Mk Sizaro (MK442). تصوير ألعاب خفيف بدون استهلاك كرت خارج اللعب، منظّف رام ذكي (Standby Purge) قابل للتخصيص بالكامل، حفظ مقاطع سريع بدون تجميد، معرض لقطات سلس بضغط ديسكورد تحت 10MB، وحماية تطبيقات مجمّعة من Task Manager." />
+  <meta name="theme-color" content="#080A12" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Deep Slate-Navy & Muted Dark Purple / Dark Blue Palette (Subtle & Calm) */
+      --bg: #080A12;
+      --bg-surface: #0D111C;
+      --bg-panel: #121727;
+      --bg-panel-hover: #181F33;
+      --bg-inset: #090C15;
+
+      --border: rgba(148, 163, 214, 0.10);
+      --border-strong: rgba(154, 168, 224, 0.20);
+      --border-accent: rgba(124, 106, 206, 0.34);
+
+      --purple: #7B66CC;
+      --purple-deep: #4A3A8A;
+      --purple-soft: rgba(123, 102, 204, 0.13);
+      --purple-border: rgba(139, 120, 214, 0.28);
+      --purple-text: #C3B8F2;
+
+      --blue: #5E8ED9;
+      --blue-deep: #294A82;
+      --blue-soft: rgba(94, 142, 217, 0.13);
+      --blue-border: rgba(108, 152, 224, 0.27);
+      --blue-text: #B4CEF7;
+
+      --green: #38B881;
+      --green-soft: rgba(56, 184, 129, 0.11);
+      --green-border: rgba(56, 184, 129, 0.28);
+
+      --amber: #CFA242;
+      --amber-soft: rgba(207, 162, 66, 0.11);
+      --amber-border: rgba(207, 162, 66, 0.28);
+
+      --text: #EEF1F8;
+      --text-secondary: #9EA6BA;
+      --text-muted: #6C748B;
+
+      --radius-lg: 15px;
+      --radius-md: 11px;
+      --radius-sm: 8px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --sans: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle dark-purple & dark-blue atmospheric top band — no blur filters, zero lag */
+    .hero-backdrop {
+      position: relative;
+      background-image:
+        radial-gradient(ellipse 60% 420px at 82% -4%, rgba(74, 58, 138, 0.24), transparent 72%),
+        radial-gradient(ellipse 56% 380px at 16% 2%, rgba(41, 74, 130, 0.22), transparent 72%),
+        linear-gradient(to bottom, rgba(13, 17, 28, 0.2) 0%, var(--bg) 100%);
+      background-repeat: no-repeat;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to left, rgba(148, 163, 214, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 214, 0.032) 1px, transparent 1px);
+      background-size: 52px 52px;
+      background-position: top center;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 78%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 78%);
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Gentle Motion Primitives (GPU transform + opacity only) */
+    @keyframes heroRise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes viewFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.42; }
+    }
+
+    @keyframes railGlide {
+      0% { transform: translateX(65%); opacity: 0.25; }
+      50% { transform: translateX(0%); opacity: 0.65; }
+      100% { transform: translateX(-65%); opacity: 0.25; }
+    }
+
+    .h-anim {
+      opacity: 0;
+      animation: heroRise 0.56s var(--ease) forwards;
+    }
+    .d-1 { animation-delay: 0.05s; }
+    .d-2 { animation-delay: 0.12s; }
+    .d-3 { animation-delay: 0.19s; }
+    .d-4 { animation-delay: 0.26s; }
+    .d-5 { animation-delay: 0.34s; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.46s var(--ease), transform 0.46s var(--ease);
+    }
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(8, 10, 18, 0.93);
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    header.scrolled {
+      border-bottom-color: rgba(124, 106, 206, 0.24);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
+    }
+
+    .nav-bar {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 11px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .brand img {
+      width: 31px;
+      height: 31px;
+      border-radius: 8px;
+      border: 1px solid var(--purple-border);
+      background: #0D101B;
+      transition: transform 0.2s var(--ease), border-color 0.2s ease;
+    }
+
+    .brand:hover img {
+      transform: scale(1.05);
+      border-color: rgba(154, 136, 226, 0.55);
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .ver-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--purple-text);
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      padding: 1px 7px;
+      border-radius: 5px;
+      direction: ltr;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      text-decoration: none;
+      transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .nav-btn:hover { color: var(--text); background: rgba(123, 102, 204, 0.08); }
+    .nav-btn.active { color: var(--text); background: var(--bg-panel); border-color: var(--border-strong); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .code-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .code-chip:hover {
+      border-color: var(--purple-border);
+      background: var(--purple-soft);
+      color: var(--text);
+    }
+
+    .code-chip .mono { color: var(--purple-text); font-weight: 600; }
+
+    .nav-dl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #5645A3 0%, #2E5494 100%);
+      border: 1px solid rgba(195, 184, 242, 0.24);
+      color: #F8FAFC;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.18s var(--ease), border-color 0.18s ease, filter 0.18s ease;
+    }
+
+    .nav-dl:hover {
+      transform: translateY(-1px);
+      border-color: rgba(195, 184, 242, 0.48);
+      filter: brightness(1.08);
+    }
+
+    /* Views */
+    .view { display: none; }
+    .view.active { display: block; animation: viewFade 0.28s var(--ease); }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 46px;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--blue-text);
+      background: linear-gradient(90deg, rgba(41, 74, 130, 0.22), rgba(74, 58, 138, 0.22));
+      border: 1px solid var(--blue-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+      animation: dotPulse 2.6s ease-in-out infinite;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4.5vw, 46px);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: #A7B4D4;
+      font-weight: 600;
+    }
+
+    .hero-desc {
+      font-size: 15.8px;
+      color: var(--text-secondary);
+      max-width: 660px;
+      margin-bottom: 26px;
+      line-height: 1.8;
+    }
+
+    .cta-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 23px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #5645A3 0%, #2D5392 100%);
+      border: 1px solid rgba(195, 184, 242, 0.28);
+      color: #F8FAFC;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(34, 28, 72, 0.55);
+      transition: transform 0.2s var(--ease), border-color 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-primary::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.16) 50%, transparent 70%);
+      transform: translateX(125%);
+      transition: transform 0.6s var(--ease);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      border-color: rgba(195, 184, 242, 0.52);
+      filter: brightness(1.07);
+    }
+    .btn-primary:hover::after { transform: translateX(-125%); }
+    .btn-primary:active { transform: translateY(0) scale(0.99); }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease);
+    }
+
+    .btn-ghost:hover {
+      background: var(--bg-panel);
+      border-color: var(--purple-border);
+      transform: translateY(-1px);
+    }
+
+    .meta-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .meta-sep {
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #4F5B78;
+    }
+
+    /* Interactive App Window Preview */
+    .app-frame-wrap {
+      margin-top: 38px;
+    }
+
+    .app-window {
+      position: relative;
+      background: #0B0E18;
+      border: 1px solid rgba(139, 120, 214, 0.22);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.56);
+    }
+
+    /* Subtle hairline moving shimmer across top edge */
+    .window-shimmer-rail {
+      position: relative;
+      height: 1px;
+      width: 100%;
+      overflow: hidden;
+      background: rgba(148, 163, 214, 0.08);
+    }
+
+    .window-shimmer-rail::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(139, 120, 214, 0.65), rgba(94, 142, 217, 0.65), transparent);
+      animation: railGlide 7s ease-in-out infinite;
+    }
+
+    .win-titlebar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 14px;
+      background: #101422;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .win-title-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .win-title-right img {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+    }
+
+    .win-controls {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      color: var(--text-muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      direction: ltr;
+    }
+
+    .win-body {
+      display: grid;
+      grid-template-columns: 222px 1fr;
+      min-height: 368px;
+    }
+
+    .win-sidebar {
+      background: #0D101B;
+      border-left: 1px solid var(--border);
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .win-side-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .win-side-lbl {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 4px 8px 3px;
+    }
+
+    .win-nav-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      text-align: right;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .win-nav-item:hover {
+      background: rgba(123, 102, 204, 0.08);
+      color: var(--text);
+    }
+
+    .win-nav-item.active {
+      background: linear-gradient(90deg, rgba(41, 74, 130, 0.24), rgba(74, 58, 138, 0.28));
+      border-color: var(--purple-border);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .win-nav-static {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .beta-pill {
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--amber);
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      direction: ltr;
+    }
+
+    .new-pill {
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--purple-text);
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      direction: ltr;
+    }
+
+    .win-main {
+      padding: 18px 20px;
+      background: #0A0D16;
+    }
+
+    .sim-pane { display: none; }
+    .sim-pane.active { display: block; animation: viewFade 0.22s var(--ease); }
+
+    .pane-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding-bottom: 11px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pane-head h3 { font-size: 15px; font-weight: 600; color: var(--text); }
+    .pane-head span { font-size: 12px; color: var(--text-muted); }
+
+    /* Interactive Pane 1: Smart RAM Cleaner (v6.5!) */
+    .ram-stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+
+    .ram-stat-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 11px;
+    }
+
+    .ram-stat-lbl { font-size: 10.5px; color: var(--text-muted); margin-bottom: 2px; }
+    .ram-stat-val { font-family: var(--mono); font-size: 16px; font-weight: 600; color: var(--text); direction: ltr; text-align: right; }
+    .ram-stat-val.is-blue { color: var(--blue-text); }
+    .ram-stat-val.is-purple { color: var(--purple-text); }
+    .ram-stat-val.is-green { color: var(--green); }
+    .ram-stat-val.is-amber { color: var(--amber); }
+
+    .ram-progress-wrap {
+      margin-bottom: 13px;
+    }
+
+    .ram-progress-track {
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(148, 163, 214, 0.11);
+      overflow: hidden;
+    }
+
+    .ram-progress-fill {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #5645A3, #3E72C2);
+      transform-origin: right center;
+      transition: transform 0.45s var(--ease), background 0.3s ease;
+    }
+
+    .ram-controls-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr auto;
+      gap: 9px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .ram-log {
+      background: var(--bg-inset);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ram-preset-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 11px;
+    }
+
+    .chip-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .chip-btn:hover { color: var(--text); border-color: var(--purple-border); }
+    .chip-btn.active { background: var(--purple-soft); border-color: var(--purple-border); color: var(--purple-text); }
+
+    /* Interactive Pane 2: Smart Capture Advisor */
+    .advisor-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-right: 3px solid var(--green);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      transition: border-right-color 0.2s ease;
+    }
+
+    .advisor-score {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .advisor-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .sim-controls-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .sim-field label {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .sim-select {
+      width: 100%;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      outline: none;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+
+    .sim-select:focus { border-color: var(--purple-border); }
+
+    .sim-foot-note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 9px;
+      border-top: 1px solid var(--border);
+    }
+
+    .small-btn {
+      background: linear-gradient(135deg, rgba(86, 69, 163, 0.34), rgba(46, 84, 148, 0.34));
+      border: 1px solid var(--purple-border);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.15s var(--ease);
+    }
+
+    .small-btn:hover {
+      border-color: rgba(178, 164, 236, 0.55);
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+    }
+
+    /* Interactive Pane 3: Task Manager Suite Grouping */
+    .tm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+
+    .tm-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 12px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.14s var(--ease);
+    }
+
+    .tm-item:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+    .tm-item.is-on { border-color: var(--green-border); background: rgba(56, 184, 129, 0.06); }
+
+    .tm-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .tm-check {
+      width: 19px;
+      height: 19px;
+      border-radius: 5px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-inset);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: transparent;
+      font-size: 12px;
+      font-weight: 700;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .tm-item.is-on .tm-check {
+      background: var(--green);
+      border-color: var(--green);
+      color: #061710;
+    }
+
+    .tm-name { font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tm-meta { font-size: 11px; color: var(--text-muted); }
+
+    .tm-state {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .tm-item.is-on .tm-state { color: var(--green); }
+
+    /* Interactive Pane 4: Alt+R HUD Customizer */
+    .hud-stage-box {
+      background: #070910;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      min-height: 98px;
+    }
+
+    .live-hud-pill {
+      direction: ltr;
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      padding: 8px 15px;
+      border-radius: 9px;
+      border: 1px solid rgba(139, 120, 214, 0.24);
+      background: rgba(12, 16, 28, 0.88);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background-color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .hud-kv { display: inline-flex; align-items: baseline; gap: 4px; }
+    .hud-k { font-size: 10px; color: #8490AC; font-weight: 500; }
+
+    .hud-controls {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .range-wrap {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 7px 10px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .range-wrap input[type="range"] {
+      flex: 1;
+      accent-color: #7B66CC;
+      cursor: pointer;
+    }
+
+    .check-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .check-pill input[type="checkbox"] {
+      accent-color: #7B66CC;
+    }
+
+    /* Technical Specs Strip */
+    .specs-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .spec-cell {
+      padding: 23px 18px;
+      border-left: 1px solid var(--border);
+      transition: background-color 0.18s ease;
+    }
+
+    .spec-cell:hover { background: rgba(123, 102, 204, 0.035); }
+    .spec-cell:last-child { border-left: none; }
+
+    .spec-val {
+      font-family: var(--mono);
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--text);
+      direction: ltr;
+      text-align: right;
+      margin-bottom: 3px;
+    }
+
+    .spec-val.tint-purple { color: var(--purple-text); }
+    .spec-val.tint-blue { color: var(--blue-text); }
+
+    .spec-lbl {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding: 66px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 640px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--purple-text);
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Feature Modules Grid */
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .module-card {
+      background: linear-gradient(180deg, #0E1220 0%, #0B0E19 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.22s var(--ease), border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .module-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--purple-border);
+      box-shadow: 0 12px 30px rgba(8, 10, 22, 0.55);
+    }
+
+    .module-card.blue-tint:hover {
+      border-color: var(--blue-border);
+    }
+
+    .module-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .module-num {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .module-icon {
+      width: 35px;
+      height: 35px;
+      border-radius: 9px;
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      display: grid;
+      place-items: center;
+      color: var(--purple-text);
+    }
+
+    .module-card.blue-tint .module-icon {
+      background: var(--blue-soft);
+      border-color: var(--blue-border);
+      color: var(--blue-text);
+    }
+
+    .module-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .module-card p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.76;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .spec-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .spec-list li::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--purple);
+      opacity: 0.72;
+      margin-top: 9px;
+      flex-shrink: 0;
+    }
+
+    .module-card.blue-tint .spec-list li::before {
+      background: var(--blue);
+    }
+
+    /* Optional BETA Feature Callout */
+    .beta-strip {
+      margin-top: 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-right: 2px solid var(--amber);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      transition: border-color 0.2s ease;
+    }
+
+    .beta-strip:hover { border-color: var(--border-strong); border-right-color: var(--amber); }
+    .beta-strip-text { max-width: 720px; }
+
+    .beta-strip-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 5px;
+    }
+
+    .beta-strip h3 { font-size: 16px; font-weight: 700; color: var(--text); }
+    .beta-strip p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.72; }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: #101524;
+    }
+
+    th.col-mk-head { color: var(--purple-text); }
+
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(123, 102, 204, 0.03); }
+    td:first-child { font-weight: 600; color: var(--text); }
+    td.col-old { color: var(--text-muted); }
+    td.col-mk { color: var(--text); font-weight: 500; }
+
+    /* Changelog */
+    .changelog-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .release-row {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 18px;
+      padding: 18px 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      align-items: start;
+      transition: border-color 0.18s ease, transform 0.18s var(--ease);
+    }
+
+    .release-row:hover {
+      border-color: var(--blue-border);
+      transform: translateY(-1px);
+    }
+
+    .release-row.latest {
+      border-color: var(--purple-border);
+      background: linear-gradient(90deg, rgba(13, 17, 28, 1) 0%, rgba(21, 18, 38, 0.92) 100%);
+    }
+
+    .release-tag {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      direction: ltr;
+      text-align: right;
+    }
+
+    .release-row.latest .release-tag { color: var(--purple-text); }
+
+    .release-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .release-notes {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.76;
+    }
+
+    /* Final Download Band */
+    .dl-band {
+      margin: 56px 0 42px;
+      padding: 34px 30px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(41, 74, 130, 0.18) 0%, rgba(74, 58, 138, 0.22) 100%);
+      border: 1px solid var(--purple-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .dl-band h2 {
+      font-size: 23px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .dl-band p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0 68px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover { color: var(--purple-text); }
+
+    /* Documentation View */
+    .guide-wrap {
+      padding: 44px 0 64px;
+    }
+
+    .guide-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .guide-head h1 { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+    .guide-head p { font-size: 14px; color: var(--text-secondary); }
+
+    .doc-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .doc-tab {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 8px 15px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .doc-tab:hover { color: var(--text); border-color: var(--border-strong); }
+    .doc-tab.active {
+      background: linear-gradient(135deg, #5645A3 0%, #2E5494 100%);
+      color: #F8FAFC;
+      border-color: rgba(195, 184, 242, 0.35);
+      font-weight: 600;
+    }
+
+    .doc-panel { display: none; }
+    .doc-panel.active { display: block; animation: viewFade 0.24s var(--ease); }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-row {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      align-items: start;
+      transition: border-color 0.16s ease;
+    }
+
+    .step-row:hover { border-color: var(--blue-border); }
+
+    .step-idx {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--purple-text);
+      display: grid;
+      place-items: center;
+      margin-top: 2px;
+    }
+
+    .step-row h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .step-row p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.75; }
+
+    .kbd-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .kbd-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 13px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.15s ease;
+    }
+
+    .kbd-box:hover { border-color: var(--purple-border); }
+    .kbd-label { font-size: 13px; color: var(--text-secondary); }
+
+    kbd {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue-text);
+      background: var(--bg-panel);
+      border: 1px solid var(--blue-border);
+      border-bottom-width: 2px;
+      padding: 3px 8px;
+      border-radius: 5px;
+      direction: ltr;
+      white-space: nowrap;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .faq-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      transition: border-color 0.16s ease;
+    }
+
+    .faq-card:hover { border-color: var(--purple-border); }
+    .faq-card h3 { font-size: 14.5px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+    .faq-card p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.72; }
+
+    /* Subtle Floating Quick-Download Bar (IntersectionObserver, no scroll handler) */
+    .floating-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translate3d(-50%, 72px, 0);
+      z-index: 50;
+      background: #101423;
+      border: 1px solid var(--purple-border);
+      border-radius: 999px;
+      padding: 6px 8px 6px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s var(--ease), opacity 0.24s ease;
+    }
+
+    .floating-bar.visible {
+      transform: translate3d(-50%, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .floating-bar span {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .floating-bar a {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #5645A3, #2E5494);
+      color: #F8FAFC;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 68px;
+      left: 50%;
+      transform: translate3d(-50%, -12px, 0);
+      background: #14192A;
+      border: 1px solid var(--purple-border);
+      color: var(--text);
+      padding: 9px 18px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.22s var(--ease);
+      z-index: 80;
+    }
+
+    .toast.show { opacity: 1; transform: translate3d(-50%, 0, 0); }
+    .sentinel { height: 1px; width: 100%; pointer-events: none; }
+
+    @media (max-width: 860px) {
+      .win-body, .modules-grid, .faq-grid, .release-row { grid-template-columns: 1fr; }
+      .win-sidebar { border-left: none; border-bottom: 1px solid var(--border); }
+      .specs-strip, .ram-stats-row { grid-template-columns: repeat(2, 1fr); }
+      .spec-cell { border-bottom: 1px solid var(--border); }
+      .sim-controls-grid, .ram-controls-grid, .hud-controls, .tm-grid, .kbd-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 40px 0 34px; }
+      .dl-band { padding: 26px 20px; }
+      .floating-bar span { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .h-anim, .reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="topSentinel" class="sentinel" aria-hidden="true"></div>
+
+  <!-- الهيدر -->
+  <header id="siteHeader">
+    <div class="nav-bar">
+      <a class="brand" onclick="openView('home')" href="#top">
+        <img src="data:image/png;base64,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" alt="MK Shadow" width="31" height="31" />
+        <span class="brand-title">MK Shadow</span>
+        <span class="ver-tag">v6.5</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل">
+        <button id="navHome" class="nav-btn active" onclick="openView('home')">الرئيسية</button>
+        <a class="nav-btn" href="#features" onclick="openView('home', false)">المميزات</a>
+        <a class="nav-btn" href="#changelog" onclick="openView('home', false)">التحديثات</a>
+        <button id="navGuide" class="nav-btn" onclick="openView('guide')">الشرح والاختصارات</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="code-chip" onclick="copyCode()" title="نسخ كود الشوب">
+          <span>كود الشوب</span>
+          <span class="mono">MK442</span>
+        </button>
+        <a class="nav-dl"
+           href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+           onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.5)')">
+          تحميل
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== الصفحة الرئيسية ==================== -->
+  <main id="view-home" class="view active">
+
+    <section class="hero-backdrop" id="top">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="container hero">
+        <div class="hero-inner">
+          <div class="eyebrow h-anim d-1">
+            <span class="eyebrow-dot"></span>
+            <span>الإصدار v6.5 Ultra متاح الآن لويندوز 10 و 11</span>
+          </div>
+
+          <h1 class="h-anim d-2">
+            تصوير ألعاب خفيف وتنظيف فعلي للنظام،<br />
+            <span>بثبات أعلى واستهلاك يكاد لا يُذكر.</span>
+          </h1>
+
+          <p class="hero-desc h-anim d-3">
+            أداة مكتبية واحدة تغنيك عن ثقل NVIDIA App وبرامج التصوير والتنظيف المنفصلة.
+            تعمل بصفر استهلاك للكرت خارج اللعب، وتضيف في v6.5 منظّف رام ذكي (Standby List Purge)
+            قابل للتخصيص بالكامل، حفظ مقاطع بمرحلة واحدة بدون تجميد، وإصلاح تأخير التحكم وتقطيع النوافذ.
+          </p>
+
+          <div class="cta-row h-anim d-4">
+            <a class="btn-primary"
+               href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (الإصدار v6.5)')">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>تحميل لنظام Windows</span>
+              <span class="mono" style="font-size:12px; opacity:0.8;">v6.5</span>
+            </a>
+
+            <button class="btn-ghost" onclick="openView('guide')">
+              <span>الشرح والاختصارات</span>
+            </button>
+
+            <a class="btn-ghost" href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases" target="_blank" rel="noopener">
+              <span>صفحة الإصدارات</span>
+            </a>
+          </div>
+
+          <div class="meta-line h-anim d-5">
+            <span>ملف EXE واحد</span>
+            <span class="meta-sep"></span>
+            <span>بدون حقن ملفات داخل الألعاب</span>
+            <span class="meta-sep"></span>
+            <span>تحديث تلقائي من GitHub</span>
+            <span class="meta-sep"></span>
+            <span>تطوير <strong style="color:var(--text);">Mk Sizaro</strong></span>
+          </div>
+        </div>
+
+        <!-- معاينة تفاعلية لواجهة v6.5 -->
+        <div class="app-frame-wrap h-anim d-5">
+          <div class="app-window">
+            <div class="window-shimmer-rail" aria-hidden="true"></div>
+            <div class="win-titlebar">
+              <div class="win-title-right">
+                <img src="data:image/png;base64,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" alt="" width="16" height="16" />
+                <span>MK Shadow Optimizer v6.5 — By Mk Sizaro (MK442)</span>
+              </div>
+              <div class="win-controls" aria-hidden="true">
+                <span>—</span>
+                <span>□</span>
+                <span>✕</span>
+              </div>
+            </div>
+
+            <div class="win-body">
+              <aside class="win-sidebar">
+                <div class="win-side-group">
+                  <div class="win-side-lbl">جرّب الأقسام</div>
+                  <button class="win-nav-item active" onclick="switchSim('ram', this)">
+                    <span>منظّف الرام الذكي</span>
+                    <span class="new-pill">v6.5</span>
+                  </button>
+                  <button class="win-nav-item" onclick="switchSim('capture', this)">
+                    <span>التصوير والمحلّل الذكي</span>
+                    <span class="mono" style="font-size:10.5px; color:var(--green);">98%</span>
+                  </button>
+                  <button class="win-nav-item" onclick="switchSim('protect', this)">
+                    <span>حماية الألعاب</span>
+                    <span class="mono" style="font-size:10.5px; color:var(--text-muted);">✓</span>
+                  </button>
+                  <button class="win-nav-item" onclick="switchSim('hud', this)">
+                    <span>تخصيص عدّاد Alt+R</span>
+                    <span class="mono" style="font-size:10.5px; color:var(--text-muted);">HUD</span>
+                  </button>
+                </div>
+
+                <div class="win-side-group" style="border-top:1px solid var(--border); padding-top:8px;">
+                  <div class="win-nav-static">
+                    <span>ملفات المقاطع (Alt+Z)</span>
+                    <span class="mono" style="font-size:10px;">DIR</span>
+                  </div>
+                  <div class="win-nav-static">
+                    <span>مكتبة الألعاب Hub</span>
+                    <span class="mono" style="font-size:10px;">Alt+G</span>
+                  </div>
+                  <div class="win-nav-static">
+                    <span>مكسر المايك</span>
+                    <span class="beta-pill">BETA</span>
+                  </div>
+                </div>
+              </aside>
+
+              <div class="win-main">
+                <!-- واجهة 1: منظّف الرام الذكي (v6.5!) -->
+                <div id="sim-ram" class="sim-pane active">
+                  <div class="pane-head">
+                    <h3>منظّف الرام الذكي وتفريغ Standby List</h3>
+                    <span>يعمل بنفس آلية ISLC لتقليل تقطيع الألعاب</span>
+                  </div>
+
+                  <div class="ram-stats-row">
+                    <div class="ram-stat-box">
+                      <div class="ram-stat-lbl">الاستخدام</div>
+                      <div id="simRamPct" class="ram-stat-val is-blue">74%</div>
+                    </div>
+                    <div class="ram-stat-box">
+                      <div class="ram-stat-lbl">المستخدم / الكل</div>
+                      <div id="simRamUsed" class="ram-stat-val">11.8 / 16 GB</div>
+                    </div>
+                    <div class="ram-stat-box">
+                      <div class="ram-stat-lbl">المتاح الآن</div>
+                      <div id="simRamFree" class="ram-stat-val is-green">4.2 GB</div>
+                    </div>
+                    <div class="ram-stat-box">
+                      <div class="ram-stat-lbl">كاش Standby</div>
+                      <div id="simRamStandby" class="ram-stat-val is-amber">3.6 GB</div>
+                    </div>
+                  </div>
+
+                  <div class="ram-progress-wrap">
+                    <div class="ram-progress-track">
+                      <div id="simRamBar" class="ram-progress-fill" style="transform:scaleX(0.74);"></div>
+                    </div>
+                  </div>
+
+                  <div class="ram-preset-row">
+                    <span style="font-size:11.5px; color:var(--text-muted); margin-left:4px;">قوالب سريعة:</span>
+                    <button class="chip-btn active" onclick="setRamPreset(75, 120, this)">أجهزة 16GB</button>
+                    <button class="chip-btn" onclick="setRamPreset(80, 180, this)">أجهزة 32GB</button>
+                    <button class="chip-btn" onclick="setRamPreset(65, 60, this)">مكثّف</button>
+                  </div>
+
+                  <div class="ram-controls-grid">
+                    <div class="range-wrap">
+                      <span>الحد</span>
+                      <input id="simRamLimit" type="range" min="45" max="95" step="5" value="75" oninput="updateRamSlider()" />
+                      <span id="simRamLimitVal" class="mono">75%</span>
+                    </div>
+
+                    <select id="simRamInterval" class="sim-select" onchange="updateRamInterval()">
+                      <option value="30">كل 30 ثانية</option>
+                      <option value="60">كل 1 دقيقة</option>
+                      <option value="120" selected>كل 2 دقيقة</option>
+                      <option value="180">كل 3 دقائق</option>
+                      <option value="300">كل 5 دقائق</option>
+                    </select>
+
+                    <button class="small-btn" onclick="runRamSimClean()">نظّف الرام الآن</button>
+                  </div>
+
+                  <div class="ram-log">
+                    <span id="simRamLog">آمن: لا يمس اللعبة النشطة أو تعريفات الشاشة والصوت.</span>
+                    <span id="simRamIntervalTag" class="mono" style="color:var(--blue-text); font-size:11px;">CHECK: 120s</span>
+                  </div>
+                </div>
+
+                <!-- واجهة 2: المحلّل الذكي للتصوير -->
+                <div id="sim-capture" class="sim-pane">
+                  <div class="pane-head">
+                    <h3>التصوير والمحلّل الذكي للتوافق</h3>
+                    <span>يقدّر سلاسة إعداداتك على قطع جهازك قبل التصوير</span>
+                  </div>
+
+                  <div id="advisorBox" class="advisor-box">
+                    <div>
+                      <div id="advisorScore" class="advisor-score">التقييم المتوقع: ممتاز ومستقر (98%)</div>
+                      <div id="advisorSub" class="advisor-sub">CUDA Zero-Copy مفعّل — تصوير سلس بدون ضغط على المعالج أو تأخير تحكم.</div>
+                    </div>
+                    <button class="small-btn" onclick="autoTuneSim()">ضبط أفضل إعداد</button>
+                  </div>
+
+                  <div class="sim-controls-grid">
+                    <div class="sim-field">
+                      <label for="simRes">دقة الفيديو</label>
+                      <select id="simRes" class="sim-select" onchange="recalcAdvisor()">
+                        <option value="720">720p (خفيف جداً)</option>
+                        <option value="1080" selected>1080p (Full HD — موصى به)</option>
+                        <option value="1440">1440p (2K QHD)</option>
+                        <option value="2160">2160p (4K فائق)</option>
+                      </select>
+                    </div>
+                    <div class="sim-field">
+                      <label for="simFps">الفريمات (FPS)</label>
+                      <select id="simFps" class="sim-select" onchange="recalcAdvisor()">
+                        <option value="30">30 FPS</option>
+                        <option value="60" selected>60 FPS (موصى به)</option>
+                        <option value="120">120 FPS</option>
+                        <option value="180">180 FPS</option>
+                      </select>
+                    </div>
+                    <div class="sim-field">
+                      <label for="simDisp">شاشة التصوير</label>
+                      <select id="simDisp" class="sim-select" onchange="recalcAdvisor()">
+                        <option value="primary" selected>الشاشة الرئيسية فقط</option>
+                        <option value="all">جميع الشاشات معاً (3 شاشات)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="sim-foot-note">
+                    <span>حفظ سريع بمرحلة واحدة (Single-Pass) بأولوية Idle</span>
+                    <span class="mono">D:\MK_Captures</span>
+                  </div>
+                </div>
+
+                <!-- واجهة 3: حماية التطبيقات وملحقاتها -->
+                <div id="sim-protect" class="sim-pane">
+                  <div class="pane-head">
+                    <h3>حماية الألعاب والتطبيقات من Task Manager</h3>
+                    <span>تحديد التطبيق يحمي جميع ملحقاته وعملياته التابعة معاً</span>
+                  </div>
+
+                  <div class="tm-grid">
+                    <div class="tm-item is-on" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">SteelSeries GG &amp; Sonar</div>
+                          <div class="tm-meta">4 عمليات ملحقة • ~118 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">محمي بالكامل</span>
+                    </div>
+
+                    <div class="tm-item is-on" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">Roblox — روبلوكس</div>
+                          <div class="tm-meta">كل ملحقات اللعبة • ~480 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">محمي بالكامل</span>
+                    </div>
+
+                    <div class="tm-item is-on" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">Discord — الديسكورد</div>
+                          <div class="tm-meta">3 عمليات ملحقة • ~195 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">محمي بالكامل</span>
+                    </div>
+
+                    <div class="tm-item" onclick="toggleTmItem(this)">
+                      <div class="tm-left">
+                        <span class="tm-check">✓</span>
+                        <div>
+                          <div class="tm-name">Google Chrome</div>
+                          <div class="tm-meta">14 عملية متصفح • ~1,140 MB رام</div>
+                        </div>
+                      </div>
+                      <span class="tm-state">قابل للإغلاق</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- واجهة 4: تخصيص عدّاد Alt+R -->
+                <div id="sim-hud" class="sim-pane">
+                  <div class="pane-head">
+                    <h3>تخصيص عدّاد الأداء (Alt + R)</h3>
+                    <span>شفافية حتى 0%، تكبير، تغيير اللون، وسحب حر بالماوس</span>
+                  </div>
+
+                  <div class="hud-stage-box">
+                    <div id="liveHudPill" class="live-hud-pill">
+                      <span class="hud-kv"><span class="hud-k">FPS</span><span id="hFps" style="color:#38B881;">240</span></span>
+                      <span class="hud-kv"><span class="hud-k">GPU</span><span id="hGpu" style="color:#5E8ED9;">58%</span></span>
+                      <span class="hud-kv"><span class="hud-k">TEMP</span><span id="hTmp" style="color:#38B881;">61°C</span></span>
+                      <span class="hud-kv"><span class="hud-k">CPU</span><span id="hCpu" style="color:#B9A8F5;">34%</span></span>
+                      <span class="hud-kv"><span class="hud-k">PING</span><span id="hPng" style="color:#38B881;">24ms</span></span>
+                    </div>
+                  </div>
+
+                  <div class="hud-controls">
+                    <div class="range-wrap">
+                      <span>الشفافية</span>
+                      <input id="simHudOpacity" type="range" min="0" max="100" value="85" oninput="updateHudSim()" />
+                      <span id="simHudOpVal" class="mono">85%</span>
+                    </div>
+
+                    <label class="check-pill">
+                      <input id="simHudNumOnly" type="checkbox" onchange="updateHudSim()" />
+                      <span>الأرقام فقط (بدون مربع)</span>
+                    </label>
+
+                    <select id="simHudColor" class="sim-select" onchange="updateHudSim()">
+                      <option value="">اللون: تلقائي</option>
+                      <option value="#EEF1F8">أبيض هادئ</option>
+                      <option value="#38B881">أخضر هادئ</option>
+                      <option value="#89B4F8">أزرق فاتح</option>
+                      <option value="#C3B8F2">بنفسجي فاتح</option>
+                    </select>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="heroEndSentinel" class="sentinel" aria-hidden="true"></div>
+
+    <!-- شريط الأرقام والمواصفات -->
+    <div class="container">
+      <div class="specs-strip reveal">
+        <div class="spec-cell">
+          <div class="spec-val tint-purple">0% GPU</div>
+          <div class="spec-lbl">المخزن يتوقف تلقائياً خارج الألعاب</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val tint-blue">~95% Less</div>
+          <div class="spec-lbl">تقليل مقاطعات اليد بالخلفية أثناء اللعب</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">24–180 FPS</div>
+          <div class="spec-lbl">تصوير حتى 4K وحفظ سريع بمرحلة واحدة</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-val">&lt; 10 MB</div>
+          <div class="spec-lbl">ضغط مباشر لمقاطع الديسكورد</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- المميزات الرئيسية -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / المزايا الأساسية</span>
+          <h2>كل اللي تحتاجه للعب والتصوير بدون ثقل</h2>
+          <p>الأدوات مصممة بحيث تترك الأولوية للعبتك ونظام الإدخال وتقلل ضغط المعالج والرام والقرص قدر الإمكان.</p>
+        </div>
+
+        <div class="modules-grid">
+          <article class="module-card reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <rect x="9" y="9" width="6" height="6" />
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                  </svg>
+                </div>
+                <span class="module-num">01</span>
+              </div>
+              <h3>منظّف الرام الذكي (ISLC Standby Purge)</h3>
+              <p>يفرّغ كاش الرام المتراكم في النظام (Standby List) وذاكرة برامج الخلفية بأمان للمساعدة في تقليل التقطيع المفاجئ داخل الألعاب.</p>
+            </div>
+            <ul class="spec-list">
+              <li>أرقام حية: نسبة الاستخدام، المتاح، حجم Standby، إجمالي المحرّر، وعدّ تنازلي للفحص.</li>
+              <li>تخصيص حد النسبة (45%–95%)، أقل رام متاحة، والمؤقت (30 ثانية حتى 30 دقيقة).</li>
+              <li>قوالب جاهزة لأجهزة 16GB و 32GB والتنظيف المكثّف مع سجل عمليات واضح.</li>
+            </ul>
+          </article>
+
+          <article class="module-card blue-tint reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 7l-7 5 7 5V7z" />
+                    <rect x="1" y="5" width="15" height="14" rx="2" />
+                  </svg>
+                </div>
+                <span class="module-num">02</span>
+              </div>
+              <h3>تصوير مستقر وحفظ سريع بمرحلة واحدة</h3>
+              <p>يعمل على التحجيم داخل كرت الشاشة مباشرة (CUDA Zero-Copy) مع إزالة أوامر تفريغ القرص المكثفة لتفادي تأخير التحكم وتقطيع الديسكورد.</p>
+            </div>
+            <ul class="spec-list">
+              <li>حفظ اللقطات بمرحلة واحدة بأولوية Idle وتخطي +faststart للملفات فوق 80MB لحفظ أسرع.</li>
+              <li>اختيار الشاشة الرئيسية فقط (يمنع جليتش 3 شاشات) أو تصوير جميع الشاشات معاً.</li>
+              <li>المحلّل الذكي للتوافق + نقل الحفظ لأي قرص (D: / E: / G:) ومزامنة الصوت بالمللي ثانية.</li>
+            </ul>
+          </article>
+
+          <article class="module-card blue-tint reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <polyline points="9 12 11 14 15 10" />
+                  </svg>
+                </div>
+                <span class="module-num">03</span>
+              </div>
+              <h3>تنظيف عميق للبيسي وتعديلات فريمات آمنة</h3>
+              <p>ينظّف الكاش الثقيل في ويندوز والألعاب بضغطة زر ويطبّق تحسينات عملية لثبات الأداء مع خيار استعادة الإعدادات بأي وقت.</p>
+            </div>
+            <ul class="spec-list">
+              <li>تنظيف Temp، شيدرز NVIDIA/DX/AMD، كاش تحديثات ويندوز، كاش المتصفحات، وكاش الديسكورد.</li>
+              <li>إجبار الألعاب على High Performance GPU (=2)، إيقاف SysMain/DiagTrack/WerSvc، وPowerThrottlingOff.</li>
+              <li>حماية تلقائية لكل ملحقات التطبيق (Chrome / SteelSeries / Discord) بصح أخضر واحد.</li>
+            </ul>
+          </article>
+
+          <article class="module-card reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                  </svg>
+                </div>
+                <span class="module-num">04</span>
+              </div>
+              <h3>معرض لقطات أسلس، أوفرلي Alt+Z، وعدّاد Alt+R</h3>
+              <p>أوفرلي هادئ يضم الآن زر ملفات المقاطع مباشرة ومنظّف الرام، مع معرض لقطات يقدّم ويرجّع الفيديو بسلاسة بدون تقطيع الصوت.</p>
+            </div>
+            <ul class="spec-list">
+              <li>تقديم وترجيع مباشر (بدون Pause/Play)، إطارات مفتاحية كل ثانية، وفرز (الأحدث/الأكبر/الأقدم).</li>
+              <li>ضغط ديسكورد تحت 10MB، قصّ فوري، سرعة 0.5x–2x، تكرار، التقاط إطار PNG، واستخراج MP3.</li>
+              <li>عدّاد Alt+R شفاف حتى 0% (أرقام فقط)، تكبير حتى 1.8x، سحب حر، و12 اختصاراً + يد PS5.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- شريط ميزة مكسر المايك التجريبية الاختيارية -->
+        <div class="beta-strip reveal">
+          <div class="beta-strip-text">
+            <div class="beta-strip-head">
+              <h3>مكسر المايك والساوندبورد (اختياري)</h3>
+              <span class="beta-pill">BETA</span>
+            </div>
+            <p>
+              مخفي ومطفّى افتراضياً حتى لا يستهلك أي موارد في الخلفية. عند تفعيله من الإعدادات يعطيك 10 مؤثرات صوتية حية
+              (صدى، كهف، ثقيل، راديو، روبوت، فضائي، شبح، جليتش، وعالي) مع ساوندبورد لملفات <span class="mono">MP3/WAV</span>،
+              إطفاء سماع صوتك بنفسك، زر فك قفل الصوت، ومحرك تشغيل بـ 4 طبقات (<span class="mono">WASAPI / DirectSound / WinMM</span>).
+            </p>
+          </div>
+          <button class="btn-ghost" onclick="openView('guide'); openDocTab('mixer', document.getElementById('tabBtnMixer'));">
+            طريقة الربط بالديسكورد
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- مقارنة عملية -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / المقارنة</span>
+          <h2>وش يفرقه عن البرامج الثقيلة المعتادة؟</h2>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>الجانب</th>
+                <th>البرامج المعتادة</th>
+                <th class="col-mk-head">MK Shadow Optimizer v6.5</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>الاستهلاك خارج اللعب</td>
+                <td class="col-old">عمليات خلفية تسحب من الكرت والرام طوال الوقت</td>
+                <td class="col-mk">0% كرت على سطح المكتب وفحص خفيف للنافذة النشطة فقط</td>
+              </tr>
+              <tr>
+                <td>استجابة الكيبورد والنوافذ</td>
+                <td class="col-old">قد تبطئ الديسكورد أو تؤخر الإدخال عند التصوير</td>
+                <td class="col-mk">CUDA Zero-Copy + إزالة تفريغ القرص المكثف + أولوية BelowNormal للـ FFmpeg</td>
+              </tr>
+              <tr>
+                <td>إدارة الرام والكاش</td>
+                <td class="col-old">تحتاج تحميل برنامج منفصل لتفريغ Standby RAM</td>
+                <td class="col-mk">منظّف رام مدمج بأرقام حية ومؤقت + منظّف شيدرز وكاش عميق</td>
+              </tr>
+              <tr>
+                <td>الوصول للمقاطع وضغطها</td>
+                <td class="col-old">خطوات طويلة وأحجام ملفات أكبر من حد الديسكورد</td>
+                <td class="col-mk">زر ملفات المقاطع داخل Alt+Z + ضغط تحت 10MB ونسخ تلقائي للحافظة</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- سجل التحديثات -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / سجل الإصدارات</span>
+          <h2>ملخص آخر التحديثات</h2>
+        </div>
+
+        <div class="changelog-list">
+          <div class="release-row latest reveal">
+            <div>
+              <div class="release-tag">v6.5 Ultra</div>
+              <div class="release-sub">الإصدار الحالي</div>
+            </div>
+            <div class="release-notes">
+              إصلاح جذري لتأخير تحكم فورتنايت وتقطيع نوافذ الديسكورد (إزالة <span class="mono">-flush_packets 1</span>، تفعيل <span class="mono">CUDA Zero-Copy</span>، وتخفيف مقاطعات اليد بنسبة ~95%)، حفظ سريع بمرحلة واحدة بأولوية <span class="mono">Idle</span>، إضافة <strong>منظّف الرام الذكي (ISLC Standby Purge)</strong> بتخصيص كامل، منظّف عميق للكاش والشيدرز، 3 تحسينات فريمات إضافية، زر <strong>ملفات المقاطع</strong> المباشر داخل <span class="mono">Alt+Z</span>، وتقديم/ترجيع سلس وفرز في معرض اللقطات.
+            </div>
+          </div>
+
+          <div class="release-row reveal">
+            <div>
+              <div class="release-tag">v6.0 – v6.4</div>
+              <div class="release-sub">تحديث رئيسي</div>
+            </div>
+            <div class="release-notes">
+              مكسر المايك والساوندبورد التجريبي (<span class="mono">BETA</span>) بمحرك 4 طبقات لحل <span class="mono">0x8889000A</span>، تخصيص شامل لعدّاد <span class="mono">Alt+R</span>، 12 اختصاراً قابلاً للتعديل، تحديث تلقائي من GitHub بـ 3 طبقات، نافذة الدعم والحسابات، وتحديث هوية المطور إلى <strong>Mk Sizaro</strong>.
+            </div>
+          </div>
+
+          <div class="release-row reveal">
+            <div>
+              <div class="release-tag">v5.3 – v5.5</div>
+              <div class="release-sub">أساس التصوير</div>
+            </div>
+            <div class="release-notes">
+              تثبيت التصوير في الألعاب الثقيلة والمقاطع الطويلة، حل جليتش الـ 3 شاشات مع خيار رسمي للشاشة الرئيسية أو الكل، المحلّل الذكي لنسبة التوافق، وتجميع ملحقات البرامج تلقائياً في حماية الألعاب من Task Manager.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- دعوة التحميل الختامية -->
+    <div class="container">
+      <div class="dl-band reveal">
+        <div>
+          <h2>حمّل MK Shadow Optimizer v6.5</h2>
+          <p>مجاني لويندوز 10 و 11 — ملف واحد، تحديث تلقائي من GitHub، وبدون حسابات أو إعلانات.</p>
+        </div>
+        <div class="cta-row" style="margin-bottom:0;">
+          <a class="btn-primary"
+             href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+             onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.5)')">
+            <span>تحميل مباشر (.exe)</span>
+          </a>
+          <button class="btn-ghost" onclick="copyCode()">نسخ كود الشوب MK442</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://www.tiktok.com/@mk442.tv" target="_blank" rel="noopener">تيك توك</a>
+            <a href="https://www.youtube.com/@majd442" target="_blank" rel="noopener">يوتيوب</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================== صفحة الشرح والاختصارات ==================== -->
+  <main id="view-guide" class="view">
+    <div class="container guide-wrap">
+      <div class="guide-head">
+        <div>
+          <h1>الشرح والاختصارات — v6.5</h1>
+          <p>خطوات التشغيل، قائمة الاختصارات، إعداد منظّف الرام، وربط مكسر المايك بالديسكورد.</p>
+        </div>
+        <button class="btn-ghost" onclick="openView('home')">العودة للرئيسية</button>
+      </div>
+
+      <div class="doc-tabs" role="tablist">
+        <button class="doc-tab active" onclick="openDocTab('setup', this)">التشغيل والإعداد</button>
+        <button class="doc-tab" onclick="openDocTab('ram', this)">منظّف الرام والفريمات</button>
+        <button class="doc-tab" onclick="openDocTab('hotkeys', this)">الاختصارات ويد PS5</button>
+        <button id="tabBtnMixer" class="doc-tab" onclick="openDocTab('mixer', this)">مكسر المايك (BETA)</button>
+        <button class="doc-tab" onclick="openDocTab('faq', this)">الأسئلة الشائعة</button>
+      </div>
+
+      <!-- تبويب 1: التشغيل -->
+      <div id="doc-setup" class="doc-panel active">
+        <div class="step-list">
+          <div class="step-row">
+            <div class="step-idx">1</div>
+            <div>
+              <h3>تنزيل وتشغيل التطبيق</h3>
+              <p>حمّل <span class="mono">MKOptimizerOverlay.exe</span> وشغّله من أي مجلد. الإعدادات ومحرك <span class="mono">FFmpeg</span> تُحفظ داخل <span class="mono">AppData</span> ليبقى سطح المكتب نظيفاً. إذا ظهرت نافذة Windows SmartScreen أول مرة اضغط <strong>More info</strong> ثم <strong>Run anyway</strong>.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">2</div>
+            <div>
+              <h3>جولة الإعداد السريعة وتثبيت المحرك</h3>
+              <p>في أول تشغيل تمر بخطوات سريعة لتثبيت محرك الفيديو (أو حذف النسخة القديمة وتنزيل أحدث نسخة)، إغلاق أوفرلي NVIDIA المتعارض، واختيار ألعابك وتطبيقاتك المحمية بالصح الأخضر من Task Manager.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">3</div>
+            <div>
+              <h3>ضبط التصوير والوصول السريع للملفات</h3>
+              <p>من صفحة <strong>التصوير والصوت</strong> اختر قرص الحفظ (<span class="mono">D:</span> أو <span class="mono">E:</span>) واضغط <strong>ضبط أفضل إعداد لجهازي</strong> مع إبقاء خيار «داخل الألعاب فقط» مفعّلاً. وأثناء اللعب اضغط <span class="mono">Alt+Z</span> لتجد زر <strong>ملفات المقاطع</strong> و<strong>منظّف الرام</strong> مباشرة.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">4</div>
+            <div>
+              <h3>التحديث التلقائي</h3>
+              <p>عند رفع أي إصدار جديد على GitHub يصلك تنبيه داخل التطبيق للتحديث مباشرة، كما يمكنك الفحص يدوياً من نافذة <strong>حساباتي والدعم والحقوق</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- تبويب 2: منظف الرام والفريمات -->
+      <div id="doc-ram" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row">
+            <div class="step-idx">1</div>
+            <div>
+              <h3>تشغيل منظّف الرام الذكي واختيار القالب</h3>
+              <p>افتح <strong>منظّف الرام الذكي</strong> من القائمة الجانبية أو من داخل <span class="mono">Alt+Z</span>. اختر قالب <strong>16GB</strong> أو <strong>32GB</strong> أو اضبط حد النسبة المئوية (45%–95%) والحد الأدنى للمتاح ومؤقت الفحص حسب جهازك.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">2</div>
+            <div>
+              <h3>تفريغ Standby List الآمن</h3>
+              <p>تفعيل خيار <strong>Standby List Purge</strong> يحرر الذاكرة المخزّنة بالنظام (بنفس أسلوب ISLC) مع تخطّي لعبتك النشطة، تعريفات الشاشة والصوت، وعمليات ويندوز الأساسية حتى لا يحدث تقطيع.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">3</div>
+            <div>
+              <h3>مركز زيادة الفريمات والتنظيف العميق</h3>
+              <p>ادخل <strong>أدوات وميزات إضافية ← تنظيف الجهاز الآن</strong> لمسح ملفات Temp والشيدرز وكاش تحديثات ويندوز والمتصفحات والديسكورد، ثم راجع <strong>مركز زيادة الفريمات</strong> لتفعيل High Performance GPU للألعاب وإيقاف الخدمات الخلفية الثقيلة الآمنة وإلغاء Power Throttling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- تبويب 3: الاختصارات -->
+      <div id="doc-hotkeys" class="doc-panel">
+        <p style="font-size:13.5px; color:var(--text-secondary); margin-bottom:14px;">جميع اختصارات الكيبورد الافتراضية قابلة للتغيير لأي زر من <strong>الإعدادات ← اختصارات الأزرار</strong>:</p>
+        <div class="kbd-grid">
+          <div class="kbd-box"><span class="kbd-label">فتح وإغلاق الأوفرلي</span><kbd>F8 / Alt+Z</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">عدّاد الأداء والفريمات</span><kbd>Alt + R</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تبديل وضع الريشة</span><kbd>Alt + F</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تخفيف فوري للجهاز</span><kbd>Alt + B</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">لقطة شاشة فورية</span><kbd>F9</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">بدء / إيقاف التسجيل</span><kbd>F10</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">حفظ آخر لقطة لعب</span><kbd>F11</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">كتم المايك بالمقاطع</span><kbd>Alt + M</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">الضغط التلقائي</span><kbd>F6</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">مكتبة الألعاب Hub</span><kbd>Alt + G</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">معرض اللقطات</span><kbd>Alt + C</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">مكسر المايك (BETA)</span><kbd>Alt + V</kbd></div>
+        </div>
+
+        <p style="font-size:13.5px; color:var(--text-secondary); margin-bottom:14px;">التحكم بيد <span class="mono">DualSense / DualShock 4</span> والتنقل داخل المعرض بالكيبورد:</p>
+        <div class="kbd-grid">
+          <div class="kbd-box"><span class="kbd-label">فتح شريط PS5</span><kbd>Create / Share</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">التنقّل واللف المستمر</span><kbd>◀ ▶ ▲ ▼</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تشغيل وإيقاف بالمعرض</span><kbd>Space / ✕</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">ترجيع وتقديم الفيديو</span><kbd>L2 / R2</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">ملء الشاشة بالمعرض</span><kbd>Options / F</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">التنقل في النوافذ</span><kbd>Arrows / Enter</kbd></div>
+        </div>
+      </div>
+
+      <!-- تبويب 4: مكسر المايك -->
+      <div id="doc-mixer" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row">
+            <div class="step-idx">1</div>
+            <div>
+              <h3>تفعيل الميزة من الإعدادات</h3>
+              <p>الميزة مخفية افتراضياً للحفاظ على خفّة التطبيق. افتح <strong>الإعدادات ← المظهر والأداء</strong> وفعّل <strong>مكسر المايك والساوندبورد [BETA]</strong> ليظهر في القائمة الجانبية.</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">2</div>
+            <div>
+              <h3>إنشاء مايك MK Shadow الافتراضي</h3>
+              <p>اضغط <strong>إنشاء مايك MK Shadow الافتراضي</strong> في أعلى نافذة المكسر لتثبيت تعريف <span class="mono">VB-Cable</span> وتسميته في نظام ويندوز، ثم اختر <span class="mono">CABLE Input</span> (أو <span class="mono">MK Shadow Audio</span>) في خانة «مخرج الديسكورد».</p>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-idx">3</div>
+            <div>
+              <h3>اختياره في الديسكورد وحل قفل الصوت</h3>
+              <p>أطفئ خيار <strong>أسمع صوتي بنفسي</strong>، واختر <span class="mono">CABLE Output</span> (أو <span class="mono">MK Shadow Virtual Mic</span>) كـ Input Device داخل الديسكورد. إذا ظهر الخطأ <span class="mono">0x8889000A</span> اضغط زر <strong>فك قفل الصوت</strong> داخل المكسر ليعيد تنشيط الخدمة ويفك الوضع الحصري.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- تبويب 5: الأسئلة الشائعة -->
+      <div id="doc-faq" class="doc-panel">
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3>هل التطبيق آمن مع أنظمة مكافحة الغش؟</h3>
+            <p>نعم، لا يحقن ملفات DLL داخل الألعاب ولا يعدّل ذاكرة الألعاب؛ يعتمد على واجهات ويندوز الرسمية للعرض والصوت والتسجيل.</p>
+          </div>
+          <div class="faq-card">
+            <h3>كيف انحلت مشكلة تأخير WASD وتقطيع الديسكورد في v6.5؟</h3>
+            <p>عبر إزالة <span class="mono">-flush_packets 1</span> وتقديم التحجيم داخل الكرت (<span class="mono">CUDA Zero-Copy</span>)، تقليص مقاطعات اليد بالخلفية بنحو 95%، وإيقاف تفريغ ذاكرة التطبيق نفسه للقرص.</p>
+          </div>
+          <div class="faq-card">
+            <h3>كيف أحمي برنامج السماعة أو الديسكورد عند التخفيف؟</h3>
+            <p>من نافذة <strong>حماية الألعاب</strong> ضع صحاً أخضر على البرنامج، وسيتعرف التطبيق تلقائياً على جميع ملحقاته وعملياته الفرعية ويستثنيها من الإغلاق والتنظيف.</p>
+          </div>
+          <div class="faq-card">
+            <h3>هل أقدر أرجّع تعديلات مركز الفريمات لو احتجت؟</h3>
+            <p>نعم، يتوفر زر استعادة إعدادات ويندوز الافتراضية داخل مركز زيادة الفريمات، كما يمكنك استئناف تحديثات ويندوز بضغطة واحدة في أي وقت.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.5)')">تحميل مباشر v6.5</a>
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- شريط تحميل سفلي خفيف يظهر بعد تجاوز الهيرو -->
+  <div id="floatingBar" class="floating-bar" aria-label="تحميل سريع">
+    <span>MK Shadow Optimizer v6.5 — Mk Sizaro</span>
+    <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+       onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v6.5)')">تحميل مباشر</a>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Subtle scroll reveals & floating bar using IntersectionObserver (no scroll event listeners)
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const revealIO = new IntersectionObserver((entries) => {
+        for (let i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            entries[i].target.classList.add('in-view');
+            revealIO.unobserve(entries[i].target);
+          }
+        }
+      }, { threshold: 0.06 });
+      revealEls.forEach(el => revealIO.observe(el));
+
+      const siteHeader = document.getElementById('siteHeader');
+      const topSentinel = document.getElementById('topSentinel');
+      if (topSentinel) {
+        new IntersectionObserver((entries) => {
+          siteHeader.classList.toggle('scrolled', !entries[0].isIntersecting);
+        }).observe(topSentinel);
+      }
+
+      const floatingBar = document.getElementById('floatingBar');
+      const heroEnd = document.getElementById('heroEndSentinel');
+      if (heroEnd) {
+        new IntersectionObserver((entries) => {
+          const past = !entries[0].isIntersecting && entries[0].boundingClientRect.top < 0;
+          floatingBar.classList.toggle('visible', past);
+        }).observe(heroEnd);
+      }
+    } else {
+      revealEls.forEach(el => el.classList.add('in-view'));
+    }
+
+    function openView(name, scrollTop = true) {
+      const home = document.getElementById('view-home');
+      const guide = document.getElementById('view-guide');
+      const navHome = document.getElementById('navHome');
+      const navGuide = document.getElementById('navGuide');
+
+      const isGuide = name === 'guide';
+      home.classList.toggle('active', !isGuide);
+      guide.classList.toggle('active', isGuide);
+      navHome.classList.toggle('active', !isGuide);
+      navGuide.classList.toggle('active', isGuide);
+
+      if (isGuide) {
+        if (location.hash !== '#guide') history.replaceState(null, '', '#guide');
+      } else if (location.hash === '#guide') {
+        history.replaceState(null, '', '#top');
+      }
+
+      if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openDocTab(id, btn) {
+      document.querySelectorAll('.doc-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.doc-tab').forEach(b => b.classList.remove('active'));
+      const panel = document.getElementById('doc-' + id);
+      if (panel) panel.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    function switchSim(id, btn) {
+      document.querySelectorAll('.sim-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.win-nav-item').forEach(b => b.classList.remove('active'));
+      const pane = document.getElementById('sim-' + id);
+      if (pane) pane.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    // RAM Cleaner Simulator
+    let simTotalRamGb = 16;
+    function setRamPreset(limitPct, intervalSec, btn) {
+      document.querySelectorAll('.ram-preset-row .chip-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      simTotalRamGb = (limitPct === 80 && intervalSec === 180) ? 32 : 16;
+      document.getElementById('simRamLimit').value = limitPct;
+      document.getElementById('simRamInterval').value = intervalSec;
+      updateRamSlider();
+      updateRamInterval();
+      const usedPct = limitPct === 65 ? 79 : (simTotalRamGb === 32 ? 62 : 74);
+      const usedGb = (simTotalRamGb * usedPct / 100).toFixed(1);
+      const freeGb = (simTotalRamGb - parseFloat(usedGb)).toFixed(1);
+      const standbyGb = simTotalRamGb === 32 ? '6.4' : '3.6';
+      document.getElementById('simRamPct').textContent = usedPct + '%';
+      document.getElementById('simRamUsed').textContent = usedGb + ' / ' + simTotalRamGb + ' GB';
+      document.getElementById('simRamFree').textContent = freeGb + ' GB';
+      document.getElementById('simRamStandby').textContent = standbyGb + ' GB';
+      document.getElementById('simRamBar').style.transform = 'scaleX(' + (usedPct / 100).toFixed(2) + ')';
+      document.getElementById('simRamLog').textContent = 'تم ضبط القالب: تنظيف تلقائي فوق ' + limitPct + '% أو كل ' + intervalSec + ' ثانية.';
+    }
+
+    function updateRamSlider() {
+      const val = document.getElementById('simRamLimit').value;
+      document.getElementById('simRamLimitVal').textContent = val + '%';
+    }
+
+    function updateRamInterval() {
+      const val = document.getElementById('simRamInterval').value;
+      document.getElementById('simRamIntervalTag').textContent = 'CHECK: ' + val + 's';
+    }
+
+    function runRamSimClean() {
+      const pctEl = document.getElementById('simRamPct');
+      const curPct = parseInt(pctEl.textContent, 10) || 74;
+      const newPct = Math.max(38, curPct - (simTotalRamGb === 32 ? 16 : 22));
+      const newUsed = (simTotalRamGb * newPct / 100).toFixed(1);
+      const newFree = (simTotalRamGb - parseFloat(newUsed)).toFixed(1);
+      const freedGb = ((curPct - newPct) * simTotalRamGb / 100).toFixed(1);
+      pctEl.textContent = newPct + '%';
+      document.getElementById('simRamUsed').textContent = newUsed + ' / ' + simTotalRamGb + ' GB';
+      document.getElementById('simRamFree').textContent = newFree + ' GB';
+      document.getElementById('simRamStandby').textContent = '0.4 GB';
+      document.getElementById('simRamBar').style.transform = 'scaleX(' + (newPct / 100).toFixed(2) + ')';
+      document.getElementById('simRamLog').textContent = 'معاينة: تم تحرير ~' + freedGb + ' GB (Standby + برامج الخلفية) — المستخدم: ' + curPct + '% ← ' + newPct + '%.';
+      showToast('تمت معاينة تفريغ Standby List بنجاح');
+    }
+
+    // Smart Capture Advisor Simulator
+    function recalcAdvisor() {
+      const res = parseInt(document.getElementById('simRes').value, 10);
+      const fps = parseInt(document.getElementById('simFps').value, 10);
+      const disp = document.getElementById('simDisp').value;
+      const box = document.getElementById('advisorBox');
+      const scoreEl = document.getElementById('advisorScore');
+      const subEl = document.getElementById('advisorSub');
+
+      let score = 98;
+      let msg = 'CUDA Zero-Copy مفعّل — تصوير سلس بدون ضغط على المعالج أو تأخير تحكم.';
+
+      if (res === 2160 && fps >= 120) {
+        score = 52;
+        msg = 'دقة 4K مع ' + fps + ' FPS ثقيلة على أغلب الكروت — يفضّل 1080p أو 1440p عند 60 FPS.';
+      } else if (res === 2160) {
+        score = 72;
+        msg = 'دقة 4K تستهلك مساحة تخزين وأداء أعلى؛ مناسبة للمقاطع القصيرة عادةً.';
+      } else if (res === 1440 && fps >= 120) {
+        score = 76;
+        msg = 'مناسب لكروت الفئة المتوسطة والعالية — 60 FPS أكثر استقراراً مع الألعاب الثقيلة.';
+      } else if (fps === 180) {
+        score = 81;
+        msg = '180 FPS يعطي سلاسة عالية لكنه يضاعف حجم الملف؛ 60 FPS هو الأكثر توازناً.';
+      }
+
+      if (disp === 'all') {
+        score = Math.max(48, score - 12);
+        msg = 'وضع جميع الشاشات يلتقط مساحة العرض كاملة (يحد الفريمات تلقائياً إلى 60 FPS للاستقرار).';
+      }
+
+      const color = score >= 90 ? '#38B881' : (score >= 75 ? '#5E8ED9' : '#CFA242');
+      const label = score >= 90 ? 'ممتاز ومستقر' : (score >= 75 ? 'جيد ومتوازن' : 'ضغط ملحوظ');
+      box.style.borderRightColor = color;
+      scoreEl.textContent = 'التقييم المتوقع: ' + label + ' (' + score + '%)';
+      subEl.textContent = msg;
+    }
+
+    function autoTuneSim() {
+      document.getElementById('simRes').value = '1080';
+      document.getElementById('simFps').value = '60';
+      document.getElementById('simDisp').value = 'primary';
+      recalcAdvisor();
+      showToast('تم تطبيق أفضل إعداد موزون (1080p • 60 FPS • الشاشة الرئيسية)');
+    }
+
+    function toggleTmItem(el) {
+      const on = el.classList.toggle('is-on');
+      const st = el.querySelector('.tm-state');
+      if (st) st.textContent = on ? 'محمي بالكامل' : 'قابل للإغلاق';
+    }
+
+    function updateHudSim() {
+      const op = parseInt(document.getElementById('simHudOpacity').value, 10);
+      const numOnly = document.getElementById('simHudNumOnly').checked || op === 0;
+      const col = document.getElementById('simHudColor').value;
+      const pill = document.getElementById('liveHudPill');
+      document.getElementById('simHudOpVal').textContent = op + '%';
+
+      if (numOnly) {
+        pill.style.backgroundColor = 'transparent';
+        pill.style.borderColor = 'transparent';
+      } else {
+        pill.style.backgroundColor = 'rgba(12, 16, 28, ' + (op / 100).toFixed(2) + ')';
+        pill.style.borderColor = 'rgba(139, 120, 214, ' + Math.max(0.06, (op / 100) * 0.28).toFixed(2) + ')';
+      }
+
+      const defaults = { hFps: '#38B881', hGpu: '#5E8ED9', hTmp: '#38B881', hCpu: '#B9A8F5', hPng: '#38B881' };
+      Object.keys(defaults).forEach(id => {
+        document.getElementById(id).style.color = col || defaults[id];
+      });
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyCode() {
+      const code = 'MK442';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code)
+          .then(() => showToast('تم نسخ كود الشوب MK442'))
+          .catch(() => fallbackCopy(code));
+      } else {
+        fallbackCopy(code);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast('تم نسخ كود الشوب MK442');
+    }
+
+    if (location.hash === '#guide') openView('guide', false);
+  </script>
+</body>
+</html>
