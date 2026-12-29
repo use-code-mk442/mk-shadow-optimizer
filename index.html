@@ -1,0 +1,3042 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MK Shadow Optimizer v8.2 Studio — Mk Sizaro</title>
+  <meta name="description" content="MK Shadow Optimizer v8.2 Studio لويندوز 10 و 11 من تطوير Mk Sizaro (MK442). واجهة MK Shadow العائمة بأيقونات ملونة وأصوات واجهة رايقة، ميزة MK442 لتخفيف اللاق وتثبيت البنق، إغلاق فوري للـ FFmpeg بعد End Task، أوتو كليكر مطوّر لكل أزرار الماوس والكيبورد، تخصيص Alt+Z بالكامل، وفك فريمات روبلوكس فوق 5000+ FPS." />
+  <meta name="theme-color" content="#060811" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #060811;
+      --bg-surface: #0B101D;
+      --bg-panel: #11182B;
+      --bg-inset: #080B15;
+
+      --border: rgba(148, 163, 214, 0.11);
+      --border-strong: rgba(154, 168, 224, 0.24);
+
+      --purple: #8B72E8;
+      --purple-deep: #4C3896;
+      --purple-soft: rgba(139, 114, 232, 0.15);
+      --purple-border: rgba(155, 134, 240, 0.36);
+      --purple-text: #D2C7FF;
+
+      --blue: #5EA0F5;
+      --blue-deep: #244B8C;
+      --blue-soft: rgba(94, 160, 245, 0.15);
+      --blue-border: rgba(114, 174, 248, 0.34);
+      --blue-text: #C2DCFF;
+
+      --green: #38C98D;
+      --green-soft: rgba(56, 201, 141, 0.14);
+      --green-border: rgba(56, 201, 141, 0.36);
+
+      --amber: #E5B44B;
+      --amber-soft: rgba(229, 180, 75, 0.14);
+      --amber-border: rgba(229, 180, 75, 0.34);
+
+      --red: #F06A7A;
+
+      --text: #F2F5FC;
+      --text-secondary: #A4AEC4;
+      --text-muted: #6E7894;
+
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --sans: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      min-height: 100vh;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Keyframes */
+    @keyframes heroRise {
+      from { opacity: 0; transform: translate3d(0, 20px, 0) scale(0.985); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+
+    @keyframes viewFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+
+    @keyframes scrollCueBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+
+    @keyframes ringSpinA {
+      from { transform: translate3d(-50%, -50%, -70px) rotateX(68deg) rotateZ(0deg); }
+      to { transform: translate3d(-50%, -50%, -70px) rotateX(68deg) rotateZ(360deg); }
+    }
+
+    @keyframes ringSpinB {
+      from { transform: translate3d(-50%, -50%, -95px) rotateX(74deg) rotateY(16deg) rotateZ(360deg); }
+      to { transform: translate3d(-50%, -50%, -95px) rotateX(74deg) rotateY(16deg) rotateZ(0deg); }
+    }
+
+    @keyframes portalSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes soundWave {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1); }
+    }
+
+    @keyframes chipFloat {
+      0%, 100% { margin-top: 0px; }
+      50% { margin-top: -6px; }
+    }
+
+    .h-anim { opacity: 0; animation: heroRise 0.62s var(--ease) forwards; }
+    .d-1 { animation-delay: 0.05s; }
+    .d-2 { animation-delay: 0.13s; }
+    .d-3 { animation-delay: 0.21s; }
+    .d-4 { animation-delay: 0.29s; }
+    .d-5 { animation-delay: 0.37s; }
+
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      transition: opacity 0.54s var(--ease), transform 0.54s var(--ease);
+    }
+    .reveal.in-view { opacity: 1; transform: translate3d(0, 0, 0); }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 70;
+      background: rgba(6, 8, 17, 0.92);
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    header.scrolled {
+      border-bottom-color: rgba(139, 114, 232, 0.32);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.52);
+    }
+
+    .nav-bar {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      border: 1px solid var(--purple-border);
+      background: #0C101B;
+      box-shadow: 0 0 16px rgba(139, 114, 232, 0.25);
+      transition: transform 0.22s var(--ease);
+    }
+    .brand:hover img { transform: scale(1.07) rotate(-4deg); }
+
+    .brand-title { font-size: 15.5px; font-weight: 700; letter-spacing: -0.01em; }
+
+    .ver-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--purple-text);
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      padding: 1px 7px;
+      border-radius: 6px;
+      direction: ltr;
+    }
+
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13.2px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      text-decoration: none;
+      transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .nav-btn:hover { color: var(--text); background: rgba(139, 114, 232, 0.11); }
+    .nav-btn.active { color: var(--text); background: var(--bg-panel); border-color: var(--border-strong); }
+
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+
+    .code-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.2px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+    }
+    .code-chip:hover { border-color: var(--purple-border); background: var(--purple-soft); color: var(--text); }
+    .code-chip .mono { color: var(--purple-text); font-weight: 700; }
+
+    .nav-dl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 15px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #644CC9 0%, #2C5FB8 100%);
+      border: 1px solid rgba(210, 199, 255, 0.30);
+      color: #F8FAFC;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(92, 68, 196, 0.35);
+      transition: transform 0.18s var(--ease), filter 0.18s ease;
+    }
+    .nav-dl:hover { transform: translateY(-1px); filter: brightness(1.1); }
+
+    /* Views */
+    .view { display: none; }
+    .view.active { display: block; animation: viewFade 0.28s var(--ease); }
+
+    /* ==================== 1. HERO ==================== */
+    .hero-backdrop {
+      position: relative;
+      background-image:
+        radial-gradient(ellipse 68% 490px at 78% -10%, rgba(92, 68, 196, 0.30), transparent 72%),
+        radial-gradient(ellipse 58% 430px at 18% 0%, rgba(44, 95, 184, 0.26), transparent 72%),
+        linear-gradient(to bottom, rgba(11, 16, 29, 0.30) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to left, rgba(148, 163, 214, 0.036) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 214, 0.036) 1px, transparent 1px);
+      background-size: 50px 50px;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0) 88%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0) 88%);
+      pointer-events: none;
+    }
+
+    .hero {
+      padding: 68px 0 54px;
+      text-align: center;
+    }
+
+    .hero-inner { max-width: 840px; margin: 0 auto; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 12.6px;
+      font-weight: 600;
+      color: var(--blue-text);
+      background: linear-gradient(90deg, rgba(44, 95, 184, 0.26), rgba(92, 68, 196, 0.28));
+      border: 1px solid var(--purple-border);
+      padding: 5px 15px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+      box-shadow: 0 0 24px rgba(100, 76, 201, 0.22);
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+      animation: dotPulse 2.2s ease-in-out infinite;
+    }
+
+    .hero h1 {
+      font-size: clamp(31px, 4.8vw, 50px);
+      font-weight: 700;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span { color: #B4C4E8; font-weight: 600; }
+
+    .hero-desc {
+      font-size: 15.8px;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 28px;
+      line-height: 1.82;
+    }
+
+    .cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .btn-primary {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 26px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #644CC9 0%, #2C5FB8 100%);
+      border: 1px solid rgba(210, 199, 255, 0.36);
+      color: #F8FAFC;
+      font-family: inherit;
+      font-size: 14.8px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(48, 36, 112, 0.62);
+      transition: transform 0.22s var(--ease), border-color 0.2s ease, filter 0.2s ease, box-shadow 0.22s ease;
+    }
+
+    .btn-primary::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 28%, rgba(255,255,255,0.22) 50%, transparent 72%);
+      transform: translateX(130%);
+      transition: transform 0.65s var(--ease);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px) scale(1.015);
+      border-color: rgba(210, 199, 255, 0.62);
+      filter: brightness(1.09);
+      box-shadow: 0 14px 36px rgba(92, 68, 196, 0.56);
+    }
+    .btn-primary:hover::after { transform: translateX(-130%); }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 19px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease);
+    }
+    .btn-ghost:hover { background: var(--bg-panel); border-color: var(--purple-border); transform: translateY(-1px); }
+
+    .meta-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12.6px;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+    }
+    .meta-sep { width: 3px; height: 3px; border-radius: 50%; background: #526082; }
+
+    .scroll-cue {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--purple-text);
+      background: linear-gradient(90deg, rgba(139, 114, 232, 0.18), rgba(94, 160, 245, 0.18));
+      border: 1px solid var(--purple-border);
+      padding: 8px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 0 24px rgba(139, 114, 232, 0.18);
+      animation: scrollCueBob 2.2s ease-in-out infinite;
+    }
+
+    /* ==================== 2. 3D / 4D HYPER-SCROLL CINEMA (6 CHAPTERS + FINALE DOWNLOAD PORTAL!) ==================== */
+    .scroll-cinema {
+      position: relative;
+      height: 620vh;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cinema-sticky {
+      position: sticky;
+      top: 54px;
+      height: calc(100vh - 54px);
+      min-height: 640px;
+      max-height: 920px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      padding: 14px 0 16px;
+      isolation: isolate;
+    }
+
+    /* 4D Live Warp Starfield & Energy Streams Canvas */
+    #warpCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* 3D Perspective Floor Horizon Grid (moves smoothly with scroll!) */
+    .horizon-floor {
+      position: absolute;
+      left: -25%;
+      right: -25%;
+      bottom: -80px;
+      height: 46%;
+      z-index: 1;
+      pointer-events: none;
+      perspective: 520px;
+      overflow: hidden;
+    }
+
+    .horizon-grid {
+      width: 100%;
+      height: 220%;
+      transform: rotateX(74deg) translateY(0px);
+      transform-origin: center top;
+      background-image:
+        linear-gradient(to left, rgba(139, 114, 232, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(94, 160, 245, 0.18) 1px, transparent 1px);
+      background-size: 64px 52px;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.75) 36%, rgba(0,0,0,0) 94%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.75) 36%, rgba(0,0,0,0) 94%);
+      will-change: transform;
+    }
+
+    /* Dynamic Chapter Aura behind the 3D Stage */
+    .cinema-aura {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 52% 48% at 32% 52%, rgba(110, 82, 224, 0.24), transparent 70%),
+        radial-gradient(ellipse 46% 42% at 72% 46%, rgba(56, 134, 232, 0.18), transparent 70%);
+      transition: opacity 0.4s ease;
+    }
+
+    /* Supersonic Jet Flight Path */
+    .flight-layer {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      max-width: 1120px;
+      height: 86px;
+      margin: 0 auto 2px;
+      padding: 0 20px;
+      flex-shrink: 0;
+    }
+
+    .flight-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .flight-hud-row {
+      position: absolute;
+      top: 2px;
+      left: 20px;
+      right: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .flight-hud-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: rgba(11, 16, 29, 0.88);
+      border: 1px solid var(--purple-border);
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--blue-text);
+      direction: ltr;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.42);
+    }
+
+    .flight-hud-badge strong { color: var(--green); }
+    .flight-hud-badge .hud-z { color: var(--purple-text); }
+
+    /* Main 3D Stage Grid */
+    .cinema-stage {
+      position: relative;
+      z-index: 6;
+      flex: 1;
+      display: grid;
+      grid-template-columns: 0.88fr 1.22fr;
+      gap: 32px;
+      align-items: center;
+      min-height: 0;
+    }
+
+    /* Right Side: Kinetic 3D Story Copy */
+    .story-col {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      perspective: 900px;
+    }
+
+    .story-scene {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      will-change: transform, opacity;
+      transform-style: preserve-3d;
+    }
+
+    .story-scene.is-active { pointer-events: auto; }
+
+    .scene-step-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 7px;
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      font-family: var(--mono);
+      font-size: 11.2px;
+      font-weight: 700;
+      color: var(--purple-text);
+      margin-bottom: 14px;
+      box-shadow: 0 4px 18px rgba(100, 76, 201, 0.22);
+    }
+
+    .scene-step-pill.green { background: var(--green-soft); border-color: var(--green-border); color: var(--green); }
+    .scene-step-pill.blue { background: var(--blue-soft); border-color: var(--blue-border); color: var(--blue-text); }
+    .scene-step-pill.gold { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+
+    .story-scene h2 {
+      font-size: clamp(23px, 2.8vw, 33px);
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--text);
+      margin-bottom: 13px;
+      letter-spacing: -0.015em;
+    }
+
+    .story-scene p {
+      font-size: 14.6px;
+      color: var(--text-secondary);
+      line-height: 1.84;
+      margin-bottom: 17px;
+    }
+
+    .story-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.4px;
+      color: #D8E0F2;
+    }
+
+    .story-points li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: rgba(17, 24, 43, 0.56);
+      border: 1px solid rgba(148, 163, 214, 0.11);
+    }
+
+    .story-points li::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--purple), var(--blue));
+      box-shadow: 0 0 10px var(--purple);
+      flex-shrink: 0;
+    }
+
+    /* Left Side: TRUE MULTI-LAYER 3D / 4D HOLOGRAPHIC STAGE */
+    .cinema-device-wrap {
+      position: relative;
+      perspective: 1350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 8px;
+    }
+
+    .cinema-3d-rig {
+      position: relative;
+      width: 100%;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    /* Orbiting 3D Holographic Rings behind the device (Z-axis depth!) */
+    .holo-ring {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: 50%;
+      pointer-events: none;
+      transform-style: preserve-3d;
+    }
+
+    .holo-ring-a {
+      width: 540px;
+      height: 540px;
+      border: 1.5px dashed rgba(139, 114, 232, 0.34);
+      box-shadow: 0 0 40px rgba(139, 114, 232, 0.14), inset 0 0 30px rgba(94, 160, 245, 0.10);
+      animation: ringSpinA 24s linear infinite;
+    }
+
+    .holo-ring-b {
+      width: 630px;
+      height: 630px;
+      border: 1px solid rgba(56, 201, 141, 0.22);
+      animation: ringSpinB 32s linear infinite;
+    }
+
+    /* 3D Chassis Depth Slab (gives real physical 3D thickness!) */
+    .device-depth-slab {
+      position: absolute;
+      inset: 4px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(76, 56, 150, 0.45), rgba(36, 75, 140, 0.45));
+      border: 1px solid rgba(155, 134, 240, 0.28);
+      transform: translateZ(-22px);
+      pointer-events: none;
+      box-shadow: 0 36px 80px rgba(0, 0, 0, 0.72);
+    }
+
+    /* Floating 3D Satellite Chips popping OUT in front of the app (translateZ +55px to +80px!) */
+    .sat-chip {
+      position: absolute;
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border-radius: 11px;
+      background: rgba(12, 17, 32, 0.94);
+      border: 1px solid var(--purple-border);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.56), 0 0 22px rgba(139, 114, 232, 0.22);
+      font-size: 11.8px;
+      font-weight: 700;
+      color: var(--text);
+      pointer-events: none;
+      will-change: transform;
+      animation: chipFloat 3.6s ease-in-out infinite;
+    }
+
+    .sat-chip .sat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+    }
+
+    .sat-chip-1 {
+      top: -16px;
+      right: 18px;
+      transform: translateZ(62px);
+      border-color: var(--green-border);
+    }
+
+    .sat-chip-2 {
+      bottom: -16px;
+      left: 22px;
+      transform: translateZ(78px);
+      border-color: var(--blue-border);
+      animation-delay: -1.4s;
+    }
+
+    .sat-chip-3 {
+      top: 42%;
+      left: -24px;
+      transform: translateZ(54px);
+      border-color: var(--purple-border);
+      animation-delay: -2.3s;
+    }
+
+    /* Main 3D App Frame */
+    .cinema-device {
+      position: relative;
+      background: #0A0E1A;
+      border: 1.5px solid rgba(155, 134, 240, 0.38);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow:
+        0 28px 70px rgba(0, 0, 0, 0.65),
+        0 0 38px rgba(100, 76, 201, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transform-style: preserve-3d;
+    }
+
+    /* 4D Dynamic Light Sheen that glides across the 3D glass as you scroll! */
+    .device-sheen {
+      position: absolute;
+      inset: 0;
+      z-index: 15;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 22%, rgba(200, 189, 247, 0.10) 46%, rgba(184, 210, 250, 0.16) 50%, transparent 74%);
+      transform: translateX(100%);
+      will-change: transform;
+    }
+
+    .cinema-winbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: linear-gradient(90deg, #101629, #131630);
+      border-bottom: 1px solid var(--border);
+      font-size: 11.6px;
+      color: var(--text-secondary);
+    }
+
+    .cinema-winbar-right { display: flex; align-items: center; gap: 8px; }
+    .cinema-winbar-right img { width: 16px; height: 16px; border-radius: 4px; }
+
+    .cinema-screen-stack {
+      position: relative;
+      height: 382px;
+      background: #070A13;
+      overflow: hidden;
+      perspective: 900px;
+    }
+
+    .screen-scene {
+      position: absolute;
+      inset: 0;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      will-change: transform, opacity;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .screen-scene.is-active { pointer-events: auto; }
+
+    /* Screen 0: v8.2 Studio Floating 3-Panel + Soundwaves */
+    .mk-mock {
+      display: grid;
+      grid-template-columns: 44px 136px 1fr;
+      gap: 9px;
+      height: 100%;
+    }
+
+    .mk-rail {
+      background: #0D1222;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .mk-rail-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #131A2E;
+      border: 1px solid rgba(148, 163, 214, 0.14);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+    }
+
+    .mk-rail-dot.on {
+      background: linear-gradient(135deg, #644CC9, #2C5FB8);
+      border-color: var(--purple-border);
+      box-shadow: 0 0 14px rgba(100, 76, 201, 0.45);
+    }
+
+    .mk-nav {
+      background: #0D1222;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mk-nav-cat { font-size: 9.5px; color: var(--text-muted); font-weight: 700; margin-top: 4px; padding: 0 5px; }
+    .mk-nav-row { font-size: 11px; color: var(--text-secondary); padding: 5px 8px; border-radius: 7px; }
+    .mk-nav-row.on { background: rgba(100, 76, 201, 0.24); color: #EFF2F9; font-weight: 700; border: 1px solid var(--purple-border); }
+
+    .mk-canvas { display: flex; flex-direction: column; gap: 8px; }
+
+    .mk-banner {
+      background: linear-gradient(90deg, rgba(44, 95, 184, 0.30), rgba(100, 76, 201, 0.32));
+      border: 1px solid var(--purple-border);
+      border-radius: 11px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.4px;
+      font-weight: 700;
+    }
+
+    .sound-bars {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      height: 15px;
+    }
+    .sound-bars i {
+      display: block;
+      width: 3px;
+      height: 100%;
+      border-radius: 99px;
+      background: var(--green);
+      animation: soundWave 1.1s ease-in-out infinite;
+    }
+    .sound-bars i:nth-child(2) { animation-delay: 0.18s; background: var(--blue); }
+    .sound-bars i:nth-child(3) { animation-delay: 0.35s; background: var(--purple); }
+    .sound-bars i:nth-child(4) { animation-delay: 0.52s; background: var(--green); }
+
+    .mk-cards-2x2 { flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .mk-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .mk-card h4 { font-size: 12px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .mk-card span { font-size: 10.4px; color: var(--text-muted); line-height: 1.5; }
+    .mk-card-tag {
+      align-self: flex-start;
+      margin-top: 6px;
+      font-family: var(--mono);
+      font-size: 9.8px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--blue-soft);
+      color: var(--blue-text);
+    }
+
+    /* Screen 1: MK442 Lag Reducer */
+    .lag-hero-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 10px;
+      align-items: center;
+      background: linear-gradient(135deg, #0D1324, #12122B);
+      border: 1px solid var(--purple-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+    }
+    .ping-big { font-family: var(--mono); font-size: 28px; font-weight: 700; direction: ltr; }
+    .ping-lbl { font-size: 11px; color: var(--text-muted); }
+
+    .route-bars { display: flex; flex-direction: column; gap: 9px; margin: 11px 0; }
+    .route-item { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; }
+    .route-top { display: flex; justify-content: space-between; font-size: 11.6px; margin-bottom: 6px; }
+    .route-track { height: 7px; border-radius: 99px; background: rgba(148, 163, 214, 0.14); overflow: hidden; }
+    .route-fill { height: 100%; border-radius: 99px; transform-origin: right center; will-change: transform; }
+
+    .lag-badges { display: flex; gap: 7px; flex-wrap: wrap; }
+    .lag-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 7px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease);
+    }
+    .lag-badge.lit {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green);
+      transform: translateY(-1px);
+    }
+
+    /* Screen 2: Job Object + Feather + RAM */
+    .job-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px; }
+    .proc-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 11px; border-radius: 8px; background: #0E1426;
+      border: 1px solid var(--border); font-size: 12px; margin-top: 8px;
+    }
+    .ram-meter-big { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 10px; }
+    .mini-stat { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 8px; text-align: center; }
+    .mini-stat strong { display: block; font-family: var(--mono); font-size: 18px; color: var(--text); direction: ltr; }
+    .mini-stat span { font-size: 10.5px; color: var(--text-muted); }
+
+    /* Screen 3: Alt+Z + AutoClicker */
+    .ov-mini-group { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 11px; padding: 10px 12px; margin-bottom: 9px; }
+    .ov-mini-title { font-size: 10.8px; font-weight: 700; color: var(--blue-text); margin-bottom: 7px; }
+    .ov-mini-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ov-mini-pill { font-size: 11.2px; padding: 5px 10px; border-radius: 7px; background: var(--bg-panel); border: 1px solid var(--border-strong); color: var(--text); }
+    .ov-mini-pill.acc { background: var(--purple-soft); border-color: var(--purple-border); color: var(--purple-text); }
+
+    .ac-mini-box {
+      background: linear-gradient(90deg, rgba(44, 95, 184, 0.25), rgba(100, 76, 201, 0.28));
+      border: 1px solid var(--purple-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Screen 4: Roblox 5000+ FPS Radial Hologram Gauge */
+    .rbx-holo-stage {
+      display: grid;
+      grid-template-columns: 158px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: linear-gradient(135deg, #0B1420, #0D1224);
+      border: 1px solid var(--green-border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .rbx-gauge-wrap {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      margin: 0 auto;
+    }
+
+    .rbx-gauge-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .rbx-gauge-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .rbx-fps-num {
+      font-family: var(--mono);
+      font-size: 27px;
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1.05;
+      direction: ltr;
+    }
+
+    .hud-preview-strip {
+      direction: ltr;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #060912;
+      border: 1px solid var(--purple-border);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Screen 5 (GRAND FINALE!): 3D Launch Download Portal */
+    .finale-portal {
+      position: relative;
+      height: 100%;
+      border-radius: 14px;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(100, 76, 201, 0.32), transparent 64%),
+        radial-gradient(circle at 50% 78%, rgba(56, 201, 141, 0.18), transparent 60%),
+        #0A0F1D;
+      border: 1px solid var(--purple-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .portal-orbit {
+      position: relative;
+      width: 92px;
+      height: 92px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+
+    .portal-ring-spin {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      border-top-color: var(--purple);
+      border-right-color: var(--blue);
+      border-bottom-color: var(--green);
+      animation: portalSpin 4s linear infinite;
+    }
+
+    .portal-orbit img {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      border: 1px solid var(--purple-border);
+      box-shadow: 0 0 28px rgba(139, 114, 232, 0.55);
+    }
+
+    .finale-portal h3 { font-size: 19px; font-weight: 700; color: white; margin-bottom: 6px; }
+    .finale-portal p { font-size: 12.6px; color: var(--text-secondary); max-width: 420px; margin-bottom: 16px; }
+
+    /* Bottom Video Scrubber Bar */
+    .cinema-scrubber {
+      position: relative;
+      z-index: 8;
+      width: 100%;
+      max-width: 1120px;
+      margin: 8px auto 0;
+      padding: 0 20px;
+      flex-shrink: 0;
+    }
+
+    .scrubber-track {
+      position: relative;
+      height: 5px;
+      border-radius: 99px;
+      background: rgba(148, 163, 214, 0.16);
+      overflow: hidden;
+      margin-bottom: 9px;
+    }
+
+    .scrubber-fill {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #38C98D, #5EA0F5, #8B72E8);
+      transform-origin: right center;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+
+    .scrubber-chapters {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 7px;
+    }
+
+    .chap-btn {
+      background: rgba(11, 16, 29, 0.72);
+      border: 1px solid rgba(148, 163, 214, 0.10);
+      border-radius: 8px;
+      padding: 6px 6px;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 11.2px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, transform 0.16s var(--ease);
+    }
+
+    .chap-btn:hover { color: var(--text); border-color: var(--purple-border); transform: translateY(-1px); }
+    .chap-btn.active {
+      color: var(--text);
+      background: linear-gradient(135deg, rgba(100, 76, 201, 0.34), rgba(44, 95, 184, 0.32));
+      border-color: var(--purple-border);
+      box-shadow: 0 4px 16px rgba(100, 76, 201, 0.28);
+    }
+
+    /* ==================== 3. INTERACTIVE SANDBOX & REST OF PAGE ==================== */
+    .section {
+      padding: 70px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header { max-width: 700px; margin-bottom: 32px; }
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--purple-text);
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .section-header h2 {
+      font-size: clamp(23px, 3vw, 31px);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .section-header p { font-size: 14.6px; color: var(--text-secondary); }
+
+    .app-window {
+      background: #0A0E1A;
+      border: 1px solid rgba(155, 134, 240, 0.26);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 24px 58px rgba(0, 0, 0, 0.54);
+    }
+
+    .win-body { display: grid; grid-template-columns: 230px 1fr; min-height: 380px; }
+    .win-sidebar {
+      background: #0C1120;
+      border-left: 1px solid var(--border);
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .win-side-group { display: flex; flex-direction: column; gap: 4px; }
+    .win-side-lbl { font-size: 10.5px; font-weight: 700; color: var(--text-muted); padding: 4px 8px 3px; }
+
+    .win-nav-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      width: 100%; padding: 8px 10px; border-radius: 8px; background: transparent;
+      border: 1px solid transparent; color: var(--text-secondary); font-family: inherit;
+      font-size: 12.4px; font-weight: 500; text-align: right; cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .win-nav-item:hover { background: rgba(139, 114, 232, 0.10); color: var(--text); }
+    .win-nav-item.active {
+      background: linear-gradient(90deg, rgba(44, 95, 184, 0.26), rgba(100, 76, 201, 0.30));
+      border-color: var(--purple-border); color: var(--text); font-weight: 700;
+    }
+
+    .pill-green { font-family: var(--mono); font-size: 9.5px; font-weight: 700; color: var(--green); background: var(--green-soft); border: 1px solid var(--green-border); padding: 1px 6px; border-radius: 4px; direction: ltr; }
+    .pill-purple { font-family: var(--mono); font-size: 9.5px; font-weight: 700; color: var(--purple-text); background: var(--purple-soft); border: 1px solid var(--purple-border); padding: 1px 6px; border-radius: 4px; direction: ltr; }
+    .pill-amber { font-family: var(--mono); font-size: 9.5px; font-weight: 700; color: var(--amber); background: var(--amber-soft); border: 1px solid var(--amber-border); padding: 1px 6px; border-radius: 4px; direction: ltr; }
+
+    .win-main { padding: 18px 20px; background: #080B15; }
+    .sim-pane { display: none; }
+    .sim-pane.active { display: block; animation: viewFade 0.22s var(--ease); }
+
+    .pane-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-wrap: wrap; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .pane-head h3 { font-size: 15px; font-weight: 700; color: var(--text); }
+    .pane-head span { font-size: 12px; color: var(--text-muted); }
+
+    .small-btn {
+      background: linear-gradient(135deg, rgba(100, 76, 201, 0.38), rgba(44, 95, 184, 0.38));
+      border: 1px solid var(--purple-border); color: var(--text); font-family: inherit;
+      font-size: 12px; font-weight: 700; padding: 7px 14px; border-radius: var(--radius-sm);
+      cursor: pointer; white-space: nowrap;
+      transition: border-color 0.16s ease, filter 0.16s ease, transform 0.15s var(--ease);
+    }
+    .small-btn:hover { border-color: rgba(210, 199, 255, 0.62); filter: brightness(1.1); transform: translateY(-1px); }
+
+    .sim-select {
+      width: 100%; background: var(--bg-panel); border: 1px solid var(--border-strong);
+      color: var(--text); font-family: inherit; font-size: 12.5px; padding: 8px 10px;
+      border-radius: var(--radius-sm); outline: none; cursor: pointer;
+    }
+
+    .sim-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+    .sim-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+    .sim-box { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; }
+    .sim-log {
+      background: var(--bg-inset); border: 1px solid var(--border); border-radius: var(--radius-sm);
+      padding: 9px 12px; font-size: 12px; color: var(--text-secondary);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
+
+    .range-wrap {
+      display: flex; align-items: center; gap: 9px; background: var(--bg-surface);
+      border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 7px 10px;
+      font-size: 12px; color: var(--text-secondary);
+    }
+    .range-wrap input[type="range"] { flex: 1; accent-color: #8B72E8; cursor: pointer; }
+
+    .check-pill {
+      display: inline-flex; align-items: center; gap: 7px; background: var(--bg-surface);
+      border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 7px 10px;
+      font-size: 11.8px; color: var(--text); cursor: pointer; user-select: none;
+    }
+    .check-pill input[type="checkbox"] { accent-color: #8B72E8; }
+
+    .sim-reorder-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 11px; }
+    .sim-reorder-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 7px 10px; border-radius: 8px; background: var(--bg-surface);
+      border: 1px solid var(--border); font-size: 12px;
+    }
+    .sim-arrow-btn {
+      background: var(--bg-panel); border: 1px solid var(--border-strong); color: var(--text);
+      width: 24px; height: 22px; border-radius: 5px; cursor: pointer; font-size: 10px;
+    }
+    .sim-arrow-btn:hover { border-color: var(--purple-border); }
+
+    /* Feature Modules Grid */
+    .modules-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .module-card {
+      background: linear-gradient(180deg, #0D1221 0%, #0A0E19 100%);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      transition: transform 0.24s var(--ease), border-color 0.22s ease, box-shadow 0.24s ease;
+    }
+    .module-card:hover { transform: translateY(-4px); border-color: var(--purple-border); box-shadow: 0 16px 38px rgba(8, 10, 26, 0.65); }
+    .module-card.blue-tint:hover { border-color: var(--blue-border); }
+    .module-card.green-tint { border-color: rgba(56, 201, 141, 0.26); }
+    .module-card.green-tint:hover { border-color: rgba(56, 201, 141, 0.52); }
+
+    .module-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .module-num { font-family: var(--mono); font-size: 12px; color: var(--text-muted); }
+    .module-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--purple-soft); border: 1px solid var(--purple-border);
+      display: grid; place-items: center; color: var(--purple-text);
+    }
+    .module-card.blue-tint .module-icon { background: var(--blue-soft); border-color: var(--blue-border); color: var(--blue-text); }
+    .module-card.green-tint .module-icon { background: var(--green-soft); border-color: var(--green-border); color: var(--green); }
+
+    .module-card h3 { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+    .module-card p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.76; }
+
+    .spec-list {
+      list-style: none; display: flex; flex-direction: column; gap: 7px;
+      padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; color: var(--text-secondary);
+    }
+    .spec-list li { display: flex; align-items: flex-start; gap: 8px; }
+    .spec-list li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--purple); opacity: 0.78; margin-top: 9px; flex-shrink: 0; }
+    .module-card.blue-tint .spec-list li::before { background: var(--blue); }
+    .module-card.green-tint .spec-list li::before { background: var(--green); }
+
+    .beta-strip {
+      margin-top: 16px; background: var(--bg-surface); border: 1px solid var(--border);
+      border-right: 2px solid var(--amber); border-radius: var(--radius-lg); padding: 20px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    }
+    .beta-strip-text { max-width: 720px; }
+    .beta-strip-head { display: flex; align-items: center; gap: 10px; margin-bottom: 5px; }
+    .beta-strip h3 { font-size: 16px; font-weight: 700; color: var(--text); }
+    .beta-strip p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.72; }
+
+    /* Changelog */
+    .changelog-list { display: flex; flex-direction: column; gap: 12px; }
+    .release-row {
+      display: grid; grid-template-columns: 155px 1fr; gap: 18px; padding: 18px 20px;
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+      align-items: start; transition: border-color 0.18s ease, transform 0.18s var(--ease);
+    }
+    .release-row:hover { border-color: var(--blue-border); transform: translateY(-1px); }
+    .release-row.latest {
+      border-color: var(--purple-border);
+      background: linear-gradient(90deg, rgba(11, 16, 29, 1) 0%, rgba(23, 19, 44, 0.94) 100%);
+    }
+    .release-tag { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--text); direction: ltr; text-align: right; }
+    .release-row.latest .release-tag { color: var(--purple-text); }
+    .release-sub { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
+    .release-notes { font-size: 13.5px; color: var(--text-secondary); line-height: 1.78; }
+
+    /* Download Band & Footer */
+    .dl-band {
+      margin: 56px 0 42px; padding: 34px 30px; border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(44, 95, 184, 0.20) 0%, rgba(100, 76, 201, 0.26) 100%);
+      border: 1px solid var(--purple-border);
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+      box-shadow: 0 18px 46px rgba(18, 14, 48, 0.48);
+    }
+    .dl-band h2 { font-size: 23px; font-weight: 700; margin-bottom: 5px; }
+    .dl-band p { font-size: 14px; color: var(--text-secondary); }
+
+    footer { border-top: 1px solid var(--border); padding: 26px 0 72px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted); }
+    .footer-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; transition: color 0.15s ease; }
+    .footer-links a:hover { color: var(--purple-text); }
+
+    /* Guide View */
+    .guide-wrap { padding: 44px 0 64px; }
+    .guide-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .guide-head h1 { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+    .guide-head p { font-size: 14px; color: var(--text-secondary); }
+
+    .doc-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 24px; }
+    .doc-tab {
+      background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-secondary);
+      font-family: inherit; font-size: 13px; font-weight: 500; padding: 8px 14px;
+      border-radius: var(--radius-sm); cursor: pointer;
+    }
+    .doc-tab:hover { color: var(--text); border-color: var(--border-strong); }
+    .doc-tab.active {
+      background: linear-gradient(135deg, #644CC9 0%, #2C5FB8 100%);
+      color: #F8FAFC; border-color: rgba(210, 199, 255, 0.36); font-weight: 700;
+    }
+    .doc-panel { display: none; }
+    .doc-panel.active { display: block; animation: viewFade 0.22s var(--ease); }
+
+    .step-list { display: flex; flex-direction: column; gap: 12px; }
+    .step-row { display: grid; grid-template-columns: 36px 1fr; gap: 14px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px; align-items: start; }
+    .step-idx { width: 28px; height: 28px; border-radius: 7px; background: var(--purple-soft); border: 1px solid var(--purple-border); font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--purple-text); display: grid; place-items: center; margin-top: 2px; }
+    .step-row h3 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .step-row p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.75; }
+
+    .kbd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px; }
+    .kbd-box { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 13px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .kbd-label { font-size: 13px; color: var(--text-secondary); }
+    kbd { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--blue-text); background: var(--bg-panel); border: 1px solid var(--blue-border); border-bottom-width: 2px; padding: 3px 8px; border-radius: 5px; direction: ltr; white-space: nowrap; }
+
+    /* Floating Bar & Toast */
+    .floating-bar {
+      position: fixed; bottom: 18px; left: 50%; transform: translate3d(-50%, 72px, 0);
+      z-index: 60; background: rgba(13, 18, 34, 0.96); border: 1px solid var(--purple-border);
+      border-radius: 999px; padding: 6px 8px 6px 16px;
+      display: flex; align-items: center; gap: 12px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.62);
+      opacity: 0; pointer-events: none;
+      transition: transform 0.28s var(--ease), opacity 0.24s ease;
+    }
+    .floating-bar.visible { transform: translate3d(-50%, 0, 0); opacity: 1; pointer-events: auto; }
+    .floating-bar span { font-size: 12.5px; font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
+    .floating-bar a {
+      padding: 6px 15px; border-radius: 999px;
+      background: linear-gradient(135deg, #644CC9, #2C5FB8);
+      color: #F8FAFC; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap;
+    }
+
+    .toast {
+      position: fixed; top: 68px; left: 50%; transform: translate3d(-50%, -12px, 0);
+      background: #141B30; border: 1px solid var(--purple-border); color: var(--text);
+      padding: 9px 18px; border-radius: var(--radius-md); font-size: 13px; font-weight: 600;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.54); opacity: 0; pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.22s var(--ease); z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translate3d(-50%, 0, 0); }
+    .sentinel { height: 1px; width: 100%; pointer-events: none; }
+
+    /* Responsive Mobile Layout */
+    @media (max-width: 920px) {
+      .nav-links { display: none; }
+      .scroll-cinema { height: auto; padding: 36px 0; }
+      .cinema-sticky { position: static; height: auto; max-height: none; min-height: 0; overflow: visible; }
+      .flight-layer { height: 68px; margin-bottom: 12px; }
+      .cinema-stage { grid-template-columns: 1fr; gap: 18px; }
+      .story-col { min-height: 270px; }
+      .cinema-screen-stack { height: 360px; }
+      .holo-ring, .sat-chip-3 { display: none; }
+      .sat-chip-1, .sat-chip-2 { transform: none !important; position: static; margin: 4px; display: inline-flex; }
+      .scrubber-chapters { grid-template-columns: repeat(3, 1fr); }
+      .win-body, .modules-grid, .release-row, .sim-grid-2, .sim-grid-3, .kbd-grid, .rbx-holo-stage { grid-template-columns: 1fr; }
+      .win-sidebar { border-left: none; border-bottom: 1px solid var(--border); }
+      .mk-mock { grid-template-columns: 1fr; }
+      .mk-rail, .mk-nav { display: none; }
+      .floating-bar span { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      .h-anim, .reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="topSentinel" class="sentinel" aria-hidden="true"></div>
+
+  <!-- الهيدر -->
+  <header id="siteHeader">
+    <div class="nav-bar">
+      <a class="brand" onclick="openView('home')" href="#top">
+        <img src="data:image/png;base64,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" alt="MK Shadow" width="32" height="32" />
+        <span class="brand-title">MK Shadow</span>
+        <span class="ver-tag">v8.2</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل">
+        <button id="navHome" class="nav-btn active" onclick="openView('home')">الرئيسية</button>
+        <a class="nav-btn" href="#cinema" onclick="openView('home', false)">الرحلة 3D/4D</a>
+        <a class="nav-btn" href="#sandbox" onclick="openView('home', false)">جرّب الأدوات</a>
+        <a class="nav-btn" href="#features" onclick="openView('home', false)">المميزات</a>
+        <button id="navGuide" class="nav-btn" onclick="openView('guide')">الشرح والاختصارات</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="code-chip" onclick="copyCode()" title="نسخ كود الشوب">
+          <span>كود الشوب</span>
+          <span class="mono">MK442</span>
+        </button>
+        <a class="nav-dl"
+           href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+           onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.2 Studio)')">
+          تحميل
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== الصفحة الرئيسية ==================== -->
+  <main id="view-home" class="view active">
+
+    <!-- 1. الهيرو -->
+    <section class="hero-backdrop" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero">
+        <div class="hero-inner">
+          <div class="eyebrow h-anim d-1">
+            <span class="eyebrow-dot"></span>
+            <span>الإصدار v8.2 Studio متاح الآن لويندوز 10 و 11</span>
+          </div>
+
+          <h1 class="h-anim d-2">
+            أيقونات ملونة، أصوات واجهة رايقة،<br />
+            <span>وأداء خارق يطير مع لعبتك بصفر تعليق.</span>
+          </h1>
+
+          <p class="hero-desc h-anim d-3">
+            إصدار <strong>v8.2 Studio</strong> من تطوير <strong>Mk Sizaro (MK442)</strong> يجمع بين واجهة عائمة منظّمة بأيقونات ملونة حقيقية وأصوات تفاعل هادئة،
+            وميزة <strong>MK442 لتخفيف اللاق والبنق</strong>، وإغلاق فوري للـ <span class="mono">ffmpeg</span> بعد <span class="mono">End Task</span>،
+            وفك فريمات روبلوكس فوق <span class="mono">5000+ FPS</span> بأمان تام.
+          </p>
+
+          <div class="cta-row h-anim d-4">
+            <a class="btn-primary"
+               href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (الإصدار v8.2 Studio)')">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>تحميل لنظام Windows</span>
+              <span class="mono" style="font-size:12px; opacity:0.86;">v8.2</span>
+            </a>
+
+            <a class="btn-ghost" href="#cinema">
+              <span>ابدأ الجولة السينمائية 3D/4D ↓</span>
+            </a>
+
+            <button class="btn-ghost" onclick="openView('guide')">
+              <span>الشرح والاختصارات</span>
+            </button>
+          </div>
+
+          <div class="meta-line h-anim d-5">
+            <span>ملف EXE واحد</span>
+            <span class="meta-sep"></span>
+            <span>0% عمليات عالقة بعد الإغلاق</span>
+            <span class="meta-sep"></span>
+            <span>آمن 100% مع مكافحة الغش</span>
+            <span class="meta-sep"></span>
+            <span>تطوير <strong style="color:var(--text);">Mk Sizaro</strong></span>
+          </div>
+
+          <a class="scroll-cue h-anim d-5" href="#cinema">
+            <span>انزل بالسكرول للأسفل — العرض 3D/4D يتحرك معك حتى رابط التحميل بالختام ↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div id="heroEndSentinel" class="sentinel" aria-hidden="true"></div>
+
+    <!-- ==================== 2. المسرح السينمائي 3D / 4D (6 فصول شرح متكاملة + طيارة تسريع + نفق فضاء + بوابة التحميل بالختام!) ==================== -->
+    <section id="cinema" class="scroll-cinema" aria-label="العرض السينمائي 3D/4D التفاعلي مع السكرول">
+      <div id="cinemaSticky" class="cinema-sticky">
+
+        <!-- خلفية الفضاء 4D (نجوم وخطوط طاقة تسرّع مع حركة السكرول!) -->
+        <canvas id="warpCanvas" aria-hidden="true"></canvas>
+
+        <!-- أرضية الأفق ثلاثية الأبعاد 3D Grid -->
+        <div class="horizon-floor" aria-hidden="true">
+          <div id="horizonGrid" class="horizon-grid"></div>
+        </div>
+
+        <!-- هالة الإضاءة المحيطية المتغيرة لكل فصل -->
+        <div id="cinemaAura" class="cinema-aura" aria-hidden="true"></div>
+
+        <!-- مسار طيارة التسريع النفاثة مع حلقات الطاقة -->
+        <div class="flight-layer">
+          <div class="flight-hud-row">
+            <div class="flight-hud-badge">
+              <span>WARP</span>
+              <strong id="planeSpeedLabel">1.0x</strong>
+              <span>•</span>
+              <span id="planeSceneTag">CHAPTER 1 / 6</span>
+              <span>•</span>
+              <span id="planeDepthTag" class="hud-z">4D LIVE</span>
+            </div>
+            <div class="flight-hud-badge" style="direction:rtl;">
+              <span id="planeHintArabic" style="font-family:var(--sans); color:#C2DCFF;">استمر بالنزول للأسفل — جولة تفاعلية كاملة</span>
+            </div>
+          </div>
+
+          <svg class="flight-svg" viewBox="0 0 1080 88" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="trailGrad" x1="100%" y1="0%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#38C98D" stop-opacity="1" />
+                <stop offset="48%" stop-color="#8B72E8" stop-opacity="1" />
+                <stop offset="100%" stop-color="#5EA0F5" stop-opacity="1" />
+              </linearGradient>
+              <linearGradient id="jetBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#D2C7FF" />
+                <stop offset="52%" stop-color="#FFFFFF" />
+                <stop offset="100%" stop-color="#C2DCFF" />
+              </linearGradient>
+            </defs>
+
+            <!-- المسار الإرشادي المنقّط -->
+            <path d="M 1046,66 C 880,10 700,80 540,42 C 380,4 210,76 34,26"
+                  fill="none" stroke="rgba(148, 163, 214, 0.16)" stroke-width="2" stroke-dasharray="5 7" />
+
+            <!-- نقاط الفصول على المسار -->
+            <circle cx="1046" cy="66" r="3.5" fill="#8B72E8" opacity="0.7" />
+            <circle cx="835" cy="40" r="3.5" fill="#5EA0F5" opacity="0.7" />
+            <circle cx="628" cy="54" r="3.5" fill="#38C98D" opacity="0.7" />
+            <circle cx="426" cy="28" r="3.5" fill="#8B72E8" opacity="0.7" />
+            <circle cx="222" cy="48" r="3.5" fill="#38C98D" opacity="0.7" />
+            <circle cx="34" cy="26" r="5" fill="#38C98D" opacity="0.95" />
+
+            <!-- أثر التسريع المضيء -->
+            <path id="flightTrail"
+                  d="M 1046,66 C 880,10 700,80 540,42 C 380,4 210,76 34,26"
+                  fill="none" stroke="url(#trailGrad)" stroke-width="3.4" stroke-linecap="round" />
+
+            <!-- حلقة صدمة صوتية تتوسع مع السرعة -->
+            <g id="boostPlane" transform="translate(1046,66)">
+              <ellipse id="sonicRing" cx="-6" cy="0" rx="6" ry="15" fill="none" stroke="#5EA0F5" stroke-width="1.3" opacity="0.45" />
+              <polygon id="jetFlame" points="-16,0 -40,-6 -30,0 -40,6" fill="#5EA0F5" opacity="0.92" />
+              <polygon points="-14,0 -27,-3 -22,0 -27,3" fill="#38C98D" opacity="0.98" />
+              <path d="M 24,0 L -11,-13 L -5,-3 L -16,-7.5 L -13,0 L -16,7.5 L -5,3 L -11,13 Z"
+                    fill="url(#jetBodyGrad)" stroke="#4C3896" stroke-width="1.15" stroke-linejoin="round" />
+              <ellipse cx="7" cy="0" rx="5.5" ry="2.2" fill="#4C3896" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- المسرح الرئيسي: الشرح المتحرك يمين + مجسّم التطبيق ثلاثي الأبعاد 3D/4D يسار -->
+        <div class="container cinema-stage">
+          <!-- العمود الأيمن: 6 فصول شرح كاملة -->
+          <div class="story-col">
+            <!-- فصل 0 -->
+            <div class="story-scene is-active" data-scene="0">
+              <div class="scene-step-pill">01 / MK Shadow v8.2 Studio</div>
+              <h2>واجهة عائمة بأيقونات ملونة وأصوات تفاعل رايقة</h2>
+              <p>تصميم <strong>MK Shadow</strong> الخاص بـ <strong>Mk Sizaro</strong> يضع كل أداة بمكانها الصحيح: 24 أيقونة متجهة ملونة بدقة عالية، 3 لوحات عائمة مريحة للعين، وأصوات هادئة عند الدخول والخروج والتأشير بالماوس والتبديل.</p>
+              <ul class="story-points">
+                <li>أيقونات ملونة حقيقية بدلاً من الإيموجي البيضاء والمربعات</li>
+                <li>قوائم هرمية واضحة تشرح لك وش بداخل كل قسم قبل فتحه</li>
+                <li>وضع الريشة مفتوح بالكامل لتغيير الألوان والثيمات بحرية</li>
+              </ul>
+            </div>
+
+            <!-- فصل 1 -->
+            <div class="story-scene" data-scene="1">
+              <div class="scene-step-pill blue">02 / MK442 لتخفيف اللاق والبنق</div>
+              <h2>مسار أنظف وبنق أثبت في فورتنايت والألعاب التنافسية</h2>
+              <p>يفحص مسارات الشرق الأوسط (البحرين والإمارات) وأوروبا مباشرة، يفعّل <span class="mono">TCP NoDelay</span> ويلغي <span class="mono">Nagle</span>، ويعطي لعبتك أولوية حزم <span class="mono">QoS DSCP 46</span> مع حماية مسار الشرق الأوسط.</p>
+              <ul class="story-points">
+                <li>فحص فوري للبنق والتذبذب وضياع الحزم قبل دخول الجيم</li>
+                <li>توجيه تلقائي لأسرع DNS وتفريغ كاش المسارات القديمة (ARP + DNS)</li>
+                <li>زر «استعادة الافتراضي» يرجّع كل إعدادات الشبكة بضغطة واحدة</li>
+              </ul>
+            </div>
+
+            <!-- فصل 2 -->
+            <div class="story-scene" data-scene="2">
+              <div class="scene-step-pill green">03 / صفر عمليات عالقة + الرام الذكي</div>
+              <h2>حتى مع End Task يختفي محرك التصوير فوراً بأقل من 1ms</h2>
+              <p>كل عملية <span class="mono">ffmpeg</span> مربوطة بـ <span class="mono">Win32 Kernel Job Object</span> بحيث لا يعلق أي شيء بالخلفية أبداً، ومعها منظّف الرام الذكي (<span class="mono">Standby Priority 0</span>) ووضع الريشة بمؤقت <span class="mono">0.5ms</span>.</p>
+              <ul class="story-points">
+                <li>0% استهلاك كرت خارج اللعب و0% عمليات عالقة بعد الإغلاق</li>
+                <li>مسار CUDA Zero-Copy + عزل نوى التصوير (CPU Affinity)</li>
+                <li>تنظيف فوري للرام داخل اللعبة باختصار Ctrl + F1</li>
+              </ul>
+            </div>
+
+            <!-- فصل 3 -->
+            <div class="story-scene" data-scene="3">
+              <div class="scene-step-pill">04 / Alt+Z المخصص + الأوتو كليكر الشامل</div>
+              <h2>رتّب شريط Alt+Z على كيفك، وتحكّم بأقوى أوتو كليكر</h2>
+              <p>جميع أزرار <span class="mono">Alt+Z</span> بأيقونات ملونة مقسّمة بفئتين واضحتين وقابلة للإظهار والإخفاء والترتيب بالأسهم (▲/▼)، بجانب أوتو كليكر يدعم كل أزرار الماوس والكيبورد كهدف وكزر تشغيل.</p>
+              <ul class="story-points">
+                <li>قفل الماوس للشاشات المتعددة (Alt+L) + مكسر صوت لكل تطبيق</li>
+                <li>أوتو كليكر: سرعة 1–100 CPS، ضغطة مفردة/مزدوجة/مستمرة</li>
+                <li>زر تشغيل من الماوس أو الكيبورد بوضع التبديل أو الاستمرار</li>
+              </ul>
+            </div>
+
+            <!-- فصل 4 -->
+            <div class="story-scene" data-scene="4">
+              <div class="scene-step-pill green">05 / فريمات روبلوكس 5000+ و Alt+R</div>
+              <h2>اكسر حد 240 فريم في روبلوكس وتابع أداءك فوق اللعبة</h2>
+              <p>فك قفل فريمات روبلوكس حتى <span class="mono">5000</span> أو <span class="mono">9999 FPS</span> بأمان تام عبر <span class="mono">GlobalBasicSettings_13.xml</span> بدون حقن DLL، ومعرض لقطات احترافي بتحويل تيك توك <span class="mono">9:16</span> وصنع <span class="mono">GIF</span>.</p>
+              <ul class="story-points">
+                <li>حفظ نسخة أصلية تلقائياً + خيار قفل Read-Only وإغلاق تلقائي</li>
+                <li>عدّاد Alt+R بمؤشرات 1% Low و Standby RAM وحارس الحرارة</li>
+                <li>معرض سلس بنوافذ طبيعية (بدون تعويم مزعج) وزر ✕ باليمين</li>
+              </ul>
+            </div>
+
+            <!-- فصل 5 (الختام المباشر للتحميل!) -->
+            <div class="story-scene" data-scene="5">
+              <div class="scene-step-pill gold">06 / جاهز للانطلاق — v8.2 Studio</div>
+              <h2>جربت الشرح الكامل؟ حمّل MK Shadow الآن بضغطة واحدة!</h2>
+              <p>كل المزايا اللي شفتها بالرحلة في ملف <span class="mono">EXE</span> واحد خفيف، مجاني بالكامل لويندوز 10 و 11، مع تحديث تلقائي مباشر من GitHub وبدون حسابات أو إعلانات.</p>
+              <ul class="story-points">
+                <li>تطوير Mk Sizaro — كود الشوب MK442 للدعم</li>
+                <li>استعادة كاملة لأي تعديل بالنظام أو الشبكة أو روبلوكس بأي وقت</li>
+                <li>اضغط زر التحميل في البوابة ثلاثية الأبعاد على اليسار الآن!</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- العمود الأيسر: مجسّم 3D/4D حقيقي بعمق Z وأقمار طافية وحلقات هولوجرام -->
+          <div class="cinema-device-wrap">
+            <div id="cinemaRig" class="cinema-3d-rig">
+              <!-- حلقات الهولوجرام الدوارة خلف الجهاز -->
+              <div class="holo-ring holo-ring-a" aria-hidden="true"></div>
+              <div class="holo-ring holo-ring-b" aria-hidden="true"></div>
+
+              <!-- طبقة السماكة الثلاثية الأبعاد خلف الجهاز -->
+              <div class="device-depth-slab" aria-hidden="true"></div>
+
+              <!-- 3 بطاقات 3D عائمة بالفضاء أمام الشاشة (تتغير تلقائياً لكل فصل!) -->
+              <div class="sat-chip sat-chip-1">
+                <span class="sat-dot"></span>
+                <span id="satChip1Text">24 أيقونة ملونة</span>
+              </div>
+              <div class="sat-chip sat-chip-2">
+                <span id="satChip2Text" class="mono" style="color:var(--blue-text);">0% GPU IDLE</span>
+              </div>
+              <div class="sat-chip sat-chip-3">
+                <span id="satChip3Text" style="color:var(--purple-text);">🔊 أصوات رايقة</span>
+              </div>
+
+              <!-- الإطار الزجاجي الرئيسي مع اللمعة الديناميكية 4D -->
+              <div class="cinema-device">
+                <div id="deviceSheen" class="device-sheen" aria-hidden="true"></div>
+
+                <div class="cinema-winbar">
+                  <div class="cinema-winbar-right">
+                    <img src="data:image/png;base64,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" alt="" width="16" height="16" />
+                    <span id="cinemaWinTitle">MK Shadow Optimizer v8.2 Studio — الواجهة العائمة</span>
+                  </div>
+                  <span class="mono" style="font-size:10.5px; color:var(--text-muted);">— □ ✕</span>
+                </div>
+
+                <div class="cinema-screen-stack">
+                  <!-- شاشة 0: واجهة v8.2 العائمة + الأيقونات الملونة + موجات الصوت -->
+                  <div class="screen-scene is-active" data-screen="0">
+                    <div class="mk-mock">
+                      <div class="mk-rail">
+                        <div class="mk-rail-dot on">🏠</div>
+                        <div class="mk-rail-dot">📋</div>
+                        <div class="mk-rail-dot">🎬</div>
+                        <div class="mk-rail-dot">⚡</div>
+                        <div class="mk-rail-dot">🧰</div>
+                        <div class="mk-rail-dot">🌐</div>
+                        <div class="mk-rail-dot" style="margin-top:auto;">⚙️</div>
+                      </div>
+                      <div class="mk-nav">
+                        <div class="mk-nav-cat">التنقل الرئيسي</div>
+                        <div class="mk-nav-row on">🏠 الرئيسية</div>
+                        <div class="mk-nav-row">📋 البرامج</div>
+                        <div class="mk-nav-row">🎬 التصوير</div>
+                        <div class="mk-nav-cat">الأداء واللاق</div>
+                        <div class="mk-nav-row">⚡ الفريمات</div>
+                        <div class="mk-nav-row">🌐 تخفيف اللاق</div>
+                        <div class="mk-nav-row">🧠 الرام الذكي</div>
+                        <div class="mk-nav-cat">المزايا</div>
+                        <div class="mk-nav-row">🧰 المزايا</div>
+                      </div>
+                      <div class="mk-canvas">
+                        <div class="mk-banner">
+                          <span>🪶 وضع الريشة — ألوانك بحرية</span>
+                          <span class="sound-bars" title="أصوات الواجهة الرايقة"><i></i><i></i><i></i><i></i></span>
+                        </div>
+                        <div class="mk-cards-2x2">
+                          <div class="mk-card">
+                            <div><h4>🚀 تخفيف البيسي</h4><span>تنظيف الخلفية و Standby RAM.</span></div>
+                            <span class="mk-card-tag">BOOST</span>
+                          </div>
+                          <div class="mk-card" style="border-color:var(--purple-border);">
+                            <div><h4>🌐 MK442 تخفيف اللاق</h4><span>تحسين البنق و QoS و ME.</span></div>
+                            <span class="mk-card-tag">NEW v8.2</span>
+                          </div>
+                          <div class="mk-card">
+                            <div><h4>🎬 التصوير والمخزن</h4><span>Zero-Copy بدون تعليق.</span></div>
+                            <span class="mk-card-tag">0% IDLE</span>
+                          </div>
+                          <div class="mk-card">
+                            <div><h4>🎞️ المعرض والمزايا</h4><span>روبلوكس 5000+ وأوتو كليكر.</span></div>
+                            <span class="mk-card-tag">STUDIO</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 1: MK442 لتخفيف اللاق (البنق يهبط مباشرة مع السكرول!) -->
+                  <div class="screen-scene" data-screen="1">
+                    <div class="lag-hero-row">
+                      <div>
+                        <div class="ping-lbl">مسار بعيد (فرانكفورت)</div>
+                        <div class="ping-big" style="color:var(--red);">120 ms</div>
+                      </div>
+                      <div class="mono" style="font-size:20px; color:var(--purple-text);">←</div>
+                      <div style="text-align:left;">
+                        <div class="ping-lbl">المسار المحسّن (الشرق الأوسط)</div>
+                        <div id="scrubPingVal" class="ping-big" style="color:var(--green);">22 ms</div>
+                      </div>
+                    </div>
+
+                    <div class="route-bars">
+                      <div class="route-item">
+                        <div class="route-top"><span>🇧🇭 البحرين (AWS Middle East — فورتنايت)</span><span id="scrubMeMs" class="mono" style="color:var(--green);">22 ms • 0% Loss</span></div>
+                        <div class="route-track"><div id="scrubMeBar" class="route-fill" style="background:linear-gradient(90deg,#38C98D,#5EA0F5); transform:scaleX(0.22);"></div></div>
+                      </div>
+                      <div class="route-item">
+                        <div class="route-top"><span>🇦🇪 الإمارات (AWS UAE — سيرفرات الخليج)</span><span class="mono" style="color:var(--blue-text);">29 ms • 0% Loss</span></div>
+                        <div class="route-track"><div class="route-fill" style="background:#5EA0F5; transform:scaleX(0.32);"></div></div>
+                      </div>
+                      <div class="route-item">
+                        <div class="route-top"><span>🇩🇪 فرانكفورت (EU Central — محجوب بحماية ME)</span><span class="mono" style="color:var(--amber);">118 ms</span></div>
+                        <div class="route-track"><div class="route-fill" style="background:#E5B44B; transform:scaleX(0.88);"></div></div>
+                      </div>
+                    </div>
+
+                    <div class="lag-badges">
+                      <span id="lagB1" class="lag-badge">✓ TCP NoDelay</span>
+                      <span id="lagB2" class="lag-badge">✓ QoS DSCP 46</span>
+                      <span id="lagB3" class="lag-badge">✓ Auto Best DNS</span>
+                      <span id="lagB4" class="lag-badge">✓ 0.5ms Smoothness</span>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 2: Job Object Kill + Feather + Standby RAM -->
+                  <div class="screen-scene" data-screen="2">
+                    <div class="job-card">
+                      <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="font-size:13.2px;">🛡️ Win32 Kernel Job Object Monitor</strong>
+                        <span class="pill-green">0ms AUTO-KILL</span>
+                      </div>
+                      <div class="proc-row">
+                        <span>MKOptimizerOverlay.exe (التطبيق)</span>
+                        <span class="mono" style="color:var(--blue-text);">Clean • 0% GPU</span>
+                      </div>
+                      <div class="proc-row">
+                        <span>ffmpeg.exe (محرك المخزن الدائري)</span>
+                        <span id="scrubFfmpegState" class="mono" style="color:var(--green);">Linked → Instant Exit on End Task</span>
+                      </div>
+                    </div>
+
+                    <div class="ram-meter-big">
+                      <div class="mini-stat">
+                        <strong id="scrubStandbyGb" style="color:var(--amber);">0.4 GB</strong>
+                        <span>كاش Standby RAM</span>
+                      </div>
+                      <div class="mini-stat">
+                        <strong style="color:var(--green);">0.5 ms</strong>
+                        <span>مؤقت استجابة اللعب</span>
+                      </div>
+                      <div class="mini-stat">
+                        <strong style="color:var(--purple-text);">0% GPU</strong>
+                        <span>على سطح المكتب</span>
+                      </div>
+                    </div>
+
+                    <div class="sim-log">
+                      <span>حتى مع الإغلاق القسري (End Task) ينهي ويندوز ffmpeg تلقائياً في أقل من 1ms.</span>
+                      <span class="mono" style="color:var(--green); font-size:11px;">ZERO LAG</span>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 3: Alt+Z بالأيقونات الملونة + الأوتو كليكر -->
+                  <div class="screen-scene" data-screen="3">
+                    <div>
+                      <div class="ov-mini-group">
+                        <div class="ov-mini-title">🎬 التصوير والمكتبة (قابلة للترتيب والإخفاء من الإعدادات)</div>
+                        <div class="ov-mini-pills">
+                          <span class="ov-mini-pill acc">📁 ملفات المقاطع</span>
+                          <span class="ov-mini-pill">🎞️ المعرض</span>
+                          <span class="ov-mini-pill">🎬 الصوت والدقة</span>
+                          <span class="ov-mini-pill">🎮 مكتبة الألعاب</span>
+                          <span class="ov-mini-pill">📡 شير ديسكورد</span>
+                        </div>
+                      </div>
+
+                      <div class="ov-mini-group">
+                        <div class="ov-mini-title" style="color:var(--green);">⚡ الأداء والأدوات</div>
+                        <div class="ov-mini-pills">
+                          <span class="ov-mini-pill acc">🌐 تخفيف اللاق</span>
+                          <span class="ov-mini-pill">🧠 منظّف الرام</span>
+                          <span class="ov-mini-pill">⚡ الفريمات</span>
+                          <span class="ov-mini-pill">🔒 قفل الماوس</span>
+                          <span class="ov-mini-pill">🔊 صوت البرامج</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="ac-mini-box">
+                      <div>
+                        <div style="font-size:13.2px; font-weight:700; color:var(--text);">🖱️ الأوتو كليكر المطوّر (ماوس + كيبورد)</div>
+                        <div style="font-size:11.5px; color:var(--text-secondary);">هدف: أي زر ماوس أو كيبورد • تشغيل: X1 / F6 • تبديل أو استمرار</div>
+                      </div>
+                      <div style="text-align:left;">
+                        <div id="scrubCpsVal" class="mono" style="font-size:22px; font-weight:700; color:var(--purple-text);">45 CPS</div>
+                        <div style="font-size:10px; color:var(--text-muted);">1 – 100 CPS</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 4: روبلوكس 5000+ FPS بعدّاد دائري هولوجرام + Alt+R -->
+                  <div class="screen-scene" data-screen="4">
+                    <div class="rbx-holo-stage">
+                      <div class="rbx-gauge-wrap">
+                        <svg class="rbx-gauge-svg" viewBox="0 0 120 120">
+                          <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(148,163,214,0.16)" stroke-width="9" />
+                          <circle id="rbxGaugeArc" cx="60" cy="60" r="50" fill="none" stroke="#38C98D" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+                        </svg>
+                        <div class="rbx-gauge-center">
+                          <div id="scrubRbxFps" class="rbx-fps-num">5000</div>
+                          <div class="mono" style="font-size:10.5px; color:var(--blue-text);">MAX FPS</div>
+                        </div>
+                      </div>
+
+                      <div>
+                        <div style="font-size:14px; font-weight:700; color:white; margin-bottom:5px;">🚀 فك قفل فريمات روبلوكس</div>
+                        <div style="font-size:11.8px; color:var(--text-secondary); line-height:1.65; margin-bottom:10px;">
+                          يكتب <span class="mono">FramerateCap</span> في <span class="mono">GlobalBasicSettings_13.xml</span> مع حفظ نسخة أصلية وقفل Read-Only اختياري.
+                        </div>
+                        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                          <span class="pill-green">✓ 0% حقن DLL</span>
+                          <span class="pill-purple">🔒 Read-Only</span>
+                          <span class="pill-green">♻️ استعادة فورية</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="hud-preview-strip">
+                      <span><span style="color:#7C87A4;">FPS</span> <span style="color:#38C98D;">240</span></span>
+                      <span><span style="color:#7C87A4;">1%L</span> <span style="color:#6EE7B7;">218</span></span>
+                      <span><span style="color:#7C87A4;">GPU</span> <span style="color:#5EA0F5;">54%</span></span>
+                      <span><span style="color:#7C87A4;">STBY</span> <span style="color:#E5B44B;">0.4G</span></span>
+                      <span><span style="color:#7C87A4;">PING</span> <span style="color:#38C98D;">22ms</span></span>
+                    </div>
+
+                    <div class="sim-log">
+                      <span>ومعه معرض لقطات سلس بتصدير تيك توك (9:16) + صانع GIF + ضغط تحت 10MB.</span>
+                      <span class="mono" style="color:var(--green); font-size:11px;">BYFRON SAFE</span>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 5 (الختام!): بوابة التحميل المباشر ثلاثية الأبعاد! -->
+                  <div class="screen-scene" data-screen="5">
+                    <div class="finale-portal">
+                      <div class="portal-orbit">
+                        <div class="portal-ring-spin"></div>
+                        <img src="data:image/png;base64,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" alt="MK Shadow v8.2" width="58" height="58" />
+                      </div>
+                      <h3>MK Shadow Optimizer v8.2 Studio</h3>
+                      <p>اكتملت الجولة! ملف EXE واحد خفيف لويندوز 10 و 11 — تحديث تلقائي من GitHub وبـ 0% عمليات عالقة.</p>
+                      <div class="cta-row" style="margin-bottom:12px;">
+                        <a class="btn-primary" style="padding:11px 22px; font-size:13.8px;"
+                           href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+                           onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.2 Studio)')">
+                          <span>⬇️ تحميل مباشر الآن (.exe)</span>
+                        </a>
+                        <button class="btn-ghost" style="padding:10px 15px; font-size:12.8px;" onclick="copyCode()">
+                          <span>💜 نسخ كود MK442</span>
+                        </button>
+                      </div>
+                      <div style="font-size:11.2px; color:var(--text-muted);">
+                        تطوير <strong style="color:var(--purple-text);">Mk Sizaro</strong> • Windows 10/11 64-bit • Free Forever
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- شريط التقدم السينمائي السفلي (6 فصول قابلة للضغط!) -->
+        <div class="cinema-scrubber">
+          <div class="scrubber-track">
+            <div id="cinemaScrubFill" class="scrubber-fill"></div>
+          </div>
+          <div class="scrubber-chapters">
+            <button class="chap-btn active" onclick="jumpToScene(0)">1. الواجهة والأصوات</button>
+            <button class="chap-btn" onclick="jumpToScene(1)">2. تخفيف اللاق</button>
+            <button class="chap-btn" onclick="jumpToScene(2)">3. صفر تعليق والرام</button>
+            <button class="chap-btn" onclick="jumpToScene(3)">4. Alt+Z والأوتو كليكر</button>
+            <button class="chap-btn" onclick="jumpToScene(4)">5. روبلوكس 5000+</button>
+            <button class="chap-btn" onclick="jumpToScene(5)">6. التحميل المباشر ⬇️</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. تجربة تفاعلية حية لأدوات v8.2 ==================== -->
+    <section class="section" id="sandbox">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / جرّبها بيدك</span>
+          <h2>معاينة تفاعلية لأقوى أدوات v8.2 Studio</h2>
+          <p>جرّب MK442 لتخفيف اللاق، إعادة ترتيب أزرار Alt+Z بالأسهم، الأوتو كليكر، فك فريمات روبلوكس، ومنظّف الرام مباشرة.</p>
+        </div>
+
+        <div class="app-window reveal">
+          <div class="cinema-winbar">
+            <div class="cinema-winbar-right">
+              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAA/1BMVEUHCA0SFBnk6fFfYGQAAAD9/f0mJytGSEuGh4pnaGo0Njl1dnhUVViUlZelpqe3t7jV1tfGx8ny9fwbHSFbXGB8fYHm5ucAAAA8PUEqLDH///+dnqAAAAAEBQoVFxo1ODxIS1GusrkeICQ+QEQrLTJ/f3+LjZSfoKJ/gIK/wMDf3+C+vsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABHPVP0AAAAQHRSTlP+/dPrAv/+/Pr/////////+vnV//j1/z3/vAH/U4iw39zY///AAt///////wAAAAAAAAAAAAAAAAAAAAAAAAAAbmn0YAAABPJJREFUeNqtV+ma2yoMFUkMEosBb8nsW9tpe9///a4Ax7ETJ9/03vJjxnbQQRztsMvrfrfbP929br+0Xu+e9lkkLSj/do93fdw0my+tZhP7u8fdAuAZmw0qKb60pMJNg88zgP1LaDr4o9U14WV/BNir5k3AHy7x1qh9BrjfvTQ/zn4lZ1R7VVZaCXzgj+aFheH7/XN4G3+xppP5IZBFhySlJbNVgcjKo7QmNBjy41t4vv8Ou0dsiv7CO4Pepa3/pD+SMAxonK+CJZe/azKkeHedGRMNPvIV7o78YZ3Z8dhCfYAM2hpvgfCBDqCiUb1J0vyTqkcm73aw7zejclEWKeMxqOm+0XulfhuvoR6me4AvDG36PTxFHAkoqIwRQ+VOlPVRQK38oIDiRKwpWmN8gm+b8TS3HVkKFvTssPytE5K1svFobV1OUJtv8NrIhVY6atA6PFwYT//WQPXxzeXdsnmF7aagjryI4IxDY+yl+VVgdul4h6y32GwnAGMKMg61XHc9IM+mHt8+6BzAqaKHtsYrWPfsurehnMMGPgco5yLZYol1JQajjir0ZwCiFiyna30rfoA6iOMOJ5YAMnEovdE3QxCDdb7wi+cAbDcblZW35H96bWpXpesLhAsAXT9ovCUvAxzYlfTAaupzDuQnJwFSN/MSuxH7gQDD2nb2HMBzNKruJgXOFFvxXkB5bgUvsJb0fguAj69F2Tvede4HXqMTffJwQc6vauIIHvLm2Dp9AeB6jGBkcvmqqviGIn9XPsSaim16LFdoo+nhAkDGDw+kwbJ4hSC0yr5NVV5ZUPEJmL8dg3IGoLV3aA8KBt5OoEiRVUlP9SsjDGkXe6FHbYfh/RIghHogqi30ngl+5wNboYpuGvlSIT13kY83/TDF+gzAhhQKUbYyGwqXMS1GUjFSZ8LJ2+YcMIUQURlMV2/VYR6Rcit1ee98hehXAcD8qqNWeiUYtGFKlMwlSQVOz5+rAOzq8loYi7bNNxOsP3Fie1gHqG9X0+TDD0J+pMrk1gC0W5P7gGOKEi5O9A+0poGbHcYOYA/6oOrpI8WJfetWXHnK9Sm1S7AeU33mosjvHSf6UnVzqNRGrnIAWxrTKe8+JUcBWFXRnOp7pdfNmFSYkMX8MnKZ6BxOafscQDoJCx74n1LnxlD+qgbswmX7UYrtnkJ7WSdSRFwB4CfbMZMtBw/lAEmB6OfnE3uyva6B0Lb2ElSSi7ouuSDMAZa+fuYHHSLlBqyrFut6olwAiAGP4LQEkEuHvqqBmS5rlwCHE8nihgY5RMrzIcs5dwFgIokbAHAMFpm542I8nF9BO+/0dYApI6QkmNhscViaMbmGn7n5EoCPHE2GVT1+5Xb1Is3QFA0XfnDMFOJqlZeK07JpZwBTm5dV6P3trOS4gs/AU5s3NZoluXP+k4JYg1yKPjguZQtaCG7r1GFmaZgazadToikkKq+8JC5yYAi4wJETtbKWuPM/6LB0hNTqnpptNuM2RStyxomp07NGSQKrZM81i6gVBj6XiTc126d2HzAzSFpbhT8zTzwdaMOQnNGM0YwGwS4GJ273TwOHrAz3IGD5ztZKkwoKSesMkdBb3fKgIlMjNqM0DxynkaftDsqM4fKeslo2ppRtSnBizHM4y/3jyLM2dN3o1E6P49A1G/v+aPQ7jX1/YfD8/6PvXxi+//v4/y/FWkMFgwbTpQAAAABJRU5ErkJggg==" alt="" width="16" height="16" />
+              <span>MK Shadow Optimizer v8.2 Studio — Interactive Sandbox</span>
+            </div>
+            <span class="mono" style="font-size:10.5px; color:var(--text-muted);">— □ ✕</span>
+          </div>
+
+          <div class="win-body">
+            <aside class="win-sidebar">
+              <div class="win-side-group">
+                <div class="win-side-lbl">جرّب الأدوات</div>
+                <button class="win-nav-item active" onclick="switchSim('lag', this)">
+                  <span>🌐 MK442 لتخفيف اللاق</span>
+                  <span class="pill-purple">v8.2</span>
+                </button>
+                <button class="win-nav-item" onclick="switchSim('altz', this)">
+                  <span>🧩 تخصيص Alt + Z</span>
+                  <span class="pill-purple">▲▼</span>
+                </button>
+                <button class="win-nav-item" onclick="switchSim('ac', this)">
+                  <span>🖱️ الأوتو كليكر المطوّر</span>
+                  <span class="mono" style="font-size:10px; color:var(--blue-text);">100 CPS</span>
+                </button>
+                <button class="win-nav-item" onclick="switchSim('rbx', this)">
+                  <span>🚀 فريمات روبلوكس</span>
+                  <span class="pill-green">5000+</span>
+                </button>
+                <button class="win-nav-item" onclick="switchSim('ram', this)">
+                  <span>🧠 منظّف الرام الذكي</span>
+                  <span class="mono" style="font-size:10px; color:var(--amber);">Ctrl+F1</span>
+                </button>
+              </div>
+              <div class="win-side-group" style="border-top:1px solid var(--border); padding-top:8px; font-size:11.5px; color:var(--text-muted); padding-right:8px;">
+                <div>تطوير Mk Sizaro • كود MK442</div>
+              </div>
+            </aside>
+
+            <div class="win-main">
+              <!-- أداة 1: MK442 لتخفيف اللاق -->
+              <div id="sim-lag" class="sim-pane active">
+                <div class="pane-head">
+                  <h3>MK442 لتخفيف اللاق وتثبيت البنق</h3>
+                  <span>تحسين محلي لمكدس الشبكة، QoS، وأسرع DNS بدون اشتراك</span>
+                </div>
+
+                <div class="sim-grid-2">
+                  <div>
+                    <label style="font-size:11.5px; color:var(--text-muted); display:block; margin-bottom:4px;">اللعبة المستهدفة</label>
+                    <select id="sbLagGame" class="sim-select">
+                      <option value="Fortnite">⚡ فورتنايت (Fortnite)</option>
+                      <option value="Roblox">🧱 روبلوكس (Roblox)</option>
+                      <option value="Valorant">🎯 فالورانت (VALORANT)</option>
+                      <option value="COD">🔫 كول أوف ديوتي (COD)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label style="font-size:11.5px; color:var(--text-muted); display:block; margin-bottom:4px;">مسار الـ DNS</label>
+                    <select id="sbLagDns" class="sim-select">
+                      <option value="auto">🤖 تلقائي ذكي (يقيس الأسرع)</option>
+                      <option value="cf">⚡ Cloudflare (1.1.1.1)</option>
+                      <option value="gg">🌐 Google (8.8.8.8)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="sim-grid-2" style="margin-bottom:12px;">
+                  <label class="check-pill"><input type="checkbox" checked /><span>TCP NoDelay وإلغاء Nagle</span></label>
+                  <label class="check-pill"><input type="checkbox" checked /><span>أولوية حزم QoS DSCP 46</span></label>
+                  <label class="check-pill"><input type="checkbox" checked /><span>باقة السلاسة (0.5ms + Standby)</span></label>
+                  <label class="check-pill"><input id="sbLagMe" type="checkbox" checked /><span>حماية مسار الشرق الأوسط (ME)</span></label>
+                </div>
+
+                <div style="display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap;">
+                  <button class="small-btn" onclick="runLagSim()">🚀 تفعيل تخفيف اللاق</button>
+                  <button class="small-btn" style="background:var(--bg-surface);" onclick="resetLagSim()">↩️ استعادة الافتراضي</button>
+                </div>
+
+                <div class="sim-log">
+                  <span id="sbLagLog">جاهز — اضغط «تفعيل تخفيف اللاق» لمعاينة تقرير تحسين الشبكة والمسارات.</span>
+                  <span id="sbLagBadge" class="mono" style="color:var(--blue-text); font-size:11px;">READY</span>
+                </div>
+              </div>
+
+              <!-- أداة 2: تخصيص Alt+Z -->
+              <div id="sim-altz" class="sim-pane">
+                <div class="pane-head">
+                  <h3>تخصيص وترتيب أزرار Alt + Z</h3>
+                  <span>أظهر أو أخفِ وقدّم وأخّر بالأسهم — تماماً مثل تبويب الإعدادات</span>
+                </div>
+                <div id="sbOvList" class="sim-reorder-list"></div>
+                <div class="sim-log">
+                  <span>يمكنك التبديل أيضاً بين «مقسّم بفئات واضحة» و «صفوف مضغوطة».</span>
+                  <button class="small-btn" onclick="resetOvSim()">↩️ افتراضي</button>
+                </div>
+              </div>
+
+              <!-- أداة 3: الأوتو كليكر -->
+              <div id="sim-ac" class="sim-pane">
+                <div class="pane-head">
+                  <h3>الأوتو كليكر المطوّر (كل أزرار الماوس والكيبورد)</h3>
+                  <span>تحكم كامل بالهدف والسرعة وزر التشغيل</span>
+                </div>
+                <div class="sim-grid-2">
+                  <div>
+                    <label style="font-size:11.5px; color:var(--text-muted); display:block; margin-bottom:4px;">الزر الذي يضغطه</label>
+                    <select id="sbAcTarget" class="sim-select" onchange="updateAcSim()">
+                      <option>🖱️ نقر يسار (Left Click)</option>
+                      <option>🖱️ نقر يمين (Right Click)</option>
+                      <option>🖱️ زر الماوس الجانبي (X1)</option>
+                      <option>⬆️ لف العجلة للأعلى (Scroll Up)</option>
+                      <option>⌨️ أي زر كيبورد (Space / E / F)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label style="font-size:11.5px; color:var(--text-muted); display:block; margin-bottom:4px;">زر التشغيل والإيقاف</label>
+                    <select id="sbAcTrig" class="sim-select" onchange="updateAcSim()">
+                      <option>F6 (تبديل Toggle)</option>
+                      <option>زر الماوس الجانبي X2 (استمرار Hold)</option>
+                      <option>عجلة الماوس Middle (تبديل Toggle)</option>
+                      <option>Ctrl + Shift + C (تبديل Toggle)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="range-wrap" style="margin-bottom:12px;">
+                  <span>السرعة (CPS)</span>
+                  <input id="sbAcCps" type="range" min="1" max="100" value="25" oninput="updateAcSim()" />
+                  <span id="sbAcCpsVal" class="mono" style="color:var(--green);">25 CPS (40ms)</span>
+                </div>
+                <div class="sim-log">
+                  <span id="sbAcLog">الهدف: نقر يسار • السرعة: 25 ضغطة بالثانية • التشغيل: F6 (تبديل).</span>
+                  <span class="mono" style="color:var(--purple-text); font-size:11px;">MOUSE + KBD</span>
+                </div>
+              </div>
+
+              <!-- أداة 4: فريمات روبلوكس 5000+ -->
+              <div id="sim-rbx" class="sim-pane">
+                <div class="pane-head">
+                  <h3>فك قفل فريمات روبلوكس (5000+ FPS)</h3>
+                  <span>موجودة داخل «المزايا والأدوات» — 0% حقن DLL ونسخة أصلية للاستعادة</span>
+                </div>
+                <div class="sim-grid-3">
+                  <button class="small-btn" onclick="setSbRbx(240)">240 FPS</button>
+                  <button class="small-btn" onclick="setSbRbx(1000)">1000 FPS</button>
+                  <button class="small-btn" onclick="setSbRbx(5000)">🔥 5000 FPS</button>
+                </div>
+                <div class="sim-box" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                  <span>القيمة المكتوبة في <span class="mono">GlobalBasicSettings_13.xml</span>:</span>
+                  <strong id="sbRbxVal" class="mono" style="font-size:18px; color:var(--green);">5000 FPS</strong>
+                </div>
+                <div class="sim-log">
+                  <span>آمن 100% مع Byfron/Hyperion + خيار قفل Read-Only وإغلاق روبلوكس تلقائياً.</span>
+                  <span class="mono" style="color:var(--green); font-size:11px;">BACKUP OK</span>
+                </div>
+              </div>
+
+              <!-- أداة 5: منظّف الرام -->
+              <div id="sim-ram" class="sim-pane">
+                <div class="pane-head">
+                  <h3>منظّف الرام الذكي (ISLC Standby Priority 0)</h3>
+                  <span>أقوى من Mem Reduct — اختصار Ctrl+F1 داخل اللعب</span>
+                </div>
+                <div class="sim-grid-3">
+                  <div class="sim-box"><div style="font-size:11px; color:var(--text-muted);">الاستخدام</div><strong id="sbRamPct" class="mono" style="font-size:18px; color:var(--blue-text);">66%</strong></div>
+                  <div class="sim-box"><div style="font-size:11px; color:var(--text-muted);">كاش Standby</div><strong id="sbRamStby" class="mono" style="font-size:18px; color:var(--amber);">7.8 GB</strong></div>
+                  <div class="sim-box" style="display:flex; align-items:center; justify-content:center;"><button class="small-btn" onclick="cleanSbRam()">🧹 نظّف الآن</button></div>
+                </div>
+                <div class="sim-log">
+                  <span id="sbRamLog">يدعم Standby Priority 0 + Combine Memory Lists بدون لمس اللعبة النشطة.</span>
+                  <span class="mono" style="color:var(--amber); font-size:11px;">Ctrl + F1</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. بطاقات المميزات الكاملة ==================== -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / كل المزايا في v8.2 Studio</span>
+          <h2>مبني بعناية هندسية — كل أداة في مكانها الصح</h2>
+          <p>بدون حوسة، بأيقونات ملونة وأصوات واجهة رايقة، وبخفّة تامة أثناء اللعب والتصوير.</p>
+        </div>
+
+        <div class="modules-grid">
+          <article class="module-card reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="3" /><line x1="9" y1="3" x2="9" y2="21" />
+                  </svg>
+                </div>
+                <span class="pill-purple">جديد v8.2</span>
+              </div>
+              <h3>أيقونات ملونة + واجهة عائمة + أصوات رايقة</h3>
+              <p>24 أيقونة متجهة ملونة بدقة فائقة على 1080p و 2K و 4K، وتصميم عائم بـ 3 لوحات نظيفة، مع أصوات هادئة للدخول والخروج والتأشير بالماوس والتبديل.</p>
+            </div>
+            <ul class="spec-list">
+              <li>صفحة مخصصة للأداء والفريمات + 4 فئات تفاعلية في صفحة المزايا والألعاب.</li>
+              <li>وضع الريشة مفتوح بالكامل لتغيير الثيمات والألوان والخلفيات بحرية.</li>
+              <li>معرض لقطات بزر ✕ في أقصى الزاوية اليمنى ونوافذ طبيعية بدون تعويم مزعج.</li>
+            </ul>
+          </article>
+
+          <article class="module-card blue-tint reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" />
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                </div>
+                <span class="module-num">02</span>
+              </div>
+              <h3>MK442 لتخفيف اللاق وتثبيت البنق</h3>
+              <p>يفحص مسارات البحرين والإمارات وأوروبا، يفعّل <span class="mono">TCP NoDelay</span> و<span class="mono">QoS DSCP 46</span>، ويفرّغ المسارات العالقة بضغطة زر.</p>
+            </div>
+            <ul class="spec-list">
+              <li>اختيار تلقائي لأسرع DNS وتفريغ كاش DNS و ARP لحل ارتفاع البنق المفاجئ.</li>
+              <li>خيار حماية مسار الشرق الأوسط لفورتنايت + باقة السلاسة (0.5ms + Standby RAM).</li>
+              <li>استعادة كاملة للشبكة والـ DNS وجدار الحماية بضغطة واحدة.</li>
+            </ul>
+          </article>
+
+          <article class="module-card green-tint reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" />
+                  </svg>
+                </div>
+                <span class="pill-green">0% عمليات عالقة</span>
+              </div>
+              <h3>إغلاق فوري للـ FFmpeg بعد End Task + الرام الذكي</h3>
+              <p>عبر <span class="mono">Win32 Kernel Job Object</span> ينهي ويندوز كل عمليات <span class="mono">ffmpeg.exe</span> تلقائياً في أقل من 1ms حتى لو أغلقت التطبيق قسراً.</p>
+            </div>
+            <ul class="spec-list">
+              <li>مسار <span class="mono">CUDA Zero-Copy</span> + عزل نوى التصوير + 0% استهلاك كرت خارج الألعاب.</li>
+              <li>منظّف الرام الذكي (<span class="mono">Standby Priority 0</span> + <span class="mono">Combine Lists</span> + <span class="mono">Ctrl+F1</span>).</li>
+              <li>حماية تلقائية لملحقات البرامج (ديسكورد / السماعات) بصح أخضر واحد.</li>
+            </ul>
+          </article>
+
+          <article class="module-card blue-tint reveal">
+            <div>
+              <div class="module-top">
+                <div class="module-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                  </svg>
+                </div>
+                <span class="module-num">04</span>
+              </div>
+              <h3>فك فريمات روبلوكس 5000+ + الأوتو كليكر + Alt+Z</h3>
+              <p>كسر حد 240 FPS الرسمي في روبلوكس حتى 5000–9999 FPS بأمان، مع أوتو كليكر شامل لكل أزرار الماوس والكيبورد وتخصيص كامل لأزرار <span class="mono">Alt+Z</span>.</p>
+            </div>
+            <ul class="spec-list">
+              <li>أوتو كليكر: 1–100 CPS، ضغطة مفردة/مزدوجة/مستمرة، وتشغيل بأي زر ماوس أو كيبورد.</li>
+              <li>قفل الماوس (<span class="mono">Alt+L</span>) + مكسر صوت البرامج + تحكم الأغاني داخل <span class="mono">Alt+Z</span>.</li>
+              <li>عدّاد <span class="mono">Alt+R</span> (<span class="mono">1%L</span> و<span class="mono">STBY</span>) + تصدير تيك توك <span class="mono">9:16</span> و<span class="mono">GIF</span>.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="beta-strip reveal">
+          <div class="beta-strip-text">
+            <div class="beta-strip-head">
+              <h3>مكسر المايك والساوندبورد (اختياري)</h3>
+              <span class="pill-amber">BETA</span>
+            </div>
+            <p>مخفي ومطفّى افتراضياً لـ 0% استهلاك. عند تفعيله يعطيك 10 مؤثرات صوتية حية مع ساوندبورد لملفات <span class="mono">MP3/WAV</span>، إطفاء سماع صوتك بنفسك، زر فك قفل الصوت، وربط مباشر بالديسكورد.</p>
+          </div>
+          <button class="btn-ghost" onclick="openView('guide'); openDocTab('mixer', document.getElementById('tabBtnMixer'));">
+            طريقة الربط بالديسكورد
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- سجل الإصدارات -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / سجل التحديثات</span>
+          <h2>مسيرة تطور MK Shadow Optimizer</h2>
+        </div>
+
+        <div class="changelog-list">
+          <div class="release-row latest reveal">
+            <div>
+              <div class="release-tag">v8.2 Studio</div>
+              <div class="release-sub">الإصدار الحالي</div>
+            </div>
+            <div class="release-notes">
+              بناء <strong>24 أيقونة متجهة ملونة</strong> في كل القوائم والبطاقات وشريط <span class="mono">Alt+Z</span>، تصميم الواجهة العائمة بـ 3 لوحات نظيفة مع صفحة <strong>الأداء والفريمات</strong> و4 فئات تفاعلية في <strong>المزايا والأدوات</strong>، وإضافة <strong>أصوات واجهة رايقة</strong> للدخول والخروج والتأشير بالماوس والتبديل — بالإضافة لفك تقييد ألوان وثيمات وضع الريشة، إصلاح مكان زر ✕ في المعرض للزاوية اليمنى، وإلغاء التعويم الدائم من النوافذ العادية.
+            </div>
+          </div>
+
+          <div class="release-row reveal">
+            <div>
+              <div class="release-tag">v8.0 – v8.1</div>
+              <div class="release-sub">تحديث الهندسة واللاق</div>
+            </div>
+            <div class="release-notes">
+              إغلاق فوري مضمون لـ <span class="mono">ffmpeg.exe</span> بعد <span class="mono">End Task</span> عبر <span class="mono">Win32 Kernel Job Object</span>، إطلاق <strong>MK442 لتخفيف اللاق</strong> (QoS + TCP NoDelay + حماية الشرق الأوسط)، تطوير شامل للأوتو كليكر (ماوس + كيبورد + 100 CPS)، وتبويب <strong>تخصيص Alt+Z</strong>.
+            </div>
+          </div>
+
+          <div class="release-row reveal">
+            <div>
+              <div class="release-tag">v7.0 – v7.1</div>
+              <div class="release-sub">قفزة المزايا</div>
+            </div>
+            <div class="release-notes">
+              فك قفل فريمات روبلوكس فوق <span class="mono">5000+ FPS</span> بدون حقن، وضع الريشة الأسطوري بمؤقت <span class="mono">0.5ms</span>، تطوير <span class="mono">Alt+R</span> (<span class="mono">1%L</span> و<span class="mono">STBY</span>)، قفل الماوس (<span class="mono">Alt+L</span>)، مكسر صوت البرامج، تصدير تيك توك <span class="mono">9:16</span> و<span class="mono">GIF</span>، مدير بدء التشغيل، وتصدير <span class="mono">.mkcfg</span>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم التحميل (#download) -->
+    <div class="container" id="download">
+      <div class="dl-band reveal">
+        <div>
+          <h2>حمّل MK Shadow Optimizer v8.2 Studio</h2>
+          <p>مجاني بالكامل لويندوز 10 و 11 — ملف واحد بأيقونات ملونة وأصوات رايقة، وتحديث تلقائي من GitHub.</p>
+        </div>
+        <div class="cta-row" style="margin-bottom:0;">
+          <a class="btn-primary"
+             href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+             onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.2 Studio)')">
+            <span>⬇️ تحميل مباشر (.exe)</span>
+          </a>
+          <button class="btn-ghost" onclick="copyCode()">💜 نسخ كود الشوب MK442</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://www.tiktok.com/@mk442.tv" target="_blank" rel="noopener">تيك توك</a>
+            <a href="https://www.youtube.com/@majd442" target="_blank" rel="noopener">يوتيوب</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================== صفحة الشرح والاختصارات ==================== -->
+  <main id="view-guide" class="view">
+    <div class="container guide-wrap">
+      <div class="guide-head">
+        <div>
+          <h1>الشرح والاختصارات — v8.2 Studio</h1>
+          <p>دليل التشغيل، MK442 لتخفيف اللاق، الأوتو كليكر وتخصيص Alt+Z، فريمات روبلوكس، والاختصارات.</p>
+        </div>
+        <button class="btn-ghost" onclick="openView('home')">العودة للرئيسية</button>
+      </div>
+
+      <div class="doc-tabs" role="tablist">
+        <button class="doc-tab active" onclick="openDocTab('setup', this)">التشغيل والترتيب</button>
+        <button class="doc-tab" onclick="openDocTab('lag', this)">MK442 لتخفيف اللاق</button>
+        <button class="doc-tab" onclick="openDocTab('ac', this)">الأوتو كليكر و Alt+Z</button>
+        <button class="doc-tab" onclick="openDocTab('roblox', this)">فريمات روبلوكس 5000+</button>
+        <button class="doc-tab" onclick="openDocTab('hotkeys', this)">الاختصارات ويد PS5</button>
+        <button id="tabBtnMixer" class="doc-tab" onclick="openDocTab('mixer', this)">مكسر المايك (BETA)</button>
+      </div>
+
+      <div id="doc-setup" class="doc-panel active">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>تنزيل وتشغيل الملف</h3><p>حمّل <span class="mono">MKOptimizerOverlay.exe</span> وشغّله من أي مجلد. الإعدادات ومحرك الفيديو تُحفظ في <span class="mono">AppData</span>. وإذا أغلقت التطبيق حتى بـ <span class="mono">End Task</span> تنتهي كل عمليات <span class="mono">ffmpeg</span> فوراً تلقائياً.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>التحكم بالثيم والألوان وأصوات الواجهة</h3><p>من <strong>الإعدادات والتخصيص</strong> اختر أي ثيم من الثيمات الأربعة السريعة أو خصص لونك حتى وأنت داخل <strong>وضع الريشة</strong>، وتحكّم بأصوات الواجهة الرايقة (الدخول، الخروج، التأشير بالماوس، والتبديل).</p></div></div>
+          <div class="step-row"><div class="step-idx">3</div><div><h3>تفعيل وضع الريشة ومنظّف الرام</h3><p>اضغط <span class="mono">Alt + F</span> لتفعيل وضع الريشة الأسطوري (تخفيف + Standby RAM + مؤقت 0.5ms)، واستخدم <span class="mono">Ctrl + F1</span> لتنظيف الرام بأي لحظة داخل اللعب.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-lag" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>فحص المسارات واختيار اللعبة</h3><p>افتح <strong>MK442 لتخفيف اللاق</strong> من الشريط الجانبي أو الرئيسية أو <span class="mono">Alt+Z</span>، اختر لعبتك (مثل فورتنايت أو روبلوكس أو فالورانت) واطلع على بنق البحرين والإمارات مقارنة بأوروبا.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>تفعيل تخفيف اللاق بضغطة واحدة</h3><p>اترك خيارات <strong>TCP NoDelay</strong> و<strong>QoS DSCP 46</strong> و<strong>باقة السلاسة</strong> مفعّلة واضغط <strong>تفعيل تخفيف اللاق</strong>. لفورتنايت يمكنك تفعيل خيار <strong>حماية مسار الشرق الأوسط</strong> لمنع التحويل لفرانكفورت (120ms).</p></div></div>
+          <div class="step-row"><div class="step-idx">3</div><div><h3>الاستعادة الكاملة بأي وقت</h3><p>اضغط زر <strong>استعادة الافتراضي</strong> في أعلى النافذة لإرجاع إعدادات الشبكة والـ DNS وجدار الحماية للوضع الأصلي فوراً.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-ac" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>إعداد الأوتو كليكر المطوّر</h3><p>افتح <strong>المزايا والأدوات ← الأوتو كليكر المطوّر</strong>، اختر أي زر ماوس أو كيبورد تريد الضغط عليه، واضبط السرعة (1–100 CPS) ونوع الضغطة (مفردة / مزدوجة / مستمرة).</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>تحديد زر التشغيل (ماوس أو كيبورد)</h3><p>اضغط <strong>التقط زر التشغيل</strong> واضغط أي زر كيبورد (مثل <span class="mono">F6</span>) أو زر ماوس (مثل الجانبي <span class="mono">X1 / X2</span> أو العجلة)، واختر بين <strong>تبديل (Toggle)</strong> أو <strong>استمرار (Hold)</strong>.</p></div></div>
+          <div class="step-row"><div class="step-idx">3</div><div><h3>تخصيص شريط Alt + Z بالكامل</h3><p>افتح <strong>الإعدادات ← تبويب «🧩 تخصيص Alt + Z»</strong> لإظهار أو إخفاء أي أداة وتغيير الترتيب بالأسهم (▲/▼) أو التبديل بين الفئات الواضحة والصفوف المضغوطة.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-roblox" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>مكان الأداة في v8.2</h3><p>موجودة داخل <strong>🧰 المزايا والأدوات ← الألعاب والتحكم ← فك قفل فريمات روبلوكس (5000+ FPS)</strong> (وكذلك داخل مركز زيادة الفريمات).</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>التطبيق الآمن مع نسخة احتياطية</h3><p>اختر <span class="mono">5000</span> أو <span class="mono">9999</span> واضغط <strong>تطبيق فك القفل الآن</strong>؛ يُغلق روبلوكس تلقائياً، تُحفظ نسخة احتياطية أصلية، ويُكتب <span class="mono">FramerateCap</span> في <span class="mono">GlobalBasicSettings_13.xml</span> مع خيار قفل <span class="mono">Read-Only</span>.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-hotkeys" class="doc-panel">
+        <div class="kbd-grid">
+          <div class="kbd-box"><span class="kbd-label">فتح وإغلاق الأوفرلي</span><kbd>F8 / Alt+Z</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">عدّاد الأداء والفريمات</span><kbd>Alt + R</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">وضع الريشة الأسطوري</span><kbd>Alt + F</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تنظيف الرام الفوري</span><kbd>Ctrl + F1</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">قفل الماوس للشاشة</span><kbd>Alt + L</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تخفيف فوري للجهاز</span><kbd>Alt + B</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">لقطة شاشة فورية</span><kbd>F9</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">بدء / إيقاف التسجيل</span><kbd>F10</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">حفظ آخر لقطة لعب</span><kbd>F11</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">كتم المايك بالمقاطع</span><kbd>Alt + M</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">الأوتو كليكر (قابل للتغيير)</span><kbd>F6 / X1 / X2</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">مكتبة الألعاب / المعرض</span><kbd>Alt+G / Alt+C</kbd></div>
+        </div>
+      </div>
+
+      <div id="doc-mixer" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>التفعيل من الإعدادات</h3><p>الميزة مخفية افتراضياً لـ 0% استهلاك. فعّل <strong>مكسر المايك والساوندبورد [BETA]</strong> من الإعدادات لتظهر في القائمة الجانبية.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>الربط بالديسكورد وحل قفل الصوت</h3><p>اضغط <strong>إنشاء مايك MK Shadow الافتراضي</strong>، أطفئ <strong>أسمع صوتي بنفسي</strong>، واختر <span class="mono">CABLE Output</span> في الديسكورد (ومعه زر <strong>فك قفل الصوت</strong> لحل أي حجز من ويندوز).</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.2)')">تحميل مباشر v8.2</a>
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- شريط تحميل سفلي خفيف -->
+  <div id="floatingBar" class="floating-bar" aria-label="تحميل سريع">
+    <span>MK Shadow Optimizer v8.2 Studio — Mk Sizaro</span>
+    <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+       onclick="showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.2)')">تحميل مباشر</a>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =====================================================================
+    // 1. 4D HYPER-WARP STARFIELD CANVAS + 3D CAMERA CINEMA ENGINE (60-180fps)
+    // =====================================================================
+    const cinemaEl = document.getElementById('cinema');
+    const cinemaSticky = document.getElementById('cinemaSticky');
+    const warpCanvas = document.getElementById('warpCanvas');
+    const wCtx = warpCanvas ? warpCanvas.getContext('2d') : null;
+    const horizonGrid = document.getElementById('horizonGrid');
+    const cinemaAura = document.getElementById('cinemaAura');
+
+    const flightTrail = document.getElementById('flightTrail');
+    const boostPlane = document.getElementById('boostPlane');
+    const jetFlame = document.getElementById('jetFlame');
+    const sonicRing = document.getElementById('sonicRing');
+    const planeSpeedLabel = document.getElementById('planeSpeedLabel');
+    const planeSceneTag = document.getElementById('planeSceneTag');
+    const planeDepthTag = document.getElementById('planeDepthTag');
+    const planeHintArabic = document.getElementById('planeHintArabic');
+
+    const cinemaRig = document.getElementById('cinemaRig');
+    const deviceSheen = document.getElementById('deviceSheen');
+    const cinemaWinTitle = document.getElementById('cinemaWinTitle');
+    const cinemaScrubFill = document.getElementById('cinemaScrubFill');
+
+    const satChip1 = document.getElementById('satChip1Text');
+    const satChip2 = document.getElementById('satChip2Text');
+    const satChip3 = document.getElementById('satChip3Text');
+    const rbxGaugeArc = document.getElementById('rbxGaugeArc');
+
+    const storyScenes = Array.from(document.querySelectorAll('.story-scene'));
+    const screenScenes = Array.from(document.querySelectorAll('.screen-scene'));
+    const chapBtns = Array.from(document.querySelectorAll('.chap-btn'));
+    const totalScenes = storyScenes.length;
+
+    const sceneConfigs = [
+      {
+        title: 'MK Shadow Optimizer v8.2 Studio — الواجهة العائمة',
+        hint: 'الفصل 1: أيقونات ملونة وتصميم عائم وأصوات رايقة',
+        cam: { ry: -11, rx: 5.5, tz: 0, sc: 1.00 },
+        chips: ['24 أيقونة ملونة', '0% GPU IDLE', '🔊 أصوات رايقة'],
+        aura: 'radial-gradient(ellipse 52% 48% at 32% 52%, rgba(124, 96, 238, 0.28), transparent 70%), radial-gradient(ellipse 46% 42% at 72% 46%, rgba(62, 144, 240, 0.20), transparent 70%)',
+        starHue: '#A78BFA'
+      },
+      {
+        title: 'MK442 لتخفيف اللاق — مسارات الشرق الأوسط و QoS',
+        hint: 'الفصل 2: راقب نزول البنق من 120ms إلى 22ms مع السكرول!',
+        cam: { ry: 11, rx: 4.5, tz: 14, sc: 1.015 },
+        chips: ['22ms الشرق الأوسط', 'QoS DSCP 46', '⚡ TCP NoDelay'],
+        aura: 'radial-gradient(ellipse 55% 48% at 34% 50%, rgba(56, 160, 245, 0.28), transparent 70%), radial-gradient(ellipse 46% 42% at 74% 48%, rgba(56, 201, 141, 0.18), transparent 70%)',
+        starHue: '#60A5FA'
+      },
+      {
+        title: 'Win32 Kernel Job Object + وضع الريشة + الرام الذكي',
+        hint: 'الفصل 3: 0ms إغلاق تلقائي للـ ffmpeg وتفريغ Standby RAM',
+        cam: { ry: -9.5, rx: -5.0, tz: 18, sc: 1.02 },
+        chips: ['0ms End Task Kill', '0.5ms TIMER', '🧠 Standby 0.4G'],
+        aura: 'radial-gradient(ellipse 54% 48% at 32% 52%, rgba(56, 201, 141, 0.25), transparent 70%), radial-gradient(ellipse 46% 42% at 72% 48%, rgba(124, 96, 238, 0.20), transparent 70%)',
+        starHue: '#34D399'
+      },
+      {
+        title: 'شريط Alt + Z المخصص + الأوتو كليكر المطوّر',
+        hint: 'الفصل 4: 13 أداة ملونة قابلة للترتيب + أوتو كليكر 100 CPS',
+        cam: { ry: 10.5, rx: -3.5, tz: 14, sc: 1.015 },
+        chips: ['13 أداة Alt+Z', '100 CPS MAX', '🖱️ ماوس + كيبورد'],
+        aura: 'radial-gradient(ellipse 54% 48% at 32% 50%, rgba(146, 98, 242, 0.28), transparent 70%), radial-gradient(ellipse 46% 42% at 72% 48%, rgba(94, 160, 245, 0.22), transparent 70%)',
+        starHue: '#C084FC'
+      },
+      {
+        title: 'فك قفل فريمات روبلوكس 5000+ FPS + عدّاد Alt + R',
+        hint: 'الفصل 5: شاهد عدّاد روبلوكس يصعد إلى 5000 FPS بدون حقن!',
+        cam: { ry: -6.5, rx: 5.0, tz: 24, sc: 1.03 },
+        chips: ['🚀 5000+ FPS', '1% LOW HUD', '🛡️ Byfron Safe'],
+        aura: 'radial-gradient(ellipse 56% 50% at 32% 50%, rgba(56, 201, 141, 0.30), transparent 70%), radial-gradient(ellipse 46% 42% at 74% 46%, rgba(94, 160, 245, 0.22), transparent 70%)',
+        starHue: '#38C98D'
+      },
+      {
+        title: 'بوابة التحميل المباشر — MK Shadow Optimizer v8.2 Studio',
+        hint: 'الختام: اضغط تحميل مباشر الآن لتجربة MK Shadow v8.2!',
+        cam: { ry: 0, rx: 0, tz: 36, sc: 1.045 },
+        chips: ['✨ v8.2 Studio EXE', 'FREE FOREVER', '💜 كود MK442'],
+        aura: 'radial-gradient(ellipse 62% 56% at 34% 50%, rgba(139, 114, 232, 0.34), transparent 70%), radial-gradient(ellipse 50% 48% at 72% 50%, rgba(56, 201, 141, 0.22), transparent 70%)',
+        starHue: '#E2D9FF'
+      }
+    ];
+
+    let pathTotalLen = 0;
+    if (flightTrail && typeof flightTrail.getTotalLength === 'function') {
+      pathTotalLen = flightTrail.getTotalLength();
+      flightTrail.style.strokeDasharray = pathTotalLen;
+      flightTrail.style.strokeDashoffset = pathTotalLen;
+    }
+
+    // 3D Starfield Particles (lightweight: 95 stars, pauses when cinema offscreen!)
+    const stars = [];
+    const STAR_COUNT = 95;
+    let cw = 1, ch = 1;
+    let cinemaVisible = true;
+
+    function resizeWarpCanvas() {
+      if (!warpCanvas || !cinemaSticky) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      cw = Math.max(1, cinemaSticky.clientWidth);
+      ch = Math.max(1, cinemaSticky.clientHeight);
+      warpCanvas.width = Math.round(cw * dpr);
+      warpCanvas.height = Math.round(ch * dpr);
+      if (wCtx) wCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function initStars() {
+      stars.length = 0;
+      for (let i = 0; i < STAR_COUNT; i++) {
+        stars.push({
+          x: (Math.random() - 0.5) * 2.2,
+          y: (Math.random() - 0.5) * 2.2,
+          z: Math.random() * 1.0 + 0.08,
+          s: Math.random() * 1.6 + 0.7
+        });
+      }
+    }
+
+    resizeWarpCanvas();
+    initStars();
+
+    let targetP = 0;
+    let smoothP = 0;
+    let smoothVel = 0;
+    let curSceneIdx = -1;
+    let ptrTargetX = 0, ptrTargetY = 0;
+    let ptrX = 0, ptrY = 0;
+    let manualMobileScene = -1;
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function clamp01(v) { return v < 0 ? 0 : (v > 1 ? 1 : v); }
+    function lerp(a, b, t) { return a + (b - a) * t; }
+
+    function computeScrollProgress() {
+      if (!cinemaEl || window.innerWidth <= 920) {
+        return manualMobileScene >= 0 ? (manualMobileScene + 0.5) / totalScenes : 0.08;
+      }
+      const rect = cinemaEl.getBoundingClientRect();
+      const totalScrollable = Math.max(1, cinemaEl.offsetHeight - window.innerHeight);
+      return clamp01(-rect.top / totalScrollable);
+    }
+
+    function drawWarpField(speedFactor, hueHex) {
+      if (!wCtx || !cinemaVisible) return;
+      wCtx.clearRect(0, 0, cw, ch);
+      const cx = cw * 0.36;
+      const cy = ch * 0.50;
+      const baseStep = reducedMotion ? 0 : (0.0022 + speedFactor * 0.042);
+
+      for (let i = 0; i < stars.length; i++) {
+        const st = stars[i];
+        const prevZ = st.z;
+        st.z -= baseStep;
+        if (st.z <= 0.04) {
+          st.x = (Math.random() - 0.5) * 2.2;
+          st.y = (Math.random() - 0.5) * 2.2;
+          st.z = 1.05;
+          continue;
+        }
+        const sx = cx + (st.x / st.z) * (cw * 0.42);
+        const sy = cy + (st.y / st.z) * (ch * 0.42);
+        if (sx < -40 || sx > cw + 40 || sy < -40 || sy > ch + 40) continue;
+
+        const alpha = clamp01((1.05 - st.z) * 0.85);
+        const streakZ = Math.min(1.05, prevZ + speedFactor * 0.065);
+        const px = cx + (st.x / streakZ) * (cw * 0.42);
+        const py = cy + (st.y / streakZ) * (ch * 0.42);
+
+        wCtx.strokeStyle = i % 3 === 0 ? hueHex : (i % 3 === 1 ? '#60A5FA' : '#C8BDF7');
+        wCtx.globalAlpha = alpha * (0.45 + Math.min(0.55, speedFactor * 6));
+        wCtx.lineWidth = Math.max(0.8, st.s * (1.15 - st.z));
+        wCtx.beginPath();
+        wCtx.moveTo(px, py);
+        wCtx.lineTo(sx, sy);
+        wCtx.stroke();
+      }
+      wCtx.globalAlpha = 1;
+    }
+
+    function applyCinemaState(p, vel) {
+      // 1. Supersonic Jet & Trail
+      if (flightTrail && boostPlane && pathTotalLen > 0) {
+        const len = p * pathTotalLen;
+        flightTrail.style.strokeDashoffset = (pathTotalLen - len).toFixed(1);
+        const pt = flightTrail.getPointAtLength(len);
+        const ptA = flightTrail.getPointAtLength(Math.min(pathTotalLen, len + 4));
+        const ptB = flightTrail.getPointAtLength(Math.max(0, len - 4));
+        const ang = Math.atan2(ptA.y - ptB.y, ptA.x - ptB.x) * (180 / Math.PI);
+        const boostScale = 1 + Math.min(0.24, vel * 5.2);
+
+        boostPlane.setAttribute('transform',
+          'translate(' + pt.x.toFixed(1) + ',' + pt.y.toFixed(1) + ') rotate(' + ang.toFixed(1) + ') scale(' + boostScale.toFixed(2) + ')'
+        );
+        if (jetFlame) {
+          jetFlame.setAttribute('transform', 'scale(' + (1 + Math.min(1.5, vel * 24)).toFixed(2) + ', 1)');
+        }
+        if (sonicRing) {
+          const sr = 1 + Math.min(1.1, vel * 16);
+          sonicRing.setAttribute('transform', 'scale(' + sr.toFixed(2) + ')');
+          sonicRing.setAttribute('opacity', Math.min(0.95, 0.25 + vel * 12).toFixed(2));
+        }
+      }
+
+      // 2. 3D Horizon Floor Scroll Motion
+      if (horizonGrid && !reducedMotion) {
+        const gridShift = (p * 520) % 52;
+        horizonGrid.style.transform = 'rotateX(74deg) translateY(' + gridShift.toFixed(1) + 'px)';
+      }
+
+      if (cinemaScrubFill) {
+        cinemaScrubFill.style.transform = 'scaleX(' + Math.max(0.015, p).toFixed(4) + ')';
+      }
+
+      // 3. Interpolated 3D Camera Angle Across Chapters + 4D Mouse Parallax
+      const scaled = p * totalScenes;
+      const activeIdx = Math.min(totalScenes - 1, Math.max(0, Math.floor(scaled)));
+      const nextIdx = Math.min(totalScenes - 1, activeIdx + 1);
+      const localT = clamp01(scaled - activeIdx);
+      const blendCam = clamp01((localT - 0.65) / 0.35);
+
+      const cfgA = sceneConfigs[activeIdx];
+      const cfgB = sceneConfigs[nextIdx];
+
+      if (curSceneIdx !== activeIdx) {
+        curSceneIdx = activeIdx;
+        if (cinemaWinTitle) cinemaWinTitle.textContent = cfgA.title;
+        if (planeHintArabic) planeHintArabic.textContent = cfgA.hint;
+        if (satChip1) satChip1.textContent = cfgA.chips[0];
+        if (satChip2) satChip2.textContent = cfgA.chips[1];
+        if (satChip3) satChip3.textContent = cfgA.chips[2];
+        if (cinemaAura) cinemaAura.style.background = cfgA.aura;
+      }
+
+      if (planeSpeedLabel) {
+        const mult = (1.0 + p * 4.2 + Math.min(3.0, vel * 48)).toFixed(1);
+        planeSpeedLabel.textContent = mult + 'x';
+      }
+      if (planeSceneTag) {
+        planeSceneTag.textContent = 'CHAPTER ' + (activeIdx + 1) + ' / ' + totalScenes;
+      }
+
+      if (cinemaRig && window.innerWidth > 920) {
+        const ry = lerp(cfgA.cam.ry, cfgB.cam.ry, blendCam) + ptrX * 5.2;
+        const rx = lerp(cfgA.cam.rx, cfgB.cam.rx, blendCam) - ptrY * 4.2;
+        const tz = lerp(cfgA.cam.tz, cfgB.cam.tz, blendCam);
+        const sc = lerp(cfgA.cam.sc, cfgB.cam.sc, blendCam);
+        cinemaRig.style.transform =
+          'translate3d(0,0,' + tz.toFixed(1) + 'px) rotateY(' + ry.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg) scale(' + sc.toFixed(3) + ')';
+        if (planeDepthTag) {
+          planeDepthTag.textContent = '3D ' + Math.round(ry) + '°/' + Math.round(rx) + '°';
+        }
+      }
+
+      // 4D Dynamic Specular Light Sheen gliding across glass!
+      if (deviceSheen) {
+        const sheenPos = -110 + (localT * 220) + (ptrX * 26);
+        deviceSheen.style.transform = 'translateX(' + sheenPos.toFixed(1) + '%)';
+      }
+
+      // 4. 3D Cross-Fade & Depth Transitions on Story & Screen Scenes
+      for (let i = 0; i < totalScenes; i++) {
+        const isCur = (i === activeIdx);
+        const sEl = storyScenes[i];
+        const mEl = screenScenes[i];
+
+        let alpha = 0, ty = 26, rxS = 8, scS = 0.94;
+        if (isCur) {
+          const fadeIn = (i === 0) ? 1 : clamp01(localT / 0.16);
+          const fadeOut = (i === totalScenes - 1) ? 1 : clamp01((1 - localT) / 0.13);
+          alpha = Math.min(fadeIn, fadeOut);
+          ty = (1 - fadeIn) * 26 - (1 - fadeOut) * 18;
+          rxS = (1 - fadeIn) * 9 - (1 - fadeOut) * 7;
+          scS = 0.95 + alpha * 0.05;
+        }
+
+        sEl.classList.toggle('is-active', isCur);
+        sEl.style.opacity = alpha.toFixed(3);
+        sEl.style.transform = 'translate3d(0,' + ty.toFixed(1) + 'px,0) rotateX(' + rxS.toFixed(1) + 'deg)';
+
+        mEl.classList.toggle('is-active', isCur);
+        mEl.style.opacity = alpha.toFixed(3);
+        mEl.style.transform = 'translate3d(0,' + (ty * 0.65).toFixed(1) + 'px,0) scale(' + scS.toFixed(3) + ')';
+
+        if (chapBtns[i]) chapBtns[i].classList.toggle('active', isCur);
+      }
+
+      // 5. Live Scrubbed Telemetry inside Each Chapter
+      if (activeIdx === 1) {
+        const prog = clamp01(localT * 1.25);
+        const pingNow = Math.round(120 - prog * 98);
+        const elP = document.getElementById('scrubPingVal');
+        const elMs = document.getElementById('scrubMeMs');
+        const elBar = document.getElementById('scrubMeBar');
+        if (elP) elP.textContent = Math.max(22, pingNow) + ' ms';
+        if (elMs) elMs.textContent = Math.max(22, pingNow) + ' ms • 0% Loss';
+        if (elBar) elBar.style.transform = 'scaleX(' + Math.max(0.18, 0.94 - prog * 0.74).toFixed(3) + ')';
+        const b1 = document.getElementById('lagB1');
+        const b2 = document.getElementById('lagB2');
+        const b3 = document.getElementById('lagB3');
+        const b4 = document.getElementById('lagB4');
+        if (b1) b1.classList.toggle('lit', prog > 0.10);
+        if (b2) b2.classList.toggle('lit', prog > 0.30);
+        if (b3) b3.classList.toggle('lit', prog > 0.52);
+        if (b4) b4.classList.toggle('lit', prog > 0.72);
+      } else if (activeIdx === 2) {
+        const prog = clamp01(localT * 1.25);
+        const stby = (8.4 - prog * 8.0).toFixed(1);
+        const elS = document.getElementById('scrubStandbyGb');
+        if (elS) elS.textContent = Math.max(0.4, parseFloat(stby)).toFixed(1) + ' GB';
+      } else if (activeIdx === 3) {
+        const cps = Math.round(10 + clamp01(localT * 1.15) * 90);
+        const elC = document.getElementById('scrubCpsVal');
+        if (elC) elC.textContent = cps + ' CPS';
+      } else if (activeIdx === 4) {
+        const prog = clamp01(localT * 1.2);
+        const fps = Math.round(240 + prog * 4760);
+        const elF = document.getElementById('scrubRbxFps');
+        if (elF) elF.textContent = Math.min(5000, fps);
+        if (rbxGaugeArc) {
+          const dashOff = 314.16 * (1 - prog);
+          rbxGaugeArc.style.strokeDashoffset = dashOff.toFixed(1);
+        }
+      }
+    }
+
+    // Smooth unified rAF loop (automatically pauses when cinema section scrolls out of view!)
+    let animLoopId = 0;
+    function cinemaLoop() {
+      if (!cinemaVisible) {
+        animLoopId = 0;
+        return;
+      }
+      if (window.innerWidth > 920) {
+        targetP = computeScrollProgress();
+      }
+      const diff = targetP - smoothP;
+      smoothP = reducedMotion ? targetP : (smoothP + diff * 0.13);
+      smoothVel = smoothVel * 0.84 + Math.abs(diff) * 0.16;
+
+      ptrX += (ptrTargetX - ptrX) * 0.08;
+      ptrY += (ptrTargetY - ptrY) * 0.08;
+
+      const hue = sceneConfigs[Math.max(0, curSceneIdx)]?.starHue || '#A78BFA';
+      drawWarpField(smoothVel, hue);
+      applyCinemaState(smoothP, smoothVel);
+
+      animLoopId = requestAnimationFrame(cinemaLoop);
+    }
+
+    function ensureCinemaLoop() {
+      if (!animLoopId && cinemaVisible) {
+        animLoopId = requestAnimationFrame(cinemaLoop);
+      }
+    }
+
+    // Subtle 4D pointer parallax scoped strictly to the cinema sticky box
+    if (cinemaSticky && !reducedMotion) {
+      cinemaSticky.addEventListener('pointermove', (e) => {
+        if (window.innerWidth <= 920) return;
+        const r = cinemaSticky.getBoundingClientRect();
+        ptrTargetX = ((e.clientX - r.left) / Math.max(1, r.width) - 0.5) * 2;
+        ptrTargetY = ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2;
+      }, { passive: true });
+      cinemaSticky.addEventListener('pointerleave', () => {
+        ptrTargetX = 0;
+        ptrTargetY = 0;
+      }, { passive: true });
+    }
+
+    window.addEventListener('resize', () => {
+      resizeWarpCanvas();
+      targetP = computeScrollProgress();
+      applyCinemaState(targetP, 0);
+    }, { passive: true });
+
+    function jumpToScene(idx) {
+      if (window.innerWidth <= 920) {
+        manualMobileScene = idx;
+        targetP = (idx + 0.5) / totalScenes;
+        smoothP = targetP;
+        applyCinemaState(smoothP, 0);
+        return;
+      }
+      if (!cinemaEl) return;
+      const topAbs = cinemaEl.getBoundingClientRect().top + window.scrollY;
+      const totalScrollable = Math.max(1, cinemaEl.offsetHeight - window.innerHeight);
+      const destY = topAbs + ((idx + 0.42) / totalScenes) * totalScrollable;
+      window.scrollTo({ top: destY, behavior: 'smooth' });
+    }
+
+    // =====================================================================
+    // 2. INTERSECTION OBSERVERS (AUTO-PAUSE CANVAS OFF-SCREEN + REVEALS)
+    // =====================================================================
+    if ('IntersectionObserver' in window) {
+      if (cinemaEl) {
+        new IntersectionObserver((entries) => {
+          cinemaVisible = entries[0].isIntersecting;
+          if (cinemaVisible) ensureCinemaLoop();
+        }, { rootMargin: '120px 0px' }).observe(cinemaEl);
+      }
+
+      const revealEls = document.querySelectorAll('.reveal');
+      const io = new IntersectionObserver((entries) => {
+        for (let i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            entries[i].target.classList.add('in-view');
+            io.unobserve(entries[i].target);
+          }
+        }
+      }, { threshold: 0.06 });
+      revealEls.forEach(el => io.observe(el));
+
+      const siteHeader = document.getElementById('siteHeader');
+      const topSent = document.getElementById('topSentinel');
+      if (topSent) {
+        new IntersectionObserver((e) => {
+          siteHeader.classList.toggle('scrolled', !e[0].isIntersecting);
+        }).observe(topSent);
+      }
+
+      const floatingBar = document.getElementById('floatingBar');
+      const heroEnd = document.getElementById('heroEndSentinel');
+      if (heroEnd) {
+        new IntersectionObserver((e) => {
+          const past = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+          floatingBar.classList.toggle('visible', past);
+        }).observe(heroEnd);
+      }
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('in-view'));
+    }
+
+    targetP = computeScrollProgress();
+    smoothP = targetP;
+    applyCinemaState(smoothP, 0);
+    ensureCinemaLoop();
+
+    // =====================================================================
+    // 3. INTERACTIVE SANDBOX CONTROLS
+    // =====================================================================
+    function switchSim(id, btn) {
+      document.querySelectorAll('.sim-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.win-nav-item').forEach(b => b.classList.remove('active'));
+      const pane = document.getElementById('sim-' + id);
+      if (pane) pane.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    function runLagSim() {
+      const g = document.getElementById('sbLagGame').value;
+      const me = document.getElementById('sbLagMe').checked;
+      document.getElementById('sbLagLog').textContent =
+        'تم تفعيل TCP NoDelay + QoS DSCP 46 لـ ' + g + ' + تفريغ DNS/ARP' + (me ? ' + حماية مسار الشرق الأوسط (22ms)!' : '!');
+      document.getElementById('sbLagBadge').textContent = 'ACTIVE • 22ms';
+      document.getElementById('sbLagBadge').style.color = '#38C98D';
+      showToast('تمت معاينة MK442 لتخفيف اللاق بنجاح');
+    }
+
+    function resetLagSim() {
+      document.getElementById('sbLagLog').textContent = 'تمت استعادة إعدادات الشبكة والـ DNS وجدار الحماية للوضع الافتراضي.';
+      document.getElementById('sbLagBadge').textContent = 'DEFAULT';
+      document.getElementById('sbLagBadge').style.color = '#C2DCFF';
+    }
+
+    let sbOvItems = [
+      { id: 'captures', label: '📁 ملفات المقاطع', on: true },
+      { id: 'lag', label: '🌐 MK442 لتخفيف اللاق', on: true },
+      { id: 'ram', label: '🧠 منظّف الرام الذكي', on: true },
+      { id: 'lock', label: '🔒 قفل الماوس (Alt+L)', on: true },
+      { id: 'vol', label: '🔊 مكسر صوت البرامج', on: true }
+    ];
+
+    function renderOvSim() {
+      const host = document.getElementById('sbOvList');
+      if (!host) return;
+      host.innerHTML = '';
+      sbOvItems.forEach((it, idx) => {
+        const row = document.createElement('div');
+        row.className = 'sim-reorder-row';
+        row.innerHTML =
+          '<label style="display:flex;align-items:center;gap:8px;cursor:pointer;">' +
+          '<input type="checkbox" ' + (it.on ? 'checked' : '') + ' onchange="toggleOvSim(' + idx + ')" style="accent-color:#8B72E8;" />' +
+          '<span style="color:' + (it.on ? '#F2F5FC' : '#6E7894') + ';">' + it.label + '</span></label>' +
+          '<div style="display:flex;gap:4px;">' +
+          '<button class="sim-arrow-btn" onclick="moveOvSim(' + idx + ',-1)">▲</button>' +
+          '<button class="sim-arrow-btn" onclick="moveOvSim(' + idx + ',1)">▼</button></div>';
+        host.appendChild(row);
+      });
+    }
+
+    function toggleOvSim(idx) { sbOvItems[idx].on = !sbOvItems[idx].on; renderOvSim(); }
+    function moveOvSim(idx, delta) {
+      const n = idx + delta;
+      if (n < 0 || n >= sbOvItems.length) return;
+      const tmp = sbOvItems[idx]; sbOvItems[idx] = sbOvItems[n]; sbOvItems[n] = tmp;
+      renderOvSim();
+    }
+    function resetOvSim() {
+      sbOvItems = [
+        { id: 'captures', label: '📁 ملفات المقاطع', on: true },
+        { id: 'lag', label: '🌐 MK442 لتخفيف اللاق', on: true },
+        { id: 'ram', label: '🧠 منظّف الرام الذكي', on: true },
+        { id: 'lock', label: '🔒 قفل الماوس (Alt+L)', on: true },
+        { id: 'vol', label: '🔊 مكسر صوت البرامج', on: true }
+      ];
+      renderOvSim();
+      showToast('تم إرجاع الترتيب الافتراضي لـ Alt+Z');
+    }
+    renderOvSim();
+
+    function updateAcSim() {
+      const cps = parseInt(document.getElementById('sbAcCps').value, 10);
+      const ms = Math.max(10, Math.round(1000 / cps));
+      const target = document.getElementById('sbAcTarget').value;
+      const trig = document.getElementById('sbAcTrig').value;
+      document.getElementById('sbAcCpsVal').textContent = cps + ' CPS (' + ms + 'ms)';
+      document.getElementById('sbAcLog').textContent = 'الهدف: ' + target + ' • السرعة: ' + cps + ' CPS • التشغيل: ' + trig;
+    }
+
+    function setSbRbx(fps) {
+      document.getElementById('sbRbxVal').textContent = fps + ' FPS';
+      showToast('معاينة: FramerateCap = ' + fps + ' FPS');
+    }
+
+    function cleanSbRam() {
+      document.getElementById('sbRamPct').textContent = '41%';
+      document.getElementById('sbRamStby').textContent = '0.4 GB';
+      document.getElementById('sbRamLog').textContent = 'تم تفريغ ~7.4 GB من Standby Priority 0 + دمج صفحات الذاكرة بنجاح!';
+      showToast('تمت معاينة تفريغ Standby RAM بنجاح');
+    }
+
+    // Navigation & Toast
+    function openView(name, scrollTop = true) {
+      const home = document.getElementById('view-home');
+      const guide = document.getElementById('view-guide');
+      const navHome = document.getElementById('navHome');
+      const navGuide = document.getElementById('navGuide');
+      const isGuide = name === 'guide';
+      home.classList.toggle('active', !isGuide);
+      guide.classList.toggle('active', isGuide);
+      navHome.classList.toggle('active', !isGuide);
+      navGuide.classList.toggle('active', isGuide);
+      if (isGuide) {
+        if (location.hash !== '#guide') history.replaceState(null, '', '#guide');
+      } else if (location.hash === '#guide') {
+        history.replaceState(null, '', '#top');
+      }
+      if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openDocTab(id, btn) {
+      document.querySelectorAll('.doc-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.doc-tab').forEach(b => b.classList.remove('active'));
+      const panel = document.getElementById('doc-' + id);
+      if (panel) panel.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyCode() {
+      const code = 'MK442';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code)
+          .then(() => showToast('تم نسخ كود الشوب MK442'))
+          .catch(() => fallbackCopy(code));
+      } else {
+        fallbackCopy(code);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast('تم نسخ كود الشوب MK442');
+    }
+
+    if (location.hash === '#guide') openView('guide', false);
+  </script>
+</body>
+</html>
