@@ -1,0 +1,2520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MK Shadow Optimizer v8.4 Studio — تطوير Mk Sizaro</title>
+  <meta name="description" content="MK Shadow Optimizer v8.4 Studio لويندوز 10 و 11 من تطوير Mk Sizaro (MK442). أصوات استوديو طبيعية وحقيقية، فتح سلس 120Hz لشريط Alt+Z، مخزن دائري مستقر مع تثبيت وإصلاح من الإعدادات، MK442 لتخفيف اللاق والبنق، أوتو كليكر شامل، وفك فريمات روبلوكس فوق 5000+ FPS." />
+  <meta name="theme-color" content="#05070F" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <script>
+    // ضمان فتح الموقع دائماً من الأعلى تماماً حتى لو الرابط فيه #download
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash === '#download' || location.hash === '#top') {
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    }
+    window.scrollTo(0, 0);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #05070F;
+      --bg-surface: #0B101E;
+      --bg-panel: #11182E;
+      --bg-inset: #070A14;
+
+      --border: rgba(148, 163, 214, 0.12);
+      --border-strong: rgba(162, 178, 236, 0.26);
+
+      --purple: #8E74F2;
+      --purple-deep: #4A3598;
+      --purple-soft: rgba(142, 116, 242, 0.16);
+      --purple-border: rgba(162, 140, 248, 0.40);
+      --purple-text: #D8CEFF;
+
+      --blue: #5EA5FA;
+      --blue-deep: #214A91;
+      --blue-soft: rgba(94, 165, 250, 0.16);
+      --blue-border: rgba(116, 178, 252, 0.36);
+      --blue-text: #C6E0FF;
+
+      --green: #38D292;
+      --green-soft: rgba(56, 210, 146, 0.15);
+      --green-border: rgba(56, 210, 146, 0.38);
+
+      --amber: #EBBF52;
+      --amber-soft: rgba(235, 191, 82, 0.15);
+      --amber-border: rgba(235, 191, 82, 0.36);
+
+      --red: #F26B7A;
+
+      --text: #F4F7FE;
+      --text-secondary: #A8B2CA;
+      --text-muted: #707B98;
+
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --sans: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.74;
+      min-height: 100vh;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* ==================== KEYFRAMES ==================== */
+    @keyframes heroRise {
+      from { opacity: 0; transform: translate3d(0, 24px, 0) scale(0.98); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+    @keyframes viewFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    @keyframes scrollCueBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+    @keyframes ringSpinA {
+      from { transform: translate3d(-50%, -50%, -74px) rotateX(68deg) rotateZ(0deg); }
+      to { transform: translate3d(-50%, -50%, -74px) rotateX(68deg) rotateZ(360deg); }
+    }
+    @keyframes ringSpinB {
+      from { transform: translate3d(-50%, -50%, -104px) rotateX(74deg) rotateY(18deg) rotateZ(360deg); }
+      to { transform: translate3d(-50%, -50%, -104px) rotateX(74deg) rotateY(18deg) rotateZ(0deg); }
+    }
+    @keyframes portalSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes soundWave {
+      0%, 100% { transform: scaleY(0.24); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes chipFloat {
+      0%, 100% { margin-top: 0px; }
+      50% { margin-top: -7px; }
+    }
+    @keyframes shardDrift {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      50% { transform: translate3d(0, -14px, 0) rotate(12deg); }
+    }
+
+    .h-anim { opacity: 0; animation: heroRise 0.64s var(--ease) forwards; }
+    .d-1 { animation-delay: 0.04s; }
+    .d-2 { animation-delay: 0.12s; }
+    .d-3 { animation-delay: 0.20s; }
+    .d-4 { animation-delay: 0.28s; }
+    .d-5 { animation-delay: 0.36s; }
+
+    /* Self-Building 3D Assembly Reveals for Lower Sections */
+    .build-reveal {
+      opacity: 0;
+      transform: perspective(900px) translate3d(0, 28px, -24px) rotateX(8deg) scale(0.965);
+      transition: opacity 0.62s var(--ease), transform 0.68s var(--ease);
+    }
+    .build-reveal.in-view {
+      opacity: 1;
+      transform: perspective(900px) translate3d(0, 0, 0) rotateX(0deg) scale(1);
+    }
+    .build-d1 { transition-delay: 0.06s; }
+    .build-d2 { transition-delay: 0.14s; }
+    .build-d3 { transition-delay: 0.22s; }
+    .build-d4 { transition-delay: 0.30s; }
+
+    /* ==================== TOP PROGRESS RAIL & HEADER ==================== */
+    .top-progress-rail {
+      position: fixed;
+      top: 0; left: 0; right: 0; height: 2.5px; z-index: 90;
+      background: rgba(148, 163, 214, 0.08);
+      pointer-events: none;
+    }
+    .top-progress-fill {
+      width: 100%; height: 100%;
+      background: linear-gradient(90deg, #38D292, #5EA5FA, #8E74F2);
+      transform-origin: right center; transform: scaleX(0); will-change: transform;
+    }
+
+    header {
+      position: sticky; top: 0; z-index: 70;
+      background: rgba(5, 7, 15, 0.93);
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    header.scrolled {
+      border-bottom-color: rgba(142, 116, 242, 0.36);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.56);
+    }
+
+    .nav-bar {
+      max-width: 1120px; margin: 0 auto; padding: 10px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--text); text-decoration: none; cursor: pointer; user-select: none;
+    }
+    .brand img {
+      width: 32px; height: 32px; border-radius: 9px;
+      border: 1px solid var(--purple-border); background: #0C101B;
+      box-shadow: 0 0 18px rgba(142, 116, 242, 0.30);
+      transition: transform 0.22s var(--ease);
+    }
+    .brand:hover img { transform: scale(1.08) rotate(-5deg); }
+    .brand-title { font-size: 15.5px; font-weight: 700; letter-spacing: -0.01em; }
+    .ver-tag {
+      font-family: var(--mono); font-size: 11px; font-weight: 700;
+      color: var(--purple-text); background: var(--purple-soft);
+      border: 1px solid var(--purple-border); padding: 1px 7px; border-radius: 6px; direction: ltr;
+    }
+
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-btn {
+      background: transparent; border: 1px solid transparent; color: var(--text-secondary);
+      font-family: inherit; font-size: 13.2px; font-weight: 500; padding: 6px 12px;
+      border-radius: var(--radius-sm); cursor: pointer; text-decoration: none;
+      transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+    .nav-btn:hover { color: var(--text); background: rgba(142, 116, 242, 0.12); }
+    .nav-btn.active { color: var(--text); background: var(--bg-panel); border-color: var(--border-strong); }
+
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .sfx-chip, .code-chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px;
+      border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border);
+      color: var(--text-secondary); font-family: inherit; font-size: 12px; font-weight: 600;
+      cursor: pointer; transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+    }
+    .sfx-chip:hover, .code-chip:hover { border-color: var(--purple-border); background: var(--purple-soft); color: var(--text); }
+    .sfx-chip.is-on { border-color: var(--green-border); background: var(--green-soft); color: var(--green); }
+    .code-chip .mono { color: var(--purple-text); font-weight: 700; }
+
+    .nav-dl {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 15px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #6950D6 0%, #2A61BE 100%);
+      border: 1px solid rgba(216, 206, 255, 0.34); color: #F8FAFC;
+      font-size: 13px; font-weight: 700; text-decoration: none;
+      box-shadow: 0 4px 16px rgba(96, 70, 202, 0.38);
+      transition: transform 0.18s var(--ease), filter 0.18s ease;
+    }
+    .nav-dl:hover { transform: translateY(-1px); filter: brightness(1.1); }
+
+    .view { display: none; }
+    .view.active { display: block; animation: viewFade 0.28s var(--ease); }
+
+    /* ==================== 1. EPIC 3D HERO (#download AT TOP!) ==================== */
+    .hero-backdrop {
+      position: relative; overflow: hidden;
+      background-image:
+        radial-gradient(ellipse 74% 530px at 78% -10%, rgba(105, 80, 214, 0.34), transparent 72%),
+        radial-gradient(ellipse 62% 460px at 18% 4%, rgba(42, 97, 190, 0.28), transparent 72%),
+        radial-gradient(ellipse 48% 300px at 50% 88%, rgba(56, 210, 146, 0.11), transparent 74%),
+        linear-gradient(to bottom, rgba(11, 16, 30, 0.32) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(to left, rgba(148, 163, 214, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 214, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 90%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 90%);
+      pointer-events: none;
+    }
+
+    .hero-shard {
+      position: absolute; pointer-events: none; border-radius: 16px;
+      border: 1px solid rgba(162, 140, 248, 0.24);
+      background: linear-gradient(135deg, rgba(105, 80, 214, 0.16), rgba(42, 97, 190, 0.08));
+      animation: shardDrift 7s ease-in-out infinite;
+    }
+    .shard-a { width: 94px; height: 94px; top: 82px; right: 7%; transform: rotate(18deg); }
+    .shard-b { width: 70px; height: 70px; bottom: 92px; left: 8%; border-color: rgba(56, 210, 146, 0.26); animation-delay: -2.8s; }
+    .shard-c { width: 48px; height: 48px; top: 148px; left: 14%; border-color: rgba(94, 165, 250, 0.26); animation-delay: -4.4s; }
+
+    .hero { padding: 62px 0 52px; text-align: center; }
+    .hero-inner { max-width: 860px; margin: 0 auto; }
+
+    .hero-emblem {
+      position: relative; width: 80px; height: 80px; margin: 0 auto 20px;
+      display: grid; place-items: center;
+    }
+    .hero-emblem-ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      border: 2px solid transparent; border-top-color: var(--purple);
+      border-right-color: var(--blue); border-bottom-color: var(--green);
+      animation: portalSpin 5.2s linear infinite;
+    }
+    .hero-emblem img {
+      width: 52px; height: 52px; border-radius: 13px;
+      border: 1px solid var(--purple-border);
+      box-shadow: 0 0 30px rgba(142, 116, 242, 0.48);
+    }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-size: 12.6px; font-weight: 600; color: var(--blue-text);
+      background: linear-gradient(90deg, rgba(42, 97, 190, 0.28), rgba(105, 80, 214, 0.30));
+      border: 1px solid var(--purple-border); padding: 5px 16px; border-radius: 999px;
+      margin-bottom: 18px; box-shadow: 0 0 26px rgba(105, 80, 214, 0.25);
+    }
+    .eyebrow-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: var(--green);
+      box-shadow: 0 0 10px var(--green); animation: dotPulse 2.2s ease-in-out infinite;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4.7vw, 50px); font-weight: 700; line-height: 1.25;
+      letter-spacing: -0.02em; color: var(--text); margin-bottom: 15px;
+    }
+    .hero h1 span { color: #B8CAEE; font-weight: 600; }
+
+    .hero-desc {
+      font-size: 15.8px; color: var(--text-secondary); max-width: 720px;
+      margin: 0 auto 26px; line-height: 1.84;
+    }
+
+    .cta-row {
+      display: flex; align-items: center; justify-content: center;
+      gap: 11px; flex-wrap: wrap; margin-bottom: 24px;
+    }
+
+    .btn-primary {
+      position: relative; overflow: hidden; display: inline-flex; align-items: center;
+      justify-content: center; gap: 9px; padding: 13px 27px; border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #6950D6 0%, #2A61BE 100%);
+      border: 1px solid rgba(216, 206, 255, 0.42); color: #F8FAFC;
+      font-family: inherit; font-size: 15px; font-weight: 700; text-decoration: none;
+      cursor: pointer; box-shadow: 0 10px 32px rgba(56, 40, 130, 0.66);
+      transition: transform 0.22s var(--ease), border-color 0.2s ease, filter 0.2s ease, box-shadow 0.22s ease;
+    }
+    .btn-primary::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(110deg, transparent 26%, rgba(255,255,255,0.24) 50%, transparent 74%);
+      transform: translateX(132%); transition: transform 0.62s var(--ease);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px) scale(1.02); border-color: rgba(216, 206, 255, 0.70);
+      filter: brightness(1.1); box-shadow: 0 16px 40px rgba(105, 80, 214, 0.58);
+    }
+    .btn-primary:hover::after { transform: translateX(-132%); }
+
+    .btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 19px; border-radius: var(--radius-md); background: var(--bg-surface);
+      color: var(--text); border: 1px solid var(--border-strong); font-family: inherit;
+      font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease);
+    }
+    .btn-ghost:hover { background: var(--bg-panel); border-color: var(--purple-border); transform: translateY(-1px); }
+
+    .hero-stats-bar {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+      max-width: 800px; margin: 0 auto 24px;
+    }
+    .hero-stat-pill {
+      background: rgba(11, 16, 30, 0.86); border: 1px solid var(--border);
+      border-radius: 12px; padding: 11px 10px;
+      transition: border-color 0.2s ease, transform 0.2s var(--ease);
+    }
+    .hero-stat-pill:hover { border-color: var(--purple-border); transform: translateY(-2px); }
+    .hero-stat-pill strong { display: block; font-family: var(--mono); font-size: 16px; font-weight: 700; direction: ltr; margin-bottom: 1px; }
+    .hero-stat-pill span { font-size: 11.4px; color: var(--text-muted); }
+
+    .scroll-cue {
+      display: inline-flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 600;
+      color: var(--purple-text);
+      background: linear-gradient(90deg, rgba(142, 116, 242, 0.18), rgba(94, 165, 250, 0.18));
+      border: 1px solid var(--purple-border); padding: 8px 18px; border-radius: 999px;
+      text-decoration: none; cursor: pointer; box-shadow: 0 0 26px rgba(142, 116, 242, 0.22);
+      animation: scrollCueBob 2.2s ease-in-out infinite;
+    }
+
+    /* ==================== 2. SELF-BUILDING 3D / 4D SCROLL ARCHITECTURE ==================== */
+    .scroll-cinema {
+      position: relative;
+      height: 660vh;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cinema-sticky {
+      position: sticky; top: 54px;
+      height: calc(100vh - 54px); min-height: 645px; max-height: 920px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      overflow: hidden; padding: 14px 0 16px; isolation: isolate;
+    }
+
+    #warpCanvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+
+    .horizon-floor {
+      position: absolute; left: -25%; right: -25%; bottom: -82px; height: 46%;
+      z-index: 1; pointer-events: none; perspective: 520px; overflow: hidden;
+    }
+    .horizon-grid {
+      width: 100%; height: 220%;
+      transform: rotateX(74deg) translateY(0px); transform-origin: center top;
+      background-image:
+        linear-gradient(to left, rgba(142, 116, 242, 0.18) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(94, 165, 250, 0.20) 1px, transparent 1px);
+      background-size: 64px 52px;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.80) 36%, rgba(0,0,0,0) 94%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.80) 36%, rgba(0,0,0,0) 94%);
+      will-change: transform;
+    }
+
+    .cinema-aura {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        radial-gradient(ellipse 54% 48% at 32% 52%, rgba(116, 86, 236, 0.28), transparent 70%),
+        radial-gradient(ellipse 46% 42% at 72% 46%, rgba(56, 140, 240, 0.20), transparent 70%);
+    }
+
+    .flight-layer {
+      position: relative; z-index: 5; width: 100%; max-width: 1120px;
+      height: 84px; margin: 0 auto 2px; padding: 0 20px; flex-shrink: 0;
+    }
+    .flight-svg { width: 100%; height: 100%; overflow: visible; }
+    .flight-hud-row {
+      position: absolute; top: 2px; left: 20px; right: 20px;
+      display: flex; align-items: center; justify-content: space-between; pointer-events: none;
+    }
+    .flight-hud-badge {
+      display: inline-flex; align-items: center; gap: 9px; padding: 5px 13px;
+      border-radius: 999px; background: rgba(11, 16, 30, 0.92);
+      border: 1px solid var(--purple-border); font-family: var(--mono); font-size: 11px;
+      color: var(--blue-text); direction: ltr; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+    }
+    .flight-hud-badge strong { color: var(--green); }
+    .flight-hud-badge .hud-z { color: var(--purple-text); }
+
+    /* Main 3D Stage Grid */
+    .cinema-stage {
+      position: relative; z-index: 6; flex: 1;
+      display: grid; grid-template-columns: 0.88fr 1.22fr; gap: 32px;
+      align-items: center; min-height: 0;
+    }
+
+    .story-col {
+      position: relative; min-height: 365px; display: flex; align-items: center; perspective: 920px;
+    }
+    .story-scene {
+      position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center;
+      opacity: 0; pointer-events: none; will-change: transform, opacity; transform-style: preserve-3d;
+    }
+    .story-scene.is-active { pointer-events: auto; }
+
+    .scene-step-pill {
+      display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+      padding: 5px 12px; border-radius: 7px; background: var(--purple-soft);
+      border: 1px solid var(--purple-border); font-size: 11.6px; font-weight: 700;
+      color: var(--purple-text); margin-bottom: 13px; box-shadow: 0 4px 18px rgba(105, 80, 214, 0.25);
+    }
+    .scene-step-pill.green { background: var(--green-soft); border-color: var(--green-border); color: var(--green); }
+    .scene-step-pill.blue { background: var(--blue-soft); border-color: var(--blue-border); color: var(--blue-text); }
+    .scene-step-pill.gold { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+
+    .story-scene h2 {
+      font-size: clamp(23px, 2.8vw, 33px); font-weight: 700; line-height: 1.3;
+      color: var(--text); margin-bottom: 12px; letter-spacing: -0.015em;
+    }
+    .story-scene p {
+      font-size: 14.6px; color: var(--text-secondary); line-height: 1.84; margin-bottom: 16px;
+    }
+    .story-points { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 13.4px; color: #DCE3F5; }
+    .story-points li {
+      display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 9px;
+      background: rgba(17, 24, 46, 0.64); border: 1px solid rgba(148, 163, 214, 0.12);
+    }
+    .story-points li::before {
+      content: ''; width: 7px; height: 7px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--purple), var(--blue));
+      box-shadow: 0 0 10px var(--purple); flex-shrink: 0;
+    }
+
+    /* Left Side: 3D/4D HOLOGRAPHIC SELF-ASSEMBLING CHASSIS */
+    .cinema-device-wrap {
+      position: relative; perspective: 1420px;
+      display: flex; align-items: center; justify-content: center; padding: 18px 8px;
+    }
+    .cinema-3d-rig { position: relative; width: 100%; transform-style: preserve-3d; will-change: transform; }
+
+    .holo-ring { position: absolute; top: 50%; left: 50%; border-radius: 50%; pointer-events: none; transform-style: preserve-3d; }
+    .holo-ring-a {
+      width: 555px; height: 555px; border: 1.5px dashed rgba(142, 116, 242, 0.38);
+      box-shadow: 0 0 42px rgba(142, 116, 242, 0.16), inset 0 0 32px rgba(94, 165, 250, 0.12);
+      animation: ringSpinA 22s linear infinite;
+    }
+    .holo-ring-b {
+      width: 650px; height: 650px; border: 1px solid rgba(56, 210, 146, 0.25);
+      animation: ringSpinB 30s linear infinite;
+    }
+
+    .device-depth-slab {
+      position: absolute; inset: 4px; border-radius: 18px;
+      background: linear-gradient(135deg, rgba(74, 53, 152, 0.50), rgba(33, 74, 145, 0.50));
+      border: 1px solid rgba(162, 140, 248, 0.32);
+      transform: translateZ(-24px); pointer-events: none;
+      box-shadow: 0 38px 86px rgba(0, 0, 0, 0.76);
+    }
+
+    /* Laser Blueprint SVG Overlay that draws itself during Chapter 1! */
+    .blueprint-svg {
+      position: absolute; inset: -3px; width: calc(100% + 6px); height: calc(100% + 6px);
+      z-index: 25; pointer-events: none; overflow: visible;
+    }
+
+    .sat-chip {
+      position: absolute; z-index: 26; display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 14px; border-radius: 11px; background: rgba(11, 16, 30, 0.96);
+      border: 1px solid var(--purple-border);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.58), 0 0 24px rgba(142, 116, 242, 0.24);
+      font-size: 11.8px; font-weight: 700; color: var(--text); pointer-events: none;
+      will-change: transform; animation: chipFloat 3.6s ease-in-out infinite;
+    }
+    .sat-chip .sat-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+    .sat-chip-1 { top: -17px; right: 18px; transform: translateZ(66px); border-color: var(--green-border); }
+    .sat-chip-2 { bottom: -17px; left: 22px; transform: translateZ(82px); border-color: var(--blue-border); animation-delay: -1.4s; }
+    .sat-chip-3 { top: 42%; left: -24px; transform: translateZ(56px); border-color: var(--purple-border); animation-delay: -2.3s; }
+
+    .cinema-device {
+      position: relative; background: #0A0E1B;
+      border: 1.5px solid rgba(162, 140, 248, 0.42); border-radius: 18px; overflow: hidden;
+      box-shadow: 0 28px 74px rgba(0, 0, 0, 0.68), 0 0 44px rgba(105, 80, 214, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      transform-style: preserve-3d;
+    }
+
+    .device-sheen {
+      position: absolute; inset: 0; z-index: 15; pointer-events: none;
+      background: linear-gradient(115deg, transparent 22%, rgba(216, 206, 255, 0.11) 46%, rgba(198, 224, 255, 0.18) 50%, transparent 74%);
+      transform: translateX(100%); will-change: transform;
+    }
+
+    .cinema-winbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 14px; background: linear-gradient(90deg, #10162B, #141734);
+      border-bottom: 1px solid var(--border); font-size: 11.6px; color: var(--text-secondary);
+    }
+    .cinema-winbar-right { display: flex; align-items: center; gap: 8px; }
+    .cinema-winbar-right img { width: 16px; height: 16px; border-radius: 4px; }
+
+    .cinema-screen-stack {
+      position: relative; height: 390px; background: #060913; overflow: hidden; perspective: 960px;
+    }
+
+    .screen-scene {
+      position: absolute; inset: 0; padding: 16px; opacity: 0; pointer-events: none;
+      will-change: transform, opacity; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .screen-scene.is-active { pointer-events: auto; }
+
+    .v-ico { width: 16px; height: 16px; flex-shrink: 0; display: inline-block; vertical-align: -3px; }
+
+    /* Screen 0: SELF-BUILDING 3D APP ASSEMBLY PARTS! */
+    .mk-mock {
+      display: grid; grid-template-columns: 44px 136px 1fr; gap: 9px; height: 100%;
+      transform-style: preserve-3d; perspective: 800px;
+    }
+    .asm-piece { will-change: transform, opacity; }
+    .mk-rail {
+      background: #0D1224; border: 1px solid var(--border); border-radius: 12px;
+      padding: 9px 6px; display: flex; flex-direction: column; align-items: center; gap: 7px;
+    }
+    .mk-rail-dot {
+      width: 29px; height: 29px; border-radius: 8px; background: #131B32;
+      border: 1px solid rgba(148, 163, 214, 0.14); display: grid; place-items: center;
+    }
+    .mk-rail-dot.on {
+      background: linear-gradient(135deg, #6950D6, #2A61BE);
+      border-color: var(--purple-border); box-shadow: 0 0 14px rgba(105, 80, 214, 0.52);
+    }
+
+    .mk-nav {
+      background: #0D1224; border: 1px solid var(--border); border-radius: 12px;
+      padding: 10px 8px; display: flex; flex-direction: column; gap: 4px;
+    }
+    .mk-nav-cat { font-size: 9.5px; color: var(--text-muted); font-weight: 700; margin-top: 4px; padding: 0 5px; }
+    .mk-nav-row { font-size: 11px; color: var(--text-secondary); padding: 5px 7px; border-radius: 7px; display: flex; align-items: center; gap: 6px; }
+    .mk-nav-row.on { background: rgba(105, 80, 214, 0.25); color: #F4F7FE; font-weight: 700; border: 1px solid var(--purple-border); }
+
+    .mk-canvas { display: flex; flex-direction: column; gap: 8px; }
+    .mk-banner {
+      background: linear-gradient(90deg, rgba(42, 97, 190, 0.32), rgba(105, 80, 214, 0.34));
+      border: 1px solid var(--purple-border); border-radius: 11px; padding: 9px 12px;
+      display: flex; align-items: center; justify-content: space-between; font-size: 11.4px; font-weight: 700;
+    }
+
+    .mk-cards-2x2 { flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .mk-card {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 11px;
+      padding: 10px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .mk-card h4 { font-size: 12px; font-weight: 700; color: var(--text); margin-bottom: 3px; display: flex; align-items: center; gap: 6px; }
+    .mk-card span { font-size: 10.4px; color: var(--text-muted); line-height: 1.5; }
+    .mk-card-tag {
+      align-self: flex-start; margin-top: 6px; font-family: var(--mono); font-size: 9.6px;
+      font-weight: 700; padding: 2px 7px; border-radius: 5px; background: var(--blue-soft); color: var(--blue-text);
+    }
+
+    /* Screen 1: Lag Reducer */
+    .lag-hero-row {
+      display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center;
+      background: linear-gradient(135deg, #0D1426, #13132E);
+      border: 1px solid var(--purple-border); border-radius: 12px; padding: 13px 15px;
+    }
+    .ping-big { font-family: var(--mono); font-size: 28px; font-weight: 700; direction: ltr; }
+    .ping-lbl { font-size: 11px; color: var(--text-muted); }
+
+    .route-bars { display: flex; flex-direction: column; gap: 9px; margin: 11px 0; }
+    .route-item { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; }
+    .route-top { display: flex; justify-content: space-between; font-size: 11.6px; margin-bottom: 6px; }
+    .route-track { height: 7px; border-radius: 99px; background: rgba(148, 163, 214, 0.14); overflow: hidden; }
+    .route-fill { height: 100%; border-radius: 99px; transform-origin: right center; will-change: transform; }
+
+    .lag-badges { display: flex; gap: 7px; flex-wrap: wrap; }
+    .lag-badge {
+      font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 7px;
+      background: var(--bg-panel); border: 1px solid var(--border); color: var(--text-muted);
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease);
+    }
+    .lag-badge.lit { background: var(--green-soft); border-color: var(--green-border); color: var(--green); transform: translateY(-1px); }
+
+    /* Screen 2: Rock-Solid Replay Buffer + Job Object + RAM */
+    .job-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px; }
+    .proc-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 11px; border-radius: 8px; background: #0E1529;
+      border: 1px solid var(--border); font-size: 11.8px; margin-top: 8px;
+    }
+    .ram-meter-big { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 10px; }
+    .mini-stat { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 8px; text-align: center; }
+    .mini-stat strong { display: block; font-family: var(--mono); font-size: 18px; color: var(--text); direction: ltr; }
+    .mini-stat span { font-size: 10.5px; color: var(--text-muted); }
+
+    /* Screen 3: Organic Studio Sounds + 120Hz Alt+Z + AutoClicker */
+    .sound-studio-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: linear-gradient(90deg, rgba(56, 210, 146, 0.14), rgba(142, 116, 242, 0.20));
+      border: 1px solid var(--green-border); border-radius: 11px; padding: 10px 14px; margin-bottom: 9px;
+    }
+    .sound-bars { display: inline-flex; align-items: center; gap: 3px; height: 22px; }
+    .sound-bars i { display: block; width: 3.5px; height: 100%; border-radius: 99px; background: var(--green); animation: soundWave 1.05s ease-in-out infinite; }
+    .sound-bars i:nth-child(2) { animation-delay: 0.14s; background: var(--blue); }
+    .sound-bars i:nth-child(3) { animation-delay: 0.28s; background: var(--purple); }
+    .sound-bars i:nth-child(4) { animation-delay: 0.42s; background: var(--green); }
+    .sound-bars i:nth-child(5) { animation-delay: 0.56s; background: var(--blue); }
+    .sound-bars i:nth-child(6) { animation-delay: 0.70s; background: var(--purple); }
+
+    .ov-mini-group { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 11px; padding: 9px 12px; margin-bottom: 9px; }
+    .ov-mini-title { font-size: 10.8px; font-weight: 700; color: var(--blue-text); margin-bottom: 6px; }
+    .ov-mini-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ov-mini-pill { font-size: 11px; padding: 4px 9px; border-radius: 7px; background: var(--bg-panel); border: 1px solid var(--border-strong); color: var(--text); }
+    .ov-mini-pill.acc { background: var(--purple-soft); border-color: var(--purple-border); color: var(--purple-text); }
+
+    .ac-mini-box {
+      background: linear-gradient(90deg, rgba(42, 97, 190, 0.26), rgba(105, 80, 214, 0.30));
+      border: 1px solid var(--purple-border); border-radius: 12px; padding: 12px 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+
+    /* Screen 4: Roblox 5000+ FPS Radial Hologram Gauge */
+    .rbx-holo-stage {
+      display: grid; grid-template-columns: 158px 1fr; gap: 16px; align-items: center;
+      background: linear-gradient(135deg, #0A1522, #0E1326);
+      border: 1px solid var(--green-border); border-radius: 14px; padding: 14px 16px;
+    }
+    .rbx-gauge-wrap { position: relative; width: 148px; height: 148px; margin: 0 auto; }
+    .rbx-gauge-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .rbx-gauge-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .rbx-fps-num { font-family: var(--mono); font-size: 27px; font-weight: 700; color: var(--green); line-height: 1.05; direction: ltr; }
+
+    .hud-preview-strip {
+      direction: ltr; display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+      gap: 12px; padding: 10px 14px; border-radius: 10px; background: #050811;
+      border: 1px solid var(--purple-border); font-family: var(--mono); font-size: 12px; font-weight: 700;
+    }
+
+    /* Screen 5 (GRAND FINALE!): 3D Launch Download Portal */
+    .finale-portal {
+      position: relative; height: 100%; border-radius: 14px;
+      background:
+        radial-gradient(circle at 50% 34%, rgba(105, 80, 214, 0.38), transparent 64%),
+        radial-gradient(circle at 50% 80%, rgba(56, 210, 146, 0.22), transparent 60%),
+        #0A0F1F;
+      border: 1px solid var(--purple-border);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 20px; overflow: hidden;
+    }
+    .portal-orbit { position: relative; width: 98px; height: 98px; display: grid; place-items: center; margin-bottom: 14px; }
+    .portal-ring-spin {
+      position: absolute; inset: 0; border-radius: 50%;
+      border: 2.2px solid transparent; border-top-color: var(--purple);
+      border-right-color: var(--blue); border-bottom-color: var(--green);
+      animation: portalSpin 3.5s linear infinite;
+    }
+    .portal-orbit img {
+      width: 60px; height: 60px; border-radius: 14px;
+      border: 1px solid var(--purple-border); box-shadow: 0 0 32px rgba(142, 116, 242, 0.62);
+    }
+    .finale-portal h3 { font-size: 20px; font-weight: 700; color: white; margin-bottom: 6px; }
+    .finale-portal p { font-size: 13px; color: var(--text-secondary); max-width: 430px; margin-bottom: 16px; }
+
+    /* Bottom Video Scrubber Bar */
+    .cinema-scrubber {
+      position: relative; z-index: 8; width: 100%; max-width: 1120px;
+      margin: 8px auto 0; padding: 0 20px; flex-shrink: 0;
+    }
+    .scrubber-track { position: relative; height: 5px; border-radius: 99px; background: rgba(148, 163, 214, 0.16); overflow: hidden; margin-bottom: 9px; }
+    .scrubber-fill { width: 100%; height: 100%; background: linear-gradient(90deg, #38D292, #5EA5FA, #8E74F2); transform-origin: right center; transform: scaleX(0); will-change: transform; }
+    .scrubber-chapters { display: grid; grid-template-columns: repeat(6, 1fr); gap: 7px; }
+    .chap-btn {
+      background: rgba(11, 16, 30, 0.78); border: 1px solid rgba(148, 163, 214, 0.11);
+      border-radius: 8px; padding: 6px 6px; color: var(--text-muted); font-family: inherit;
+      font-size: 11.2px; font-weight: 600; cursor: pointer; text-align: center;
+      transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, transform 0.16s var(--ease);
+    }
+    .chap-btn:hover { color: var(--text); border-color: var(--purple-border); transform: translateY(-1px); }
+    .chap-btn.active {
+      color: var(--text);
+      background: linear-gradient(135deg, rgba(105, 80, 214, 0.38), rgba(42, 97, 190, 0.34));
+      border-color: var(--purple-border);
+      box-shadow: 0 4px 16px rgba(105, 80, 214, 0.32);
+    }
+
+    /* ==================== 3. 3-IN-1 LIVE MINI-LAB ==================== */
+    .section { padding: 68px 0; border-bottom: 1px solid var(--border); }
+    .section-header { max-width: 720px; margin-bottom: 30px; }
+    .section-kicker { font-family: var(--mono); font-size: 11.5px; font-weight: 700; color: var(--purple-text); letter-spacing: 0.03em; margin-bottom: 8px; display: block; }
+    .section-header h2 { font-size: clamp(23px, 3vw, 31px); font-weight: 700; letter-spacing: -0.015em; color: var(--text); margin-bottom: 8px; }
+    .section-header p { font-size: 14.6px; color: var(--text-secondary); }
+
+    .lab-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .lab-tab {
+      background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-secondary);
+      font-family: inherit; font-size: 13.2px; font-weight: 600; padding: 9px 16px;
+      border-radius: 10px; cursor: pointer;
+      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease, transform 0.16s var(--ease);
+    }
+    .lab-tab:hover { color: var(--text); border-color: var(--purple-border); transform: translateY(-1px); }
+    .lab-tab.active {
+      background: linear-gradient(135deg, rgba(105, 80, 214, 0.36), rgba(42, 97, 190, 0.34));
+      border-color: var(--purple-border); color: white;
+    }
+
+    .lab-card {
+      background: #0A0F1D; border: 1px solid rgba(162, 140, 248, 0.28);
+      border-radius: var(--radius-lg); padding: 22px; box-shadow: 0 22px 54px rgba(0, 0, 0, 0.52);
+    }
+
+    .sim-pane { display: none; }
+    .sim-pane.active { display: block; animation: viewFade 0.22s var(--ease); }
+
+    .sim-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; margin-bottom: 12px; }
+    .sim-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin-bottom: 12px; }
+    .sim-select {
+      width: 100%; background: var(--bg-panel); border: 1px solid var(--border-strong);
+      color: var(--text); font-family: inherit; font-size: 12.6px; padding: 9px 11px;
+      border-radius: var(--radius-sm); outline: none; cursor: pointer;
+    }
+    .check-pill {
+      display: inline-flex; align-items: center; gap: 8px; background: var(--bg-surface);
+      border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px 11px;
+      font-size: 12px; color: var(--text); cursor: pointer; user-select: none;
+    }
+    .check-pill input[type="checkbox"] { accent-color: #8E74F2; }
+
+    .small-btn {
+      background: linear-gradient(135deg, rgba(105, 80, 214, 0.44), rgba(42, 97, 190, 0.44));
+      border: 1px solid var(--purple-border); color: var(--text); font-family: inherit;
+      font-size: 12.4px; font-weight: 700; padding: 8px 15px; border-radius: var(--radius-sm);
+      cursor: pointer; white-space: nowrap;
+      transition: border-color 0.16s ease, filter 0.16s ease, transform 0.15s var(--ease);
+    }
+    .small-btn:hover { border-color: rgba(216, 206, 255, 0.68); filter: brightness(1.1); transform: translateY(-1px); }
+
+    .sim-log {
+      background: var(--bg-inset); border: 1px solid var(--border); border-radius: var(--radius-sm);
+      padding: 10px 13px; font-size: 12.2px; color: var(--text-secondary);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
+
+    .sim-reorder-list { display: flex; flex-direction: column; gap: 7px; margin-bottom: 12px; }
+    .sim-reorder-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 11px; border-radius: 9px; background: var(--bg-surface);
+      border: 1px solid var(--border); font-size: 12.4px;
+    }
+    .sim-arrow-btn {
+      background: var(--bg-panel); border: 1px solid var(--border-strong); color: var(--text);
+      width: 26px; height: 24px; border-radius: 6px; cursor: pointer; font-size: 10px;
+    }
+    .sim-arrow-btn:hover { border-color: var(--purple-border); }
+
+    .pill-green { font-family: var(--mono); font-size: 9.8px; font-weight: 700; color: var(--green); background: var(--green-soft); border: 1px solid var(--green-border); padding: 2px 7px; border-radius: 5px; direction: ltr; }
+    .pill-purple { font-family: var(--mono); font-size: 9.8px; font-weight: 700; color: var(--purple-text); background: var(--purple-soft); border: 1px solid var(--purple-border); padding: 2px 7px; border-radius: 5px; direction: ltr; }
+
+    /* ==================== 4. COMPACT BENTO HIGHLIGHTS ==================== */
+    .bento-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .bento-card {
+      background: linear-gradient(180deg, #0D1222 0%, #0A0E1A 100%);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: transform 0.24s var(--ease), border-color 0.22s ease, box-shadow 0.24s ease;
+    }
+    .bento-card:hover { transform: translateY(-4px); border-color: var(--purple-border); box-shadow: 0 16px 38px rgba(8, 10, 28, 0.66); }
+    .bento-card.span-2 { grid-column: span 2; }
+    .bento-card.accent-green { border-color: rgba(56, 210, 146, 0.28); }
+    .bento-card.accent-green:hover { border-color: rgba(56, 210, 146, 0.56); }
+    .bento-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .bento-card h3 { font-size: 16.5px; font-weight: 700; color: var(--text); margin-bottom: 5px; }
+    .bento-card p { font-size: 13.4px; color: var(--text-secondary); line-height: 1.76; }
+
+    /* Final Download & Footer */
+    .dl-band {
+      margin: 54px 0 42px; padding: 36px 32px; border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(42, 97, 190, 0.22) 0%, rgba(105, 80, 214, 0.30) 100%);
+      border: 1px solid var(--purple-border);
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+      box-shadow: 0 18px 48px rgba(18, 14, 52, 0.54);
+    }
+    .dl-band h2 { font-size: 24px; font-weight: 700; margin-bottom: 5px; }
+    .dl-band p { font-size: 14.2px; color: var(--text-secondary); }
+
+    footer { border-top: 1px solid var(--border); padding: 26px 0 72px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted); }
+    .footer-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; transition: color 0.15s ease; }
+    .footer-links a:hover { color: var(--purple-text); }
+
+    /* Guide View */
+    .guide-wrap { padding: 44px 0 64px; }
+    .guide-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .guide-head h1 { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+    .guide-head p { font-size: 14px; color: var(--text-secondary); }
+
+    .doc-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 24px; }
+    .doc-tab {
+      background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-secondary);
+      font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px;
+      border-radius: var(--radius-sm); cursor: pointer;
+    }
+    .doc-tab:hover { color: var(--text); border-color: var(--border-strong); }
+    .doc-tab.active { background: linear-gradient(135deg, #6950D6 0%, #2A61BE 100%); color: #F8FAFC; border-color: rgba(216, 206, 255, 0.38); }
+    .doc-panel { display: none; }
+    .doc-panel.active { display: block; animation: viewFade 0.22s var(--ease); }
+
+    .step-list { display: flex; flex-direction: column; gap: 12px; }
+    .step-row { display: grid; grid-template-columns: 36px 1fr; gap: 14px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px; align-items: start; }
+    .step-idx { width: 28px; height: 28px; border-radius: 7px; background: var(--purple-soft); border: 1px solid var(--purple-border); font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--purple-text); display: grid; place-items: center; margin-top: 2px; }
+    .step-row h3 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .step-row p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.76; }
+
+    .kbd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+    .kbd-box { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 13px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .kbd-label { font-size: 13px; color: var(--text-secondary); }
+    kbd { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--blue-text); background: var(--bg-panel); border: 1px solid var(--blue-border); border-bottom-width: 2px; padding: 3px 8px; border-radius: 5px; direction: ltr; white-space: nowrap; }
+
+    /* Floating Bar & Toast */
+    .floating-bar {
+      position: fixed; bottom: 18px; left: 50%; transform: translate3d(-50%, 72px, 0);
+      z-index: 60; background: rgba(12, 17, 34, 0.96); border: 1px solid var(--purple-border);
+      border-radius: 999px; padding: 6px 8px 6px 16px;
+      display: flex; align-items: center; gap: 12px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.64);
+      opacity: 0; pointer-events: none;
+      transition: transform 0.28s var(--ease), opacity 0.24s ease;
+    }
+    .floating-bar.visible { transform: translate3d(-50%, 0, 0); opacity: 1; pointer-events: auto; }
+    .floating-bar span { font-size: 12.5px; font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
+    .floating-bar a {
+      padding: 6px 15px; border-radius: 999px;
+      background: linear-gradient(135deg, #6950D6, #2A61BE);
+      color: #F8FAFC; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap;
+    }
+
+    .toast {
+      position: fixed; top: 68px; left: 50%; transform: translate3d(-50%, -12px, 0);
+      background: #141B32; border: 1px solid var(--purple-border); color: var(--text);
+      padding: 9px 18px; border-radius: var(--radius-md); font-size: 13px; font-weight: 600;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.56); opacity: 0; pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.22s var(--ease); z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translate3d(-50%, 0, 0); }
+    .sentinel { height: 1px; width: 100%; pointer-events: none; }
+
+    @media (max-width: 920px) {
+      .nav-links, .sfx-chip, .hero-shard { display: none; }
+      .hero-stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .scroll-cinema { height: auto; padding: 36px 0; }
+      .cinema-sticky { position: static; height: auto; max-height: none; min-height: 0; overflow: visible; }
+      .flight-layer { height: 68px; margin-bottom: 12px; }
+      .cinema-stage { grid-template-columns: 1fr; gap: 18px; }
+      .story-col { min-height: 270px; }
+      .cinema-screen-stack { height: 370px; }
+      .holo-ring, .sat-chip-3, .blueprint-svg { display: none; }
+      .sat-chip-1, .sat-chip-2 { transform: none !important; position: static; margin: 4px; display: inline-flex; }
+      .scrubber-chapters { grid-template-columns: repeat(3, 1fr); }
+      .bento-grid, .sim-grid-2, .sim-grid-4, .kbd-grid, .rbx-holo-stage { grid-template-columns: 1fr; }
+      .bento-card.span-2 { grid-column: auto; }
+      .mk-mock { grid-template-columns: 1fr; }
+      .mk-rail, .mk-nav { display: none; }
+      .floating-bar span { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      .h-anim, .build-reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-progress-rail" aria-hidden="true">
+    <div id="topProgressFill" class="top-progress-fill"></div>
+  </div>
+
+  <div id="topSentinel" class="sentinel" aria-hidden="true"></div>
+
+  <!-- الهيدر -->
+  <header id="siteHeader">
+    <div class="nav-bar">
+      <a class="brand" onclick="openView('home')" href="#top">
+        <img src="data:image/png;base64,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" alt="MK Shadow" width="32" height="32" />
+        <span class="brand-title">MK Shadow</span>
+        <span class="ver-tag">v8.4</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل">
+        <button id="navHome" class="nav-btn active" onclick="openView('home')">الرئيسية</button>
+        <a class="nav-btn" href="#cinema" onclick="openView('home', false)">البناء التفاعلي 3D</a>
+        <a class="nav-btn" href="#lab" onclick="openView('home', false)">جرّب بنفسك</a>
+        <a class="nav-btn" href="#highlights" onclick="openView('home', false)">وش الجديد؟</a>
+        <button id="navGuide" class="nav-btn" onclick="openView('guide')">الشرح والاختصارات</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="btnSiteSfx" class="sfx-chip" onclick="toggleSiteAudio()" title="اسمع أصوات الاستوديو الطبيعية نفس التطبيق">
+          <span>🔊 أصوات الاستوديو</span>
+        </button>
+        <button class="code-chip" onclick="copyCode()" title="نسخ كود الشوب">
+          <span>كود الشوب</span>
+          <span class="mono">MK442</span>
+        </button>
+        <a class="nav-dl"
+           href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+           onclick="playStudioSfx('confirm'); showToast('بدأ تحميل MKOptimizerOverlay.exe (الإصدار v8.4 Studio)')">
+          تحميل
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== الصفحة الرئيسية ==================== -->
+  <main id="view-home" class="view active">
+
+    <!-- 1. الهيرو العلوي (#download هنا فوق عشان ما ينزل الموقع لتحت أبداً!) -->
+    <section class="hero-backdrop" id="download">
+      <div id="top" class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-shard shard-a" aria-hidden="true"></div>
+      <div class="hero-shard shard-b" aria-hidden="true"></div>
+      <div class="hero-shard shard-c" aria-hidden="true"></div>
+
+      <div class="container hero">
+        <div class="hero-inner">
+          <div class="hero-emblem h-anim d-1">
+            <div class="hero-emblem-ring"></div>
+            <img src="data:image/png;base64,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" alt="MK Shadow Optimizer" width="52" height="52" />
+          </div>
+
+          <div class="eyebrow h-anim d-1">
+            <span class="eyebrow-dot"></span>
+            <span>الإصدار v8.4 Studio نزل الحين لويندوز 10 و 11 — تطوير Mk Sizaro</span>
+          </div>
+
+          <h1 class="h-anim d-2">
+            تطبيق واحد مرتّب يغنيك عن حوسة البرامج،<br />
+            <span>خفيف، سلس، ويفرق معك باللعب والتصوير.</span>
+          </h1>
+
+          <p class="hero-desc h-anim d-3">
+            بدال ما تفتح خمس برامج وتثقّل على جهازك، جمعت لك كل شيء تحتاجه في <strong>MK Shadow v8.4 Studio</strong>:
+            <strong>أصوات استوديو طبيعية وحقيقية</strong>، فتح سلس على <span class="mono">120Hz</span> لشريط <span class="mono">Alt + Z</span> بدون تقطيع،
+            <strong>مخزن دائري مستقر مع تثبيت وإصلاح من الإعدادات</strong>، ميزة <strong>MK442 لتخفيف اللاق والبنق</strong>، وفك فريمات روبلوكس فوق <span class="mono">5000+ FPS</span>.
+          </p>
+
+          <div class="cta-row h-anim d-4">
+            <a class="btn-primary"
+               href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="playStudioSfx('confirm'); showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.4 Studio)')">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>تحميل مباشر لويندوز</span>
+              <span class="mono" style="font-size:12px; opacity:0.88;">v8.4</span>
+            </a>
+
+            <a class="btn-ghost" href="#cinema" onclick="playStudioSfx('click')">
+              <span>شاهد البناء التفاعلي 3D ↓</span>
+            </a>
+
+            <button class="btn-ghost" onclick="playStudioSfx('click'); openView('guide')">
+              <span>الشرح والاختصارات</span>
+            </button>
+          </div>
+
+          <div class="hero-stats-bar h-anim d-5">
+            <div class="hero-stat-pill">
+              <strong style="color:var(--green);">120Hz Alt+Z</strong>
+              <span>فتح سلس بدون أي تقطيع</span>
+            </div>
+            <div class="hero-stat-pill">
+              <strong style="color:var(--blue-text);">0ms Kill</strong>
+              <span>مخزن مستقر + يطفي مع End Task</span>
+            </div>
+            <div class="hero-stat-pill">
+              <strong style="color:var(--purple-text);">5000+ FPS</strong>
+              <span>فك فريمات روبلوكس بأمان</span>
+            </div>
+            <div class="hero-stat-pill">
+              <strong style="color:var(--amber);">Mk Sizaro</strong>
+              <span>مجاني • كود الشوب MK442</span>
+            </div>
+          </div>
+
+          <a class="scroll-cue h-anim d-5" href="#cinema" onclick="playStudioSfx('click')">
+            <span>انزل بالسكرول — شف الموقع والتطبيق يبنون نفسهم قدامك بالـ 3D لين بوابة التحميل ↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div id="heroEndSentinel" class="sentinel" aria-hidden="true"></div>
+
+    <!-- ==================== 2. مسرح البناء الذاتي 3D / 4D (التطبيق يبني نفسه قطعة قطعة مع السكرول!) ==================== -->
+    <section id="cinema" class="scroll-cinema" aria-label="البناء الذاتي والجولة التفاعلية 3D">
+      <div id="cinemaSticky" class="cinema-sticky">
+
+        <canvas id="warpCanvas" aria-hidden="true"></canvas>
+
+        <div class="horizon-floor" aria-hidden="true">
+          <div id="horizonGrid" class="horizon-grid"></div>
+        </div>
+
+        <div id="cinemaAura" class="cinema-aura" aria-hidden="true"></div>
+
+        <!-- طيارة التسريع النفاثة -->
+        <div class="flight-layer">
+          <div class="flight-hud-row">
+            <div class="flight-hud-badge">
+              <span>WARP</span>
+              <strong id="planeSpeedLabel">1.0x</strong>
+              <span>•</span>
+              <span id="planeSceneTag">1 / 6</span>
+              <span>•</span>
+              <span id="planeDepthTag" class="hud-z">BUILD 0%</span>
+            </div>
+            <div class="flight-hud-badge" style="direction:rtl;">
+              <span id="planeHintArabic" style="font-family:var(--sans); color:#C6E0FF;">انزل بالسكرول — الواجهة تنبني قدامك بالـ 3D!</span>
+            </div>
+          </div>
+
+          <svg class="flight-svg" viewBox="0 0 1080 88" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="trailGrad" x1="100%" y1="0%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#38D292" stop-opacity="1" />
+                <stop offset="48%" stop-color="#8E74F2" stop-opacity="1" />
+                <stop offset="100%" stop-color="#5EA5FA" stop-opacity="1" />
+              </linearGradient>
+              <linearGradient id="jetBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#D8CEFF" />
+                <stop offset="52%" stop-color="#FFFFFF" />
+                <stop offset="100%" stop-color="#C6E0FF" />
+              </linearGradient>
+            </defs>
+
+            <path d="M 1046,66 C 880,10 700,80 540,42 C 380,4 210,76 34,26"
+                  fill="none" stroke="rgba(148, 163, 214, 0.16)" stroke-width="2" stroke-dasharray="5 7" />
+
+            <circle id="wp0" cx="1046" cy="66" r="4" fill="#8E74F2" opacity="0.95" />
+            <circle id="wp1" cx="835" cy="40" r="3.5" fill="#5EA5FA" opacity="0.38" />
+            <circle id="wp2" cx="628" cy="54" r="3.5" fill="#38D292" opacity="0.38" />
+            <circle id="wp3" cx="426" cy="28" r="3.5" fill="#8E74F2" opacity="0.38" />
+            <circle id="wp4" cx="222" cy="48" r="3.5" fill="#38D292" opacity="0.38" />
+            <circle id="wp5" cx="34" cy="26" r="5" fill="#38D292" opacity="0.45" />
+
+            <path id="flightTrail"
+                  d="M 1046,66 C 880,10 700,80 540,42 C 380,4 210,76 34,26"
+                  fill="none" stroke="url(#trailGrad)" stroke-width="3.6" stroke-linecap="round" />
+
+            <g id="boostPlane" transform="translate(1046,66)">
+              <ellipse id="sonicRing" cx="-6" cy="0" rx="6" ry="15" fill="none" stroke="#5EA5FA" stroke-width="1.4" opacity="0.48" />
+              <polygon id="jetFlame" points="-16,0 -42,-6.5 -30,0 -42,6.5" fill="#5EA5FA" opacity="0.92" />
+              <polygon points="-14,0 -28,-3 -22,0 -28,3" fill="#38D292" opacity="0.98" />
+              <path d="M 24,0 L -11,-13 L -5,-3 L -16,-7.5 L -13,0 L -16,7.5 L -5,3 L -11,13 Z"
+                    fill="url(#jetBodyGrad)" stroke="#4A3598" stroke-width="1.15" stroke-linejoin="round" />
+              <ellipse cx="7" cy="0" rx="5.5" ry="2.2" fill="#4A3598" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- المسرح 3D: الشرح يمين + المجسّم الذي يبني نفسه يسار -->
+        <div class="container cinema-stage">
+          <div class="story-col">
+            <!-- فصل 0: البناء الذاتي -->
+            <div class="story-scene is-active" data-scene="0">
+              <div class="scene-step-pill">01 • البناء التفاعلي — v8.4 Studio</div>
+              <h2>شف الواجهة تنبني قطعة قطعة قدامك — مرتّبة وبأيقونات ملونة</h2>
+              <p>وأنت تنزل بالسكرول، كل قطعة تطير وتتركّب بمكانها الصح: شريط الأيقونات الملونة، القائمة الهادئة، شريط وضع الريشة، والبطاقات الأربع. تفتح أي قسم يطلع لك شرح واضح وش بداخله بدون أي حوسة.</p>
+              <ul class="story-points">
+                <li>24 أيقونة ملونة حقيقية بدلاً من الإيموجي البيضاء والمربعات</li>
+                <li>تقدر تعدّل لون وثيم وخلفية «وضع الريشة» بحرية كاملة</li>
+                <li>جولة «شرح التطبيق» للمستخدمين الجدد موجودة بالقائمة والإعدادات</li>
+              </ul>
+            </div>
+
+            <!-- فصل 1: MK442 لتخفيف اللاق -->
+            <div class="story-scene" data-scene="1">
+              <div class="scene-step-pill blue">02 • MK442 لتخفيف اللاق والبنق</div>
+              <h2>بنق أثبت ومسار أسرع على سيرفرات الشرق الأوسط</h2>
+              <p>إذا دخلت فورتنايت ولقيت البنق طالع عليك 120 فجأة، أداة <strong>MK442 لتخفيف اللاق</strong> تفحص مسارات البحرين والإمارات وأوروبا، تفعّل <span class="mono">TCP NoDelay</span> و<span class="mono">QoS DSCP 46</span> وتنظّف مسار الشبكة بضغطة.</p>
+              <ul class="story-points">
+                <li>قياس فوري للبنق والتذبذب وضياع الحزم قبل ما تدخل الجيم</li>
+                <li>خيار حماية مسار الشرق الأوسط لفورتنايت + أسرع DNS تلقائي</li>
+                <li>زر «استعادة الافتراضي» يرجّع كل شيء للوضع الأصلي بأي وقت</li>
+              </ul>
+            </div>
+
+            <!-- فصل 2: المخزن الدائري المستقر + الإصلاح من الإعدادات + الرام الذكي -->
+            <div class="story-scene" data-scene="2">
+              <div class="scene-step-pill green">03 • المخزن الدائري المستقر + 0ms Kill</div>
+              <h2>شغّلت المخزن؟ يبقى شغال بثبات، ومعه زر تثبيت وإصلاح بالإعدادات!</h2>
+              <p>حلّينا مشكلة إطفاء المخزن لحاله بعد 5 ثوانٍ نهائياً — لما تضغط تشغيل يدوي يبقى شغال معك بثبات، ولو واجهت أي تعليق تلقى داخل <strong>الإعدادات ← الفيديو والصوت</strong> زر تثبيت وإصلاح فوري، ومع <span class="mono">End Task</span> يطفي <span class="mono">ffmpeg</span> بأقل من 1ms.</p>
+              <ul class="story-points">
+                <li>فحص حقيقي لبداية التصوير + انتقال تلقائي للمحرك البديل بدون تعليق</li>
+                <li>منظّف الرام الذكي (Standby Priority 0) باختصار Ctrl + F1 داخل الجيم</li>
+                <li>عزل نوى التصوير + Zero-Copy GPU لصفر تقطيع بالفريمات</li>
+              </ul>
+            </div>
+
+            <!-- فصل 3: أصوات الاستوديو الحقيقية + فتح Alt+Z السلس 120Hz + الأوتو كليكر -->
+            <div class="story-scene" data-scene="3">
+              <div class="scene-step-pill">04 • أصوات حقيقية + Alt+Z سلس 120Hz</div>
+              <h2>أصوات طبيعية بعيدة عن الـ AI، وفتح Alt + Z زي الحرير!</h2>
+              <p>بنينا محرك صوت طبيعي من الصفر: نقرات خشب ماريمبا، بيانو فلت دافئ، كاليمبا، سويتش ميكانيكي حقيقي بـ 3 تنويعات عشان ما تملّ منه، مع فتح <span class="mono">Alt + Z</span> بـ <span class="mono">GPU BitmapCache</span> على <span class="mono">120Hz</span> بدون أي تقطيع.</p>
+              <ul class="story-points">
+                <li>ترتيب وإخفاء وإظهار 13 أداة ملونة داخل Alt + Z + قفل الماوس Alt + L</li>
+                <li>أوتو كليكر شامل لكل أزرار الماوس والكيبورد حتى 100 CPS (تبديل أو استمرار)</li>
+                <li>جرّب زر «🔊 أصوات الاستوديو» فوق بالهيدر واسمع الفرق بنفسك!</li>
+              </ul>
+            </div>
+
+            <!-- فصل 4: روبلوكس 5000+ + عدّاد Alt+R + المعرض -->
+            <div class="story-scene" data-scene="4">
+              <div class="scene-step-pill green">05 • روبلوكس 5000+ FPS وعدّاد Alt + R</div>
+              <h2>اكسر حد الـ 240 فريم في روبلوكس وتابع أداءك لايف</h2>
+              <p>من داخل <strong>المزايا والأدوات ← الألعاب والتحكم</strong> ارفع فريمات روبلوكس إلى <span class="mono">5000</span> أو <span class="mono">9999 FPS</span> بأمان تام وبدون حقن، وتابع <span class="mono">1% Low</span> وحرارة الكرت فوق اللعبة.</p>
+              <ul class="story-points">
+                <li>نسخة أصلية محفوظة + قفل Read-Only + استعادة بضغطة</li>
+                <li>عدّاد Alt + R بـ 3 قوالب شفافة وقابل للسحب بالماوس</li>
+                <li>معرض لقطات طبيعي بزر ✕ باليمين + تيك توك 9:16 + GIF + ضغط تحت 10MB</li>
+              </ul>
+            </div>
+
+            <!-- فصل 5: الختام وبوابة التحميل المباشر! -->
+            <div class="story-scene" data-scene="5">
+              <div class="scene-step-pill gold">06 • البناء اكتمل — جاهز للتحميل!</div>
+              <h2>خلصت الجولة؟ حمّل MK Shadow v8.4 وفرّق بنفسك</h2>
+              <p>ملف <span class="mono">EXE</span> واحد خفيف ومجاني للجميع لويندوز 10 و 11، مع تحديث تلقائي من GitHub. يكفيني دعمك بكود الشوب <span class="mono">MK442</span> وتجربتك له مع أخوياك 💜</p>
+              <ul class="story-points">
+                <li>تطوير Mk Sizaro — بدون إعلانات أو اشتراكات</li>
+                <li>تحديثات مستمرة واستعادة كاملة لأي تعديل بضغطة زر</li>
+                <li>اضغط زر التحميل في البوابة ثلاثية الأبعاد على اليسار الحين!</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- العمود الأيسر: المجسّم 3D/4D الذي يبني نفسه بالليزر مع السكرول! -->
+          <div class="cinema-device-wrap">
+            <div id="cinemaRig" class="cinema-3d-rig">
+              <div class="holo-ring holo-ring-a" aria-hidden="true"></div>
+              <div class="holo-ring holo-ring-b" aria-hidden="true"></div>
+              <div class="device-depth-slab" aria-hidden="true"></div>
+
+              <!-- إطار الليزر الأزرق/البنفسجي الذي يرسم الشاسيه أثناء البناء! -->
+              <svg class="blueprint-svg" viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true">
+                <rect id="blueprintRect" x="2" y="2" width="596" height="436" rx="18" ry="18"
+                      fill="none" stroke="url(#trailGrad)" stroke-width="2.4"
+                      stroke-dasharray="2060" stroke-dashoffset="2060" opacity="0.9" />
+              </svg>
+
+              <div class="sat-chip sat-chip-1">
+                <span class="sat-dot"></span>
+                <span id="satChip1Text">جاري البناء 3D</span>
+              </div>
+              <div class="sat-chip sat-chip-2">
+                <span id="satChip2Text" class="mono" style="color:var(--blue-text);">120Hz SMOOTH</span>
+              </div>
+              <div class="sat-chip sat-chip-3">
+                <span id="satChip3Text" style="color:var(--purple-text);">🔊 صوت استوديو</span>
+              </div>
+
+              <div class="cinema-device">
+                <div id="deviceSheen" class="device-sheen" aria-hidden="true"></div>
+
+                <div class="cinema-winbar">
+                  <div class="cinema-winbar-right">
+                    <img src="data:image/png;base64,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" alt="" width="16" height="16" />
+                    <span id="cinemaWinTitle">MK Shadow Optimizer v8.4 Studio — البناء التفاعلي</span>
+                  </div>
+                  <span class="mono" style="font-size:10.5px; color:var(--text-muted);">— □ ✕</span>
+                </div>
+
+                <div class="cinema-screen-stack">
+                  <!-- شاشة 0: القطع تطير وتتركّب قطعة قطعة في 3D مع السكرول! -->
+                  <div class="screen-scene is-active" data-screen="0">
+                    <div class="mk-mock">
+                      <div id="asmRail" class="mk-rail asm-piece">
+                        <div class="mk-rail-dot on"><svg class="v-ico" viewBox="0 0 24 24"><path d="M4 11L12 4l8 7v9a1 1 0 01-1 1H5a1 1 0 01-1-1z" fill="#F8FAFC"/><path d="M2 11l10-8 10 8-2 2-8-6.5L4 13z" fill="#FB923C"/><rect x="10" y="14" width="4" height="7" fill="#38D292"/></svg></div>
+                        <div class="mk-rail-dot"><svg class="v-ico" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="2" fill="#D97706"/><rect x="6" y="7" width="12" height="12" fill="#F8FAFC"/><rect x="8" y="9.5" width="8" height="1.6" fill="#3B82F6"/><rect x="8" y="13" width="6.5" height="1.6" fill="#38D292"/></svg></div>
+                        <div class="mk-rail-dot"><svg class="v-ico" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2" fill="#6366F1"/><path d="M3 5a2 2 0 012-2h14a2 2 0 012 2v3H3z" fill="#1E293B"/><polygon points="10,11.5 16,14.5 10,17.5" fill="#FFF"/></svg></div>
+                        <div class="mk-rail-dot"><svg class="v-ico" viewBox="0 0 24 24"><polygon points="13.5,2 5,13 11.5,13 10,22 19,11 12.5,11" fill="#FACC15"/></svg></div>
+                        <div class="mk-rail-dot"><svg class="v-ico" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2" fill="#F43F5E"/><rect x="9.5" y="11" width="5" height="4" fill="#FDE047"/></svg></div>
+                        <div class="mk-rail-dot"><svg class="v-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#38BDF8"/><path d="M7 8c2-1 4 0 4 2s-2 3-3 2.5S6 9 7 8zm7 4c2-.8 4 .8 3.5 3s-3 2.5-4 1-1-3.2.5-4z" fill="#38D292"/></svg></div>
+                        <div class="mk-rail-dot" style="margin-top:auto;"><svg class="v-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" fill="none" stroke="#CBD5E1" stroke-width="3.5"/><circle cx="12" cy="12" r="2.5" fill="#0B101E"/></svg></div>
+                      </div>
+
+                      <div id="asmNav" class="mk-nav asm-piece">
+                        <div class="mk-nav-cat">التنقل الرئيسي</div>
+                        <div class="mk-nav-row on">الرئيسية</div>
+                        <div class="mk-nav-row">البرامج</div>
+                        <div class="mk-nav-row">التصوير والصوت</div>
+                        <div class="mk-nav-row">معرض اللقطات</div>
+                        <div class="mk-nav-cat">الأداء واللاق</div>
+                        <div class="mk-nav-row">الأداء والفريمات</div>
+                        <div class="mk-nav-row">تخفيف اللاق</div>
+                        <div class="mk-nav-cat">المزايا</div>
+                        <div class="mk-nav-row">شرح التطبيق</div>
+                      </div>
+
+                      <div class="mk-canvas">
+                        <div id="asmBanner" class="mk-banner asm-piece">
+                          <span>وضع الريشة — ألوانك وثيماتك بحرية</span>
+                          <span id="asmBuildPct" class="pill-green">BUILD 100%</span>
+                        </div>
+                        <div class="mk-cards-2x2">
+                          <div id="asmC1" class="mk-card asm-piece">
+                            <div><h4><svg class="v-ico" viewBox="0 0 24 24"><path d="M20 4c-4 0-8 2.5-11.5 6.5L6.5 14l4 4 3.5-2C18 12.5 20 8 20 4z" fill="#E2E8F0"/><path d="M20 4c-2.5 0-4.5 1-6 2.5l3.5 3.5C19 8.5 20 6.5 20 4z" fill="#EF4444"/><circle cx="13.5" cy="9" r="1.8" fill="#38BDF8"/></svg> تخفيف البيسي</h4><span>تنظيف الخلفية و Standby RAM.</span></div>
+                            <span class="mk-card-tag">BOOST</span>
+                          </div>
+                          <div id="asmC2" class="mk-card asm-piece" style="border-color:var(--purple-border);">
+                            <div><h4><svg class="v-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#38BDF8"/><path d="M7 8c2-1 4 0 4 2s-2 3-3 2.5S6 9 7 8zm7 4c2-.8 4 .8 3.5 3s-3 2.5-4 1-1-3.2.5-4z" fill="#38D292"/></svg> MK442 تخفيف اللاق</h4><span>تحسين البنق و QoS والشرق الأوسط.</span></div>
+                            <span class="mk-card-tag">NEW v8.4</span>
+                          </div>
+                          <div id="asmC3" class="mk-card asm-piece">
+                            <div><h4><svg class="v-ico" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2" fill="#6366F1"/><polygon points="10,11.5 16,14.5 10,17.5" fill="#FFF"/></svg> المخزن الدائري</h4><span>مستقر + إصلاح بضغطة بالإعدادات.</span></div>
+                            <span class="mk-card-tag">LOCKED</span>
+                          </div>
+                          <div id="asmC4" class="mk-card asm-piece">
+                            <div><h4><svg class="v-ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="#8B5CF6"/><rect x="6" y="6" width="12" height="12" fill="#0F172A"/><polygon points="6.5,17.5 11,12 14,15 16,13.2 17.5,17.5" fill="#38D292"/><circle cx="14.5" cy="9" r="1.6" fill="#FACC15"/></svg> المعرض والمزايا</h4><span>روبلوكس 5000+ وأوتو كليكر شامل.</span></div>
+                            <span class="mk-card-tag">STUDIO</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 1: MK442 لتخفيف اللاق -->
+                  <div class="screen-scene" data-screen="1">
+                    <div class="lag-hero-row">
+                      <div>
+                        <div class="ping-lbl">مسار بعيد (فرانكفورت)</div>
+                        <div class="ping-big" style="color:var(--red);">120 ms</div>
+                      </div>
+                      <div class="mono" style="font-size:20px; color:var(--purple-text);">←</div>
+                      <div style="text-align:left;">
+                        <div class="ping-lbl">المسار المحسّن (الشرق الأوسط)</div>
+                        <div id="scrubPingVal" class="ping-big" style="color:var(--green);">22 ms</div>
+                      </div>
+                    </div>
+
+                    <div class="route-bars">
+                      <div class="route-item">
+                        <div class="route-top"><span>🇧🇭 البحرين (فورتنايت الشرق الأوسط)</span><span id="scrubMeMs" class="mono" style="color:var(--green);">22 ms • 0% Loss</span></div>
+                        <div class="route-track"><div id="scrubMeBar" class="route-fill" style="background:linear-gradient(90deg,#38D292,#5EA5FA); transform:scaleX(0.22);"></div></div>
+                      </div>
+                      <div class="route-item">
+                        <div class="route-top"><span>🇦🇪 الإمارات (سيرفرات الخليج)</span><span class="mono" style="color:var(--blue-text);">29 ms • 0% Loss</span></div>
+                        <div class="route-track"><div class="route-fill" style="background:#5EA5FA; transform:scaleX(0.32);"></div></div>
+                      </div>
+                      <div class="route-item">
+                        <div class="route-top"><span>🇩🇪 فرانكفورت (محجوب بخيار حماية ME)</span><span class="mono" style="color:var(--amber);">118 ms</span></div>
+                        <div class="route-track"><div class="route-fill" style="background:#EBBF52; transform:scaleX(0.88);"></div></div>
+                      </div>
+                    </div>
+
+                    <div class="lag-badges">
+                      <span id="lagB1" class="lag-badge">✓ TCP NoDelay</span>
+                      <span id="lagB2" class="lag-badge">✓ QoS DSCP 46</span>
+                      <span id="lagB3" class="lag-badge">✓ أسرع DNS</span>
+                      <span id="lagB4" class="lag-badge">✓ باقة السلاسة 0.5ms</span>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 2: المخزن الدائري المستقر + الإصلاح من الإعدادات + الرام -->
+                  <div class="screen-scene" data-screen="2">
+                    <div class="job-card">
+                      <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="font-size:13px;">🎬 المخزن الدائري + مراقب Kernel Job Object</strong>
+                        <span class="pill-green">مستقر 100%</span>
+                      </div>
+                      <div class="proc-row">
+                        <span>حماية التشغيل اليدوي (ManualReplayForceActive)</span>
+                        <span class="mono" style="color:var(--green);">لا يطفي لحاله ✓</span>
+                      </div>
+                      <div class="proc-row">
+                        <span>ffmpeg.exe (محرك التصوير)</span>
+                        <span class="mono" style="color:var(--blue-text);">0ms Kill عند End Task</span>
+                      </div>
+                    </div>
+
+                    <div class="ram-meter-big">
+                      <div class="mini-stat">
+                        <strong id="scrubStandbyGb" style="color:var(--amber);">0.4 GB</strong>
+                        <span>كاش Standby RAM</span>
+                      </div>
+                      <div class="mini-stat">
+                        <strong style="color:var(--green);">🛠️ 1-Click</strong>
+                        <span>تثبيت وإصلاح بالإعدادات</span>
+                      </div>
+                      <div class="mini-stat">
+                        <strong style="color:var(--purple-text);">0% GPU</strong>
+                        <span>خارج الألعاب</span>
+                      </div>
+                    </div>
+
+                    <div class="sim-log">
+                      <span>في الإعدادات ← الفيديو والصوت: تثبيت/إعادة تثبيت FFmpeg + إصلاح وتشغيل بضغطة.</span>
+                      <span class="mono" style="color:var(--green); font-size:11px;">FIXED v8.4</span>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 3: أصوات الاستوديو الحقيقية + فتح Alt+Z على 120Hz + الأوتو كليكر -->
+                  <div class="screen-scene" data-screen="3">
+                    <div class="sound-studio-bar">
+                      <div>
+                        <div style="font-size:12.6px; font-weight:700; color:white;">🔊 أصوات استوديو طبيعية (3 تنويعات Round-Robin)</div>
+                        <div style="font-size:11px; color:var(--text-secondary);">خشب ماريمبا • بيانو فلت • سويتش ميكانيكي حقيقي • هواء ناعم لـ Alt+Z</div>
+                      </div>
+                      <span class="sound-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                    </div>
+
+                    <div class="ov-mini-group">
+                      <div class="ov-mini-title">⚡ شريط Alt + Z السلس على 120Hz (GPU BitmapCache — صفر تقطيع!)</div>
+                      <div class="ov-mini-pills">
+                        <span class="ov-mini-pill acc">📁 ملفات المقاطع</span>
+                        <span class="ov-mini-pill">🎞️ المعرض</span>
+                        <span class="ov-mini-pill acc">🌐 تخفيف اللاق</span>
+                        <span class="ov-mini-pill">🧠 الرام الذكي</span>
+                        <span class="ov-mini-pill">🔒 قفل الماوس</span>
+                        <span class="ov-mini-pill">🔊 صوت البرامج</span>
+                      </div>
+                    </div>
+
+                    <div class="ac-mini-box">
+                      <div>
+                        <div style="font-size:13px; font-weight:700; color:var(--text);">🖱️ الأوتو كليكر المطوّر (ماوس + كيبورد)</div>
+                        <div style="font-size:11.3px; color:var(--text-secondary);">هدف: أي زر ماوس/كيبورد • تشغيل: X1 / F6 • تبديل أو استمرار</div>
+                      </div>
+                      <div style="text-align:left;">
+                        <div id="scrubCpsVal" class="mono" style="font-size:22px; font-weight:700; color:var(--purple-text);">45 CPS</div>
+                        <div style="font-size:10px; color:var(--text-muted);">1 – 100 CPS</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 4: روبلوكس 5000+ FPS + Alt+R -->
+                  <div class="screen-scene" data-screen="4">
+                    <div class="rbx-holo-stage">
+                      <div class="rbx-gauge-wrap">
+                        <svg class="rbx-gauge-svg" viewBox="0 0 120 120">
+                          <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(148,163,214,0.16)" stroke-width="9" />
+                          <circle id="rbxGaugeArc" cx="60" cy="60" r="50" fill="none" stroke="#38D292" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+                        </svg>
+                        <div class="rbx-gauge-center">
+                          <div id="scrubRbxFps" class="rbx-fps-num">5000</div>
+                          <div class="mono" style="font-size:10.5px; color:var(--blue-text);">MAX FPS</div>
+                        </div>
+                      </div>
+
+                      <div>
+                        <div style="font-size:14px; font-weight:700; color:white; margin-bottom:5px;">🚀 فك قفل فريمات روبلوكس</div>
+                        <div style="font-size:11.8px; color:var(--text-secondary); line-height:1.68; margin-bottom:10px;">
+                          يكتب <span class="mono">FramerateCap</span> في <span class="mono">GlobalBasicSettings_13.xml</span> مع نسخة أصلية للاستعادة وخيار <span class="mono">Read-Only</span>.
+                        </div>
+                        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                          <span class="pill-green">✓ بدون حقن DLL</span>
+                          <span class="pill-purple">🔒 Read-Only</span>
+                          <span class="pill-green">♻️ استعادة فورية</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="hud-preview-strip">
+                      <span><span style="color:#7C87A4;">FPS</span> <span style="color:#38D292;">240</span></span>
+                      <span><span style="color:#7C87A4;">1%L</span> <span style="color:#6EE7B7;">218</span></span>
+                      <span><span style="color:#7C87A4;">GPU</span> <span style="color:#5EA5FA;">54%</span></span>
+                      <span><span style="color:#7C87A4;">STBY</span> <span style="color:#EBBF52;">0.4G</span></span>
+                      <span><span style="color:#7C87A4;">PING</span> <span style="color:#38D292;">22ms</span></span>
+                    </div>
+
+                    <div class="sim-log">
+                      <span>ومعه معرض لقطات يضغط للديسكورد تحت 10MB ويحوّل تيك توك 9:16 و GIF.</span>
+                      <span class="mono" style="color:var(--green); font-size:11px;">آمن 100%</span>
+                    </div>
+                  </div>
+
+                  <!-- شاشة 5: بوابة التحميل المباشر ثلاثية الأبعاد! -->
+                  <div class="screen-scene" data-screen="5">
+                    <div class="finale-portal">
+                      <div class="portal-orbit">
+                        <div class="portal-ring-spin"></div>
+                        <img src="data:image/png;base64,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" alt="MK Shadow v8.4" width="60" height="60" />
+                      </div>
+                      <h3>MK Shadow Optimizer v8.4 Studio</h3>
+                      <p>خلص البناء والجولة! حمّل الملف الحين بضغطة وحدة وجرّب الفرق على جهازك — مجاني للكل وتحديثاته تلقائية.</p>
+                      <div class="cta-row" style="margin-bottom:12px;">
+                        <a class="btn-primary" style="padding:11px 22px; font-size:13.8px;"
+                           href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+                           onclick="playStudioSfx('confirm'); showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.4 Studio)')">
+                          <span>⬇️ تحميل مباشر الآن (.exe)</span>
+                        </a>
+                        <button class="btn-ghost" style="padding:10px 15px; font-size:12.8px;" onclick="copyCode()">
+                          <span>💜 نسخ كود MK442</span>
+                        </button>
+                      </div>
+                      <div style="font-size:11.4px; color:var(--text-muted);">
+                        تطوير <strong style="color:var(--purple-text);">Mk Sizaro</strong> • لويندوز 10 و 11 • مجاني بالكامل
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- شريط التنقل بين الفصول -->
+        <div class="cinema-scrubber">
+          <div class="scrubber-track">
+            <div id="cinemaScrubFill" class="scrubber-fill"></div>
+          </div>
+          <div class="scrubber-chapters">
+            <button class="chap-btn active" onclick="playStudioSfx('click'); jumpToScene(0)">1. البناء التفاعلي</button>
+            <button class="chap-btn" onclick="playStudioSfx('click'); jumpToScene(1)">2. تخفيف اللاق</button>
+            <button class="chap-btn" onclick="playStudioSfx('click'); jumpToScene(2)">3. المخزن والرام</button>
+            <button class="chap-btn" onclick="playStudioSfx('click'); jumpToScene(3)">4. الأصوات و Alt+Z</button>
+            <button class="chap-btn" onclick="playStudioSfx('click'); jumpToScene(4)">5. روبلوكس 5000+</button>
+            <button class="chap-btn" onclick="playStudioSfx('click'); jumpToScene(5)">6. التحميل ⬇️</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. مختبر التجربة السريعة (يتجمّع بالـ 3D مع السكرول!) ==================== -->
+    <section class="section" id="lab">
+      <div class="container">
+        <div class="section-header build-reveal">
+          <span class="section-kicker">01 / جرّب بنفسك قبل ما تحمّل</span>
+          <h2>اختبر أهم الأدوات والأصوات مباشرة من هنا</h2>
+          <p>جرّب MK442 لتخفيف اللاق، فك فريمات روبلوكس، ترتيب أزرار Alt + Z، أو اسمع عينة من أصوات الاستوديو الجديدة.</p>
+        </div>
+
+        <div class="lab-tabs build-reveal build-d1">
+          <button class="lab-tab active" onclick="playStudioSfx('click'); switchLab('lag', this)">🌐 MK442 لتخفيف اللاق</button>
+          <button class="lab-tab" onclick="playStudioSfx('click'); switchLab('rbx', this)">🚀 فريمات روبلوكس 5000+</button>
+          <button class="lab-tab" onclick="playStudioSfx('click'); switchLab('altz', this)">🧩 رتّب شريط Alt + Z</button>
+          <button class="lab-tab" onclick="playStudioSfx('click'); switchLab('sfx', this)">🔊 جرّب أصوات v8.4</button>
+        </div>
+
+        <div class="lab-card build-reveal build-d2">
+          <!-- 1. محاكي تخفيف اللاق -->
+          <div id="lab-lag" class="sim-pane active">
+            <div class="sim-grid-2">
+              <div>
+                <label style="font-size:11.8px; color:var(--text-muted); display:block; margin-bottom:5px;">اختر لعبتك</label>
+                <select id="sbLagGame" class="sim-select">
+                  <option value="فورتنايت">⚡ فورتنايت (Fortnite)</option>
+                  <option value="روبلوكس">🧱 روبلوكس (Roblox)</option>
+                  <option value="فالورانت">🎯 فالورانت (VALORANT)</option>
+                  <option value="كود">🔫 كول أوف ديوتي (COD)</option>
+                </select>
+              </div>
+              <div>
+                <label style="font-size:11.8px; color:var(--text-muted); display:block; margin-bottom:5px;">مسار الـ DNS</label>
+                <select id="sbLagDns" class="sim-select">
+                  <option value="auto">🤖 تلقائي ذكي (يختار الأسرع لجهازك)</option>
+                  <option value="cf">⚡ Cloudflare (1.1.1.1)</option>
+                  <option value="gg">🌐 Google (8.8.8.8)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sim-grid-2" style="margin-bottom:14px;">
+              <label class="check-pill"><input type="checkbox" checked /><span>تفعيل TCP NoDelay وإلغاء Nagle</span></label>
+              <label class="check-pill"><input type="checkbox" checked /><span>أولوية حزم QoS DSCP 46 للعبة</span></label>
+              <label class="check-pill"><input type="checkbox" checked /><span>باقة السلاسة (0.5ms + Standby RAM)</span></label>
+              <label class="check-pill"><input id="sbLagMe" type="checkbox" checked /><span>حماية مسار الشرق الأوسط (ME)</span></label>
+            </div>
+
+            <div style="display:flex; gap:9px; margin-bottom:13px; flex-wrap:wrap;">
+              <button class="small-btn" onclick="playStudioSfx('confirm', true); runLagSim()">🚀 جرّب تفعيل تخفيف اللاق</button>
+              <button class="small-btn" style="background:var(--bg-surface);" onclick="playStudioSfx('back', true); resetLagSim()">↩️ استعادة الافتراضي</button>
+            </div>
+
+            <div class="sim-log">
+              <span id="sbLagLog">جاهز — اضغط «جرّب تفعيل تخفيف اللاق» وشف وش يطبّق التطبيق على مسار الشبكة.</span>
+              <span id="sbLagBadge" class="mono" style="color:var(--blue-text); font-size:11.5px;">READY</span>
+            </div>
+          </div>
+
+          <!-- 2. محاكي روبلوكس 5000+ -->
+          <div id="lab-rbx" class="sim-pane">
+            <div class="sim-grid-4">
+              <button class="small-btn" onclick="playStudioSfx('click', true); setSbRbx(240)">240 FPS</button>
+              <button class="small-btn" onclick="playStudioSfx('click', true); setSbRbx(1000)">1000 FPS</button>
+              <button class="small-btn" onclick="playStudioSfx('confirm', true); setSbRbx(5000)">🔥 5000 FPS</button>
+              <button class="small-btn" onclick="playStudioSfx('confirm', true); setSbRbx(9999)">⚡ 9999 FPS</button>
+            </div>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; padding:14px 16px; border-radius:12px; background:var(--bg-surface); border:1px solid var(--green-border); margin-bottom:12px;">
+              <div>
+                <div style="font-size:13.5px; font-weight:700; color:white;">القيمة المحفوظة في <span class="mono">GlobalBasicSettings_13.xml</span></div>
+                <div style="font-size:11.8px; color:var(--text-muted);">يحفظ نسخة أصلية قبل أول تعديل ويمديك ترجّعها بأي وقت بضغطة زر.</div>
+              </div>
+              <strong id="sbRbxVal" class="mono" style="font-size:26px; color:var(--green);">5000 FPS</strong>
+            </div>
+
+            <div class="sim-log">
+              <span>آمن 100% مع Byfron — بدون حقن DLL وبصفر استهلاك بالخلفية.</span>
+              <span class="mono" style="color:var(--green); font-size:11.5px;">BACKUP READY</span>
+            </div>
+          </div>
+
+          <!-- 3. محاكي ترتيب Alt+Z -->
+          <div id="lab-altz" class="sim-pane">
+            <div id="sbOvList" class="sim-reorder-list"></div>
+            <div class="sim-log">
+              <span>يمديك تخفي وتظهر وترتّب كل أزرار <span class="mono">Alt + Z</span> بنفس الشكل داخل إعدادات التطبيق.</span>
+              <button class="small-btn" onclick="playStudioSfx('back', true); resetOvSim()">↩️ إرجاع الترتيب الأصلي</button>
+            </div>
+          </div>
+
+          <!-- 4. تجربة أصوات الاستوديو الطبيعية (v8.4!) -->
+          <div id="lab-sfx" class="sim-pane">
+            <div class="sim-grid-4">
+              <button class="small-btn" onclick="playStudioSfx('startup', true)">✨ دخول التطبيق</button>
+              <button class="small-btn" onclick="playStudioSfx('open', true)">💨 فتح Alt + Z</button>
+              <button class="small-btn" onclick="playStudioSfx('switch', true)">🔘 سويتش ميكانيكي</button>
+              <button class="small-btn" onclick="playStudioSfx('confirm', true)">🎹 تأكيد (بيانو فلت)</button>
+            </div>
+            <div class="sim-log">
+              <span>كل صوت داخل <strong>v8.4 Studio</strong> مبني بمحاكاة فيزيائية (خشب ماريمبا، بيانو فلت، كاليمبا، سويتش حقيقي، و 3 تنويعات للتأشير).</span>
+              <span class="mono" style="color:var(--green); font-size:11.5px;">ORGANIC AUDIO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. خلاصة v8.4 Studio (تبني نفسها بالـ 3D!) ==================== -->
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="section-header build-reveal">
+          <span class="section-kicker">02 / الخلاصة بدون تطويل</span>
+          <h2>ليش MK Shadow v8.4 يفرق معك؟</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-2 build-reveal build-d1">
+            <div>
+              <div class="bento-head">
+                <h3>🔊 أصوات استوديو طبيعية + فتح Alt + Z سلس على 120Hz</h3>
+                <span class="pill-purple">جديد v8.4</span>
+              </div>
+              <p>أصوات حقيقية ورايقة للدخول والخروج والتأشير والسويتشات بعيدة تماماً عن أصوات البيب الآلية، مع تسريع <strong>GPU BitmapCache</strong> لفتح وإغلاق <span class="mono">Alt + Z</span> بدون أي تقطيع، و 24 أيقونة ملونة واضحة.</p>
+            </div>
+          </article>
+
+          <article class="bento-card accent-green build-reveal build-d2">
+            <div>
+              <div class="bento-head">
+                <h3>🎬 مخزن دائري مستقر</h3>
+                <span class="pill-green">تم الإصلاح</span>
+              </div>
+              <p>ما عاد يطفي لحاله بعد 5 ثوانٍ، ومعه قسم <strong>تثبيت وإصلاح المخزن</strong> داخل الإعدادات، وإغلاق فوري بـ <span class="mono">0ms</span> مع <span class="mono">End Task</span>.</p>
+            </div>
+          </article>
+
+          <article class="bento-card build-reveal build-d1">
+            <div>
+              <h3>🌐 MK442 لتخفيف اللاق</h3>
+              <p>يفحص مسارات البحرين والإمارات وأوروبا، يفعّل <span class="mono">TCP NoDelay</span> و<span class="mono">QoS DSCP 46</span>، ويحمي مسار الشرق الأوسط لفورتنايت مع زر استعادة فوري.</p>
+            </div>
+          </article>
+
+          <article class="bento-card build-reveal build-d2">
+            <div>
+              <h3>🖱️ أوتو كليكر + روبلوكس 5000+</h3>
+              <p>أوتو كليكر شامل لكل أزرار الماوس والكيبورد حتى <span class="mono">100 CPS</span> (تبديل أو استمرار)، وفك قفل فريمات روبلوكس فوق <span class="mono">5000 FPS</span> بأمان تام.</p>
+            </div>
+          </article>
+
+          <article class="bento-card build-reveal build-d3">
+            <div>
+              <h3>🎓 جولة الشرح + وضع الريشة الحر</h3>
+              <p>جولة شرح متكاملة للمستخدمين الجدد، وحرية كاملة لتغيير ألوان وثيمات <strong>وضع الريشة</strong>، ومعرض لقطات بزر ✕ باليمين بدون تعويم مزعج.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- بوابة التحميل الختامية + الفوتر -->
+    <div class="container" id="get-app">
+      <div class="dl-band build-reveal">
+        <div>
+          <h2>حمّل MK Shadow Optimizer v8.4 Studio</h2>
+          <p>ملف واحد خفيف ومجاني لويندوز 10 و 11 — تحديث تلقائي من GitHub، ويكفيني دعمك بكود الشوب <span class="mono">MK442</span> 💜</p>
+        </div>
+        <div class="cta-row" style="margin-bottom:0;">
+          <a class="btn-primary"
+             href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+             onclick="playStudioSfx('confirm'); showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.4 Studio)')">
+            <span>⬇️ تحميل مباشر (.exe)</span>
+          </a>
+          <button class="btn-ghost" onclick="copyCode()">💜 نسخ كود MK442</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://www.tiktok.com/@mk442.tv" target="_blank" rel="noopener">تيك توك</a>
+            <a href="https://www.youtube.com/@majd442" target="_blank" rel="noopener">يوتيوب Mk Sizaro</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================== صفحة الشرح والاختصارات (مطابقة 100% لـ v8.4 Studio!) ==================== -->
+  <main id="view-guide" class="view">
+    <div class="container guide-wrap">
+      <div class="guide-head">
+        <div>
+          <h1>الشرح والاختصارات — v8.4 Studio</h1>
+          <p>شرح مطابق 100% لكل ميزة وإعداد داخل النسخة الحالية بدون أي كلام ناقص أو قديم.</p>
+        </div>
+        <button class="btn-ghost" onclick="playStudioSfx('click'); openView('home')">العودة للرئيسية</button>
+      </div>
+
+      <div class="doc-tabs" role="tablist">
+        <button class="doc-tab active" onclick="playStudioSfx('click'); openDocTab('setup', this)">التشغيل والمخزن الدائري</button>
+        <button class="doc-tab" onclick="playStudioSfx('click'); openDocTab('lag', this)">MK442 لتخفيف اللاق</button>
+        <button class="doc-tab" onclick="playStudioSfx('click'); openDocTab('ac', this)">الأوتو كليكر و Alt+Z</button>
+        <button class="doc-tab" onclick="playStudioSfx('click'); openDocTab('roblox', this)">فريمات روبلوكس 5000+</button>
+        <button class="doc-tab" onclick="playStudioSfx('click'); openDocTab('hotkeys', this)">الاختصارات ومكسر المايك</button>
+      </div>
+
+      <div id="doc-setup" class="doc-panel active">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>التحميل وجولة المستخدم الجديد</h3><p>حمّل <span class="mono">MKOptimizerOverlay.exe</span> وشغّله من أي مجلد. للمستخدم الجديد تفتح <strong>جولة الشرح التلقائية</strong> لتثبيت محرك <span class="mono">FFmpeg</span> وضبط المايك، وتقدر ترجع لها بأي وقت من <strong>شرح التطبيق (جولة)</strong> بالقائمة الجانبية أو من الإعدادات.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>تثبيت وإصلاح المخزن الدائري من الإعدادات</h3><p>لما تضغط <strong>▶ تشغيل المخزن</strong> يدوياً يبقى شغال معك بثبات ولا يطفي لحاله. ولو واجهت أي مشكلة ادخل <strong>الإعدادات ← تبويب «الفيديو والصوت»</strong> واضغط <strong>تثبيت / إعادة تثبيت المحرك</strong> أو <strong>إصلاح وتشغيل المخزن الآن</strong> — وبإغلاق التطبيق حتى بـ <span class="mono">End Task</span> يطفي <span class="mono">ffmpeg</span> فوراً بـ <span class="mono">0ms</span>.</p></div></div>
+          <div class="step-row"><div class="step-idx">3</div><div><h3>أصوات الاستوديو الطبيعية وألوان وضع الريشة</h3><p>ادخل <strong>الإعدادات والتخصيص</strong> واختر أي ثيم أو خصص لونك بحرية حتى وأنت مشغّل <strong>وضع الريشة</strong>، وتحكّم بتشغيل أو إيقاف <strong>أصوات الواجهة الرايقة</strong> (خشب ماريمبا، بيانو فلت، وسويتش ميكانيكي).</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-lag" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>فحص المسارات واختيار لعبتك</h3><p>افتح <strong>MK442 لتخفيف اللاق</strong> من القائمة الجانبية أو صفحة <strong>الأداء والفريمات</strong> أو <span class="mono">Alt + Z</span>، اختر لعبتك وشف بنق البحرين والإمارات مقارنة بأوروبا.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>تفعيل التحسين وحماية الشرق الأوسط</h3><p>خلّ خيارات <span class="mono">TCP NoDelay</span> و<span class="mono">QoS DSCP 46</span> و<strong>باقة السلاسة</strong> مفعّلة واضغط <strong>تفعيل تخفيف اللاق</strong>. لفورتنايت يمديك تفعّل <strong>حماية مسار الشرق الأوسط</strong> عشان ما يحوّلك على فرانكفورت (120ms).</p></div></div>
+          <div class="step-row"><div class="step-idx">3</div><div><h3>استعادة الشبكة بأي وقت</h3><p>ضغطة وحدة على <strong>استعادة الافتراضي</strong> ترجّع الشبكة والـ DNS وجدار الحماية للوضع الأصلي فوراً.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-ac" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>ضبط الأوتو كليكر المطوّر</h3><p>من <strong>المزايا والأدوات ← الألعاب والتحكم ← الأوتو كليكر المطوّر</strong> اختر أي زر ماوس أو كيبورد يضغطه، واضبط السرعة (<span class="mono">1–100 CPS</span>) ونوع الضغطة.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>زر التشغيل (ماوس أو كيبورد)</h3><p>اضغط <strong>التقط زر التشغيل</strong> واضغط أي زر كيبورد (مثل <span class="mono">F6</span>) أو زر ماوس (مثل الجانبي <span class="mono">X1 / X2</span>)، واختر بين التبديل أو الاستمرار بالضغط.</p></div></div>
+          <div class="step-row"><div class="step-idx">3</div><div><h3>ترتيب وتعديل أزرار Alt + Z السلس</h3><p>من <strong>الإعدادات ← تبويب «تخصيص Alt + Z»</strong> يمديك تخفي وتظهر وترتّب كل الأدوات الملونة بالأسهم (<span class="mono">▲ / ▼</span>) ويفتح الشريط بسلاسة <span class="mono">120Hz</span> بدون تقطيع.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-roblox" class="doc-panel">
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">1</div><div><h3>وين تلاقي فك فريمات روبلوكس؟</h3><p>موجودة داخل <strong>المزايا والأدوات ← الألعاب والتحكم ← فك قفل فريمات روبلوكس (5000+ FPS)</strong> وبمركز زيادة الفريمات.</p></div></div>
+          <div class="step-row"><div class="step-idx">2</div><div><h3>التطبيق الآمن مع نسخة أصلية</h3><p>اختر <span class="mono">5000</span> أو <span class="mono">9999</span> واضغط <strong>تطبيق فك القفل الآن</strong> — يقفل روبلوكس تلقائياً، يحفظ نسخة احتياطية أصلية، ويعدّل <span class="mono">GlobalBasicSettings_13.xml</span> مع خيار قفل <span class="mono">Read-Only</span>.</p></div></div>
+        </div>
+      </div>
+
+      <div id="doc-hotkeys" class="doc-panel">
+        <div class="kbd-grid">
+          <div class="kbd-box"><span class="kbd-label">فتح وإغلاق الأوفرلي</span><kbd>F8 / Alt+Z</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">عدّاد الأداء والفريمات</span><kbd>Alt + R</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">وضع الريشة</span><kbd>Alt + F</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تنظيف الرام الفوري</span><kbd>Ctrl + F1</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">قفل الماوس للشاشة</span><kbd>Alt + L</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">تخفيف فوري للجهاز</span><kbd>Alt + B</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">لقطة شاشة فورية</span><kbd>F9</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">بدء / إيقاف التسجيل</span><kbd>F10</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">حفظ آخر لقطة لعب</span><kbd>F11</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">كتم المايك بالمقاطع</span><kbd>Alt + M</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">الأوتو كليكر</span><kbd>F6 / X1 / X2</kbd></div>
+          <div class="kbd-box"><span class="kbd-label">مكتبة الألعاب / المعرض</span><kbd>Alt+G / Alt+C</kbd></div>
+        </div>
+
+        <div class="step-list">
+          <div class="step-row"><div class="step-idx">🎙️</div><div><h3>مكسر المايك والساوندبورد (BETA اختياري)</h3><p>مخفي افتراضياً لـ <span class="mono">0%</span> استهلاك؛ إذا تبيه فعّله من الإعدادات، اضغط <strong>إنشاء مايك MK Shadow الافتراضي</strong>، طفي <strong>أسمع صوتي بنفسي</strong>، واختر <span class="mono">CABLE Output</span> بالديسكورد.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <footer>
+        <div class="footer-inner">
+          <div>© 2026 <strong>Mk Sizaro</strong> (<span class="mono">MK442</span>) — جميع الحقوق محفوظة</div>
+          <div class="footer-links">
+            <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+               onclick="playStudioSfx('confirm'); showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.4)')">تحميل مباشر v8.4</a>
+            <a href="https://guns.lol/mk_shadow" target="_blank" rel="noopener">guns.lol</a>
+            <a href="https://discord.gg/xD7CrSVby4" target="_blank" rel="noopener">ديسكورد</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- شريط تحميل سفلي خفيف -->
+  <div id="floatingBar" class="floating-bar" aria-label="تحميل سريع">
+    <span>MK Shadow v8.4 Studio — Mk Sizaro</span>
+    <a href="https://github.com/use-code-mk442/mk-shadow-optimizer/releases/latest/download/MKOptimizerOverlay.exe"
+       onclick="playStudioSfx('confirm'); showToast('بدأ تحميل MKOptimizerOverlay.exe (v8.4)')">تحميل مباشر</a>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =====================================================================
+    // 0. FORCE TOP OF PAGE ON LOAD (NEVER LAND AT THE BOTTOM!)
+    // =====================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      if (location.hash === '#guide') { openView('guide', false); window.scrollTo(0, 0); }
+      else window.scrollTo(0, 0);
+    });
+    window.addEventListener('load', () => {
+      if (location.hash !== '#cinema' && location.hash !== '#lab' && location.hash !== '#highlights' && location.hash !== '#guide') {
+        window.scrollTo(0, 0);
+      }
+    });
+
+    // =====================================================================
+    // 1. ORGANIC ACOUSTIC WEB AUDIO STUDIO SOUND ENGINE (MATCHES v8.4 APP!)
+    //    Uses filtered wooden/ceramic click bursts + warm felt-piano harmonics!
+    // =====================================================================
+    let siteAudioOn = false;
+    let audioCtx = null;
+    let noiseBuffer = null;
+    let hoverRr = 0;
+
+    function ensureAudioCtx() {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!audioCtx) {
+        audioCtx = new AC();
+        const len = Math.floor(audioCtx.sampleRate * 0.4);
+        noiseBuffer = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+        const d = noiseBuffer.getChannelData(0);
+        for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function toggleSiteAudio() {
+      siteAudioOn = !siteAudioOn;
+      const btn = document.getElementById('btnSiteSfx');
+      if (btn) {
+        btn.classList.toggle('is-on', siteAudioOn);
+        btn.innerHTML = siteAudioOn ? '<span>🔊 الأصوات شغالة</span>' : '<span>🔊 أصوات الاستوديو</span>';
+      }
+      if (siteAudioOn) {
+        playStudioSfx('startup', true);
+        showToast('تم تشغيل أصوات الاستوديو الطبيعية بالموقع');
+      } else {
+        showToast('تم إيقاف أصوات الموقع');
+      }
+    }
+
+    function playStudioSfx(type, force = false) {
+      if (!siteAudioOn && !force) return;
+      try {
+        const ctx = ensureAudioCtx();
+        if (!ctx || !noiseBuffer) return;
+        const now = ctx.currentTime;
+
+        const playNoiseClick = (start, freq, q, dur, vol) => {
+          const src = ctx.createBufferSource();
+          src.buffer = noiseBuffer;
+          const bp = ctx.createBiquadFilter();
+          bp.type = 'bandpass';
+          bp.frequency.setValueAtTime(freq, start);
+          bp.Q.setValueAtTime(q, start);
+          const g = ctx.createGain();
+          g.gain.setValueAtTime(0.0001, start);
+          g.gain.exponentialRampToValueAtTime(vol, start + 0.002);
+          g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+          src.connect(bp); bp.connect(g); g.connect(ctx.destination);
+          src.start(start); src.stop(start + dur + 0.02);
+        };
+
+        const playFeltTone = (start, freq, dur, vol) => {
+          const osc1 = ctx.createOscillator();
+          const osc2 = ctx.createOscillator();
+          const lp = ctx.createBiquadFilter();
+          const g = ctx.createGain();
+          osc1.type = 'sine'; osc1.frequency.setValueAtTime(freq, start);
+          osc2.type = 'triangle'; osc2.frequency.setValueAtTime(freq * 2.002, start);
+          lp.type = 'lowpass'; lp.frequency.setValueAtTime(2800, start);
+          const g2 = ctx.createGain(); g2.gain.setValueAtTime(0.16, start);
+          g.gain.setValueAtTime(0.0001, start);
+          g.gain.exponentialRampToValueAtTime(vol, start + 0.008);
+          g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+          osc1.connect(lp); osc2.connect(g2); g2.connect(lp);
+          lp.connect(g); g.connect(ctx.destination);
+          osc1.start(start); osc2.start(start);
+          osc1.stop(start + dur + 0.03); osc2.stop(start + dur + 0.03);
+        };
+
+        if (type === 'hover') {
+          const mult = [1.0, 1.04, 0.96][hoverRr++ % 3];
+          playNoiseClick(now, 2150 * mult, 2.4, 0.022, 0.035);
+          playFeltTone(now, 740 * mult, 0.03, 0.015);
+        } else if (type === 'switch') {
+          playNoiseClick(now, 3100, 2.5, 0.024, 0.075);
+          playNoiseClick(now + 0.018, 2200, 2.0, 0.024, 0.04);
+          playFeltTone(now, 540, 0.075, 0.045);
+        } else if (type === 'open') {
+          playNoiseClick(now, 950, 1.2, 0.22, 0.055);
+          playFeltTone(now + 0.01, 392.00, 0.24, 0.04);
+          playFeltTone(now + 0.04, 587.33, 0.26, 0.04);
+        } else if (type === 'startup') {
+          playFeltTone(now, 261.63, 0.45, 0.042);
+          playFeltTone(now + 0.05, 392.00, 0.42, 0.045);
+          playFeltTone(now + 0.10, 493.88, 0.40, 0.040);
+          playFeltTone(now + 0.15, 587.33, 0.45, 0.044);
+        } else if (type === 'confirm') {
+          playNoiseClick(now, 2300, 2.2, 0.02, 0.045);
+          playFeltTone(now, 587.33, 0.20, 0.05);
+          playFeltTone(now + 0.045, 880.00, 0.26, 0.052);
+        } else if (type === 'back') {
+          playNoiseClick(now, 950, 1.8, 0.026, 0.055);
+          playFeltTone(now, 440.00, 0.12, 0.04);
+          playFeltTone(now + 0.036, 329.63, 0.16, 0.042);
+        } else {
+          playNoiseClick(now, 1750, 1.9, 0.025, 0.05);
+          playFeltTone(now, 520, 0.08, 0.038);
+        }
+      } catch (e) {}
+    }
+
+    let lastHoverTime = 0;
+    document.addEventListener('pointerenter', (e) => {
+      if (!siteAudioOn) return;
+      const t = e.target;
+      if (t && t.matches && t.matches('button, .btn-primary, .btn-ghost, .nav-dl, .chap-btn, .lab-tab')) {
+        const now = performance.now();
+        if (now - lastHoverTime > 85) { lastHoverTime = now; playStudioSfx('hover'); }
+      }
+    }, true);
+
+    // =====================================================================
+    // 2. SELF-BUILDING 3D / 4D HYPER-WARP CINEMA ENGINE (60–180fps)
+    // =====================================================================
+    const topProgressFill = document.getElementById('topProgressFill');
+    const cinemaEl = document.getElementById('cinema');
+    const cinemaSticky = document.getElementById('cinemaSticky');
+    const warpCanvas = document.getElementById('warpCanvas');
+    const wCtx = warpCanvas ? warpCanvas.getContext('2d') : null;
+    const horizonGrid = document.getElementById('horizonGrid');
+    const cinemaAura = document.getElementById('cinemaAura');
+
+    const flightTrail = document.getElementById('flightTrail');
+    const boostPlane = document.getElementById('boostPlane');
+    const jetFlame = document.getElementById('jetFlame');
+    const sonicRing = document.getElementById('sonicRing');
+    const planeSpeedLabel = document.getElementById('planeSpeedLabel');
+    const planeSceneTag = document.getElementById('planeSceneTag');
+    const planeDepthTag = document.getElementById('planeDepthTag');
+    const planeHintArabic = document.getElementById('planeHintArabic');
+
+    const cinemaRig = document.getElementById('cinemaRig');
+    const blueprintRect = document.getElementById('blueprintRect');
+    const deviceSheen = document.getElementById('deviceSheen');
+    const cinemaWinTitle = document.getElementById('cinemaWinTitle');
+    const cinemaScrubFill = document.getElementById('cinemaScrubFill');
+
+    const satChip1 = document.getElementById('satChip1Text');
+    const satChip2 = document.getElementById('satChip2Text');
+    const satChip3 = document.getElementById('satChip3Text');
+    const rbxGaugeArc = document.getElementById('rbxGaugeArc');
+    const wpDots = [0,1,2,3,4,5].map(i => document.getElementById('wp' + i));
+
+    // Self-Building 3D Pieces (Chapter 1)
+    const asmRail = document.getElementById('asmRail');
+    const asmNav = document.getElementById('asmNav');
+    const asmBanner = document.getElementById('asmBanner');
+    const asmBuildPct = document.getElementById('asmBuildPct');
+    const asmCards = [
+      document.getElementById('asmC1'),
+      document.getElementById('asmC2'),
+      document.getElementById('asmC3'),
+      document.getElementById('asmC4')
+    ];
+
+    const storyScenes = Array.from(document.querySelectorAll('.story-scene'));
+    const screenScenes = Array.from(document.querySelectorAll('.screen-scene'));
+    const chapBtns = Array.from(document.querySelectorAll('.chap-btn'));
+    const totalScenes = storyScenes.length;
+
+    const sceneConfigs = [
+      {
+        title: 'MK Shadow Optimizer v8.4 Studio — البناء التفاعلي 3D',
+        hint: '1 / 6 — انزل بالسكرول وشف الواجهة تبني نفسها قطعة قطعة!',
+        cam: { ry: -12, rx: 6.0, tz: 0, sc: 1.00 },
+        chips: ['24 أيقونة ملونة', 'BUILD 3D', '🎓 جولة شرح'],
+        aura: 'radial-gradient(ellipse 54% 48% at 32% 52%, rgba(128, 100, 246, 0.30), transparent 70%), radial-gradient(ellipse 46% 42% at 72% 46%, rgba(62, 148, 246, 0.22), transparent 70%)',
+        starHue: '#A78BFA'
+      },
+      {
+        title: 'MK442 لتخفيف اللاق — مسارات الشرق الأوسط و QoS',
+        hint: '2 / 6 — شف كيف ينزل البنق من 120ms إلى 22ms مع السكرول!',
+        cam: { ry: 11.5, rx: 4.5, tz: 16, sc: 1.018 },
+        chips: ['22ms الشرق الأوسط', 'QoS DSCP 46', '⚡ TCP NoDelay'],
+        aura: 'radial-gradient(ellipse 55% 48% at 34% 50%, rgba(56, 165, 250, 0.30), transparent 70%), radial-gradient(ellipse 46% 42% at 74% 48%, rgba(56, 210, 146, 0.20), transparent 70%)',
+        starHue: '#60A5FA'
+      },
+      {
+        title: 'المخزن الدائري المستقر + Kernel Job Object + الرام الذكي',
+        hint: '3 / 6 — مخزن ثابت ما يطفي لحاله + تثبيت وإصلاح من الإعدادات',
+        cam: { ry: -10, rx: -5.2, tz: 20, sc: 1.022 },
+        chips: ['مخزن مستقر 100%', '0ms End Task', '🛠️ إصلاح بالإعدادات'],
+        aura: 'radial-gradient(ellipse 54% 48% at 32% 52%, rgba(56, 210, 146, 0.28), transparent 70%), radial-gradient(ellipse 46% 42% at 72% 48%, rgba(128, 100, 246, 0.22), transparent 70%)',
+        starHue: '#34D399'
+      },
+      {
+        title: 'أصوات الاستوديو الطبيعية + Alt+Z السلس 120Hz + الأوتو كليكر',
+        hint: '4 / 6 — أصوات طبيعية حقيقية + فتح Alt+Z على 120Hz بدون تقطيع',
+        cam: { ry: 11, rx: -3.6, tz: 16, sc: 1.018 },
+        chips: ['🔊 صوت طبيعي', '120Hz Alt+Z', '🖱️ 100 CPS'],
+        aura: 'radial-gradient(ellipse 54% 48% at 32% 50%, rgba(148, 102, 248, 0.30), transparent 70%), radial-gradient(ellipse 46% 42% at 72% 48%, rgba(94, 165, 250, 0.22), transparent 70%)',
+        starHue: '#C084FC'
+      },
+      {
+        title: 'فك قفل فريمات روبلوكس 5000+ FPS + عدّاد Alt + R',
+        hint: '5 / 6 — عدّاد روبلوكس يشحن إلى 5000 FPS بدون حقن!',
+        cam: { ry: -7, rx: 5.2, tz: 26, sc: 1.032 },
+        chips: ['🚀 5000+ FPS', '1% LOW HUD', '🛡️ آمن 100%'],
+        aura: 'radial-gradient(ellipse 56% 50% at 32% 50%, rgba(56, 210, 146, 0.32), transparent 70%), radial-gradient(ellipse 46% 42% at 74% 46%, rgba(94, 165, 250, 0.24), transparent 70%)',
+        starHue: '#38D292'
+      },
+      {
+        title: 'بوابة التحميل المباشر — MK Shadow Optimizer v8.4 Studio',
+        hint: '6 / 6 — اكتمل البناء! اضغط تحميل مباشر الحين وجرّبه على جهازك',
+        cam: { ry: 0, rx: 0, tz: 38, sc: 1.048 },
+        chips: ['✨ v8.4 Studio EXE', 'مجاني للكل', '💜 كود MK442'],
+        aura: 'radial-gradient(ellipse 64% 58% at 34% 50%, rgba(142, 116, 242, 0.36), transparent 70%), radial-gradient(ellipse 52% 48% at 72% 50%, rgba(56, 210, 146, 0.24), transparent 70%)',
+        starHue: '#E2D9FF'
+      }
+    ];
+
+    let pathTotalLen = 0;
+    if (flightTrail && typeof flightTrail.getTotalLength === 'function') {
+      pathTotalLen = flightTrail.getTotalLength();
+      flightTrail.style.strokeDasharray = pathTotalLen;
+      flightTrail.style.strokeDashoffset = pathTotalLen;
+    }
+
+    const stars = [];
+    const STAR_COUNT = 110;
+    const warpRings = [0.20, 0.52, 0.84];
+    let cw = 1, ch = 1;
+    let cinemaVisible = true;
+
+    function resizeWarpCanvas() {
+      if (!warpCanvas || !cinemaSticky) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      cw = Math.max(1, cinemaSticky.clientWidth);
+      ch = Math.max(1, cinemaSticky.clientHeight);
+      warpCanvas.width = Math.round(cw * dpr);
+      warpCanvas.height = Math.round(ch * dpr);
+      if (wCtx) wCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function initStars() {
+      stars.length = 0;
+      for (let i = 0; i < STAR_COUNT; i++) {
+        stars.push({
+          x: (Math.random() - 0.5) * 2.2,
+          y: (Math.random() - 0.5) * 2.2,
+          z: Math.random() * 1.0 + 0.08,
+          s: Math.random() * 1.7 + 0.7
+        });
+      }
+    }
+
+    resizeWarpCanvas();
+    initStars();
+
+    let targetP = 0, smoothP = 0, smoothVel = 0, curSceneIdx = -1;
+    let ptrTargetX = 0, ptrTargetY = 0, ptrX = 0, ptrY = 0;
+    let manualMobileScene = -1;
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function clamp01(v) { return v < 0 ? 0 : (v > 1 ? 1 : v); }
+    function lerp(a, b, t) { return a + (b - a) * t; }
+    function easeOutCubic(t) { return 1 - Math.pow(1 - clamp01(t), 3); }
+
+    function computeScrollProgress() {
+      if (!cinemaEl || window.innerWidth <= 920) {
+        return manualMobileScene >= 0 ? (manualMobileScene + 0.5) / totalScenes : 0.12;
+      }
+      const rect = cinemaEl.getBoundingClientRect();
+      const totalScrollable = Math.max(1, cinemaEl.offsetHeight - window.innerHeight);
+      return clamp01(-rect.top / totalScrollable);
+    }
+
+    function updateGlobalPageProgress() {
+      if (!topProgressFill) return;
+      const docH = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      topProgressFill.style.transform = 'scaleX(' + clamp01(window.scrollY / docH).toFixed(4) + ')';
+    }
+    window.addEventListener('scroll', updateGlobalPageProgress, { passive: true });
+    updateGlobalPageProgress();
+
+    function drawWarpField(speedFactor, hueHex) {
+      if (!wCtx || !cinemaVisible) return;
+      wCtx.clearRect(0, 0, cw, ch);
+      const cx = cw * 0.36;
+      const cy = ch * 0.50;
+      const baseStep = reducedMotion ? 0 : (0.0024 + speedFactor * 0.050);
+
+      if (!reducedMotion) {
+        for (let r = 0; r < warpRings.length; r++) {
+          warpRings[r] += 0.0028 + speedFactor * 0.038;
+          if (warpRings[r] > 1.0) warpRings[r] -= 1.0;
+          const rad = warpRings[r] * Math.max(cw, ch) * 0.44;
+          const alpha = Math.sin(warpRings[r] * Math.PI) * (0.075 + Math.min(0.14, speedFactor * 2.5));
+          wCtx.strokeStyle = hueHex;
+          wCtx.globalAlpha = alpha;
+          wCtx.lineWidth = 1.25;
+          wCtx.beginPath();
+          wCtx.arc(cx, cy, rad, 0, Math.PI * 2);
+          wCtx.stroke();
+        }
+      }
+
+      for (let i = 0; i < stars.length; i++) {
+        const st = stars[i];
+        const prevZ = st.z;
+        st.z -= baseStep;
+        if (st.z <= 0.04) {
+          st.x = (Math.random() - 0.5) * 2.2;
+          st.y = (Math.random() - 0.5) * 2.2;
+          st.z = 1.05;
+          continue;
+        }
+        const sx = cx + (st.x / st.z) * (cw * 0.42);
+        const sy = cy + (st.y / st.z) * (ch * 0.42);
+        if (sx < -40 || sx > cw + 40 || sy < -40 || sy > ch + 40) continue;
+
+        const alpha = clamp01((1.05 - st.z) * 0.88);
+        const streakZ = Math.min(1.05, prevZ + speedFactor * 0.078);
+        const px = cx + (st.x / streakZ) * (cw * 0.42);
+        const py = cy + (st.y / streakZ) * (ch * 0.42);
+
+        wCtx.strokeStyle = i % 3 === 0 ? hueHex : (i % 3 === 1 ? '#5EA5FA' : '#D8CEFF');
+        wCtx.globalAlpha = alpha * (0.48 + Math.min(0.52, speedFactor * 6.8));
+        wCtx.lineWidth = Math.max(0.85, st.s * (1.18 - st.z));
+        wCtx.beginPath();
+        wCtx.moveTo(px, py);
+        wCtx.lineTo(sx, sy);
+        wCtx.stroke();
+      }
+      wCtx.globalAlpha = 1;
+    }
+
+    // SELF-BUILDING 3D ASSEMBLY ANIMATOR FOR CHAPTER 0!
+    function updateSelfBuildingAssembly(localT) {
+      // On mobile or reduced motion, keep fully assembled cleanly
+      const t = (reducedMotion || window.innerWidth <= 920) ? 1 : clamp01(localT * 1.38);
+
+      // 1. Laser Blueprint Frame traces around the 3D device (0 -> 0.42)
+      if (blueprintRect) {
+        const trace = easeOutCubic(t / 0.45);
+        blueprintRect.style.strokeDashoffset = ((1 - trace) * 2060).toFixed(1);
+        blueprintRect.style.opacity = t < 0.88 ? (0.92).toFixed(2) : ((1 - (t - 0.88) / 0.12) * 0.92).toFixed(2);
+      }
+
+      // 2. Icon Rail flies in from right in 3D (0.05 -> 0.34)
+      if (asmRail) {
+        const r = easeOutCubic((t - 0.04) / 0.28);
+        asmRail.style.opacity = r.toFixed(3);
+        asmRail.style.transform = 'translate3d(' + ((1 - r) * 76).toFixed(1) + 'px,0,' + ((1 - r) * 80).toFixed(1) + 'px) rotateY(' + ((1 - r) * -32).toFixed(1) + 'deg)';
+      }
+
+      // 3. Navigation Sidebar drops from top in 3D (0.14 -> 0.44)
+      if (asmNav) {
+        const n = easeOutCubic((t - 0.14) / 0.30);
+        asmNav.style.opacity = n.toFixed(3);
+        asmNav.style.transform = 'translate3d(0,' + ((1 - n) * -58).toFixed(1) + 'px,' + ((1 - n) * 60).toFixed(1) + 'px) rotateX(' + ((1 - n) * 24).toFixed(1) + 'deg)';
+      }
+
+      // 4. Hero Feather Banner snaps forward (0.24 -> 0.54)
+      if (asmBanner) {
+        const b = easeOutCubic((t - 0.24) / 0.28);
+        asmBanner.style.opacity = b.toFixed(3);
+        asmBanner.style.transform = 'translate3d(0,' + ((1 - b) * -28).toFixed(1) + 'px,' + ((1 - b) * 90).toFixed(1) + 'px) scale(' + (0.86 + b * 0.14).toFixed(3) + ')';
+      }
+
+      // 5. The 4 Cards fly in sequentially and lock into their 2x2 grid (0.34 -> 0.92)!
+      const offsets = [
+        { x: 48, y: -32 }, { x: -48, y: -32 },
+        { x: 48, y: 38 },  { x: -48, y: 38 }
+      ];
+      for (let i = 0; i < asmCards.length; i++) {
+        const card = asmCards[i];
+        if (!card) continue;
+        const start = 0.32 + i * 0.11;
+        const c = easeOutCubic((t - start) / 0.26);
+        card.style.opacity = c.toFixed(3);
+        card.style.transform =
+          'translate3d(' + ((1 - c) * offsets[i].x).toFixed(1) + 'px,' + ((1 - c) * offsets[i].y).toFixed(1) + 'px,' + ((1 - c) * 95).toFixed(1) + 'px) rotateX(' + ((1 - c) * 22).toFixed(1) + 'deg) scale(' + (0.84 + c * 0.16).toFixed(3) + ')';
+      }
+
+      const pct = Math.min(100, Math.round(t * 100));
+      if (asmBuildPct) asmBuildPct.textContent = pct >= 99 ? 'BUILT 100% ✓' : ('BUILD ' + pct + '%');
+      if (planeDepthTag) planeDepthTag.textContent = 'BUILD ' + pct + '%';
+      if (satChip1) satChip1.textContent = pct >= 99 ? '24 أيقونة ملونة ✓' : ('جاري البناء ' + pct + '%');
+    }
+
+    function applyCinemaState(p, vel) {
+      if (flightTrail && boostPlane && pathTotalLen > 0) {
+        const len = p * pathTotalLen;
+        flightTrail.style.strokeDashoffset = (pathTotalLen - len).toFixed(1);
+        const pt = flightTrail.getPointAtLength(len);
+        const ptA = flightTrail.getPointAtLength(Math.min(pathTotalLen, len + 4));
+        const ptB = flightTrail.getPointAtLength(Math.max(0, len - 4));
+        const ang = Math.atan2(ptA.y - ptB.y, ptA.x - ptB.x) * (180 / Math.PI);
+        const boostScale = 1 + Math.min(0.26, vel * 5.6);
+
+        boostPlane.setAttribute('transform',
+          'translate(' + pt.x.toFixed(1) + ',' + pt.y.toFixed(1) + ') rotate(' + ang.toFixed(1) + ') scale(' + boostScale.toFixed(2) + ')'
+        );
+        if (jetFlame) jetFlame.setAttribute('transform', 'scale(' + (1 + Math.min(1.6, vel * 26)).toFixed(2) + ', 1)');
+        if (sonicRing) {
+          sonicRing.setAttribute('transform', 'scale(' + (1 + Math.min(1.25, vel * 18)).toFixed(2) + ')');
+          sonicRing.setAttribute('opacity', Math.min(0.98, 0.28 + vel * 13).toFixed(2));
+        }
+      }
+
+      if (horizonGrid && !reducedMotion) {
+        horizonGrid.style.transform = 'rotateX(74deg) translateY(' + ((p * 580) % 52).toFixed(1) + 'px)';
+      }
+      if (cinemaScrubFill) {
+        cinemaScrubFill.style.transform = 'scaleX(' + Math.max(0.015, p).toFixed(4) + ')';
+      }
+
+      const scaled = p * totalScenes;
+      const activeIdx = Math.min(totalScenes - 1, Math.max(0, Math.floor(scaled)));
+      const nextIdx = Math.min(totalScenes - 1, activeIdx + 1);
+      const localT = clamp01(scaled - activeIdx);
+      const blendCam = clamp01((localT - 0.65) / 0.35);
+
+      const cfgA = sceneConfigs[activeIdx];
+      const cfgB = sceneConfigs[nextIdx];
+
+      if (curSceneIdx !== activeIdx) {
+        curSceneIdx = activeIdx;
+        if (cinemaWinTitle) cinemaWinTitle.textContent = cfgA.title;
+        if (planeHintArabic) planeHintArabic.textContent = cfgA.hint;
+        if (satChip1) satChip1.textContent = cfgA.chips[0];
+        if (satChip2) satChip2.textContent = cfgA.chips[1];
+        if (satChip3) satChip3.textContent = cfgA.chips[2];
+        if (cinemaAura) cinemaAura.style.background = cfgA.aura;
+        for (let k = 0; k < wpDots.length; k++) {
+          if (wpDots[k]) wpDots[k].setAttribute('opacity', k <= activeIdx ? '1' : '0.35');
+        }
+        if (blueprintRect && activeIdx > 0) blueprintRect.style.opacity = '0';
+      }
+
+      if (planeSpeedLabel) planeSpeedLabel.textContent = (1.0 + p * 4.5 + Math.min(3.4, vel * 52)).toFixed(1) + 'x';
+      if (planeSceneTag) planeSceneTag.textContent = (activeIdx + 1) + ' / ' + totalScenes;
+
+      if (cinemaRig && window.innerWidth > 920) {
+        const ry = lerp(cfgA.cam.ry, cfgB.cam.ry, blendCam) + ptrX * 5.6;
+        const rx = lerp(cfgA.cam.rx, cfgB.cam.rx, blendCam) - ptrY * 4.4;
+        const tz = lerp(cfgA.cam.tz, cfgB.cam.tz, blendCam);
+        const sc = lerp(cfgA.cam.sc, cfgB.cam.sc, blendCam);
+        cinemaRig.style.transform =
+          'translate3d(0,0,' + tz.toFixed(1) + 'px) rotateY(' + ry.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg) scale(' + sc.toFixed(3) + ')';
+        if (planeDepthTag && activeIdx > 0) {
+          planeDepthTag.textContent = '3D ' + Math.round(ry) + '°/' + Math.round(rx) + '°';
+        }
+      }
+
+      if (deviceSheen) {
+        deviceSheen.style.transform = 'translateX(' + (-115 + (localT * 230) + (ptrX * 28)).toFixed(1) + '%)';
+      }
+
+      for (let i = 0; i < totalScenes; i++) {
+        const isCur = (i === activeIdx);
+        const sEl = storyScenes[i];
+        const mEl = screenScenes[i];
+
+        let alpha = 0, ty = 28, rxS = 9, scS = 0.94;
+        if (isCur) {
+          const fadeIn = (i === 0) ? 1 : clamp01(localT / 0.16);
+          const fadeOut = (i === totalScenes - 1) ? 1 : clamp01((1 - localT) / 0.13);
+          alpha = Math.min(fadeIn, fadeOut);
+          ty = (1 - fadeIn) * 28 - (1 - fadeOut) * 18;
+          rxS = (1 - fadeIn) * 9 - (1 - fadeOut) * 7;
+          scS = 0.95 + alpha * 0.05;
+        }
+
+        sEl.classList.toggle('is-active', isCur);
+        sEl.style.opacity = alpha.toFixed(3);
+        sEl.style.transform = 'translate3d(0,' + ty.toFixed(1) + 'px,0) rotateX(' + rxS.toFixed(1) + 'deg)';
+
+        mEl.classList.toggle('is-active', isCur);
+        mEl.style.opacity = alpha.toFixed(3);
+        mEl.style.transform = 'translate3d(0,' + (ty * 0.65).toFixed(1) + 'px,0) scale(' + scS.toFixed(3) + ')';
+
+        if (chapBtns[i]) chapBtns[i].classList.toggle('active', isCur);
+      }
+
+      // Live Chapter Scrubbed Telemetry & Self-Building Assembly!
+      if (activeIdx === 0) {
+        updateSelfBuildingAssembly(localT);
+      } else if (activeIdx === 1) {
+        const prog = clamp01(localT * 1.25);
+        const pingNow = Math.round(120 - prog * 98);
+        const elP = document.getElementById('scrubPingVal');
+        const elMs = document.getElementById('scrubMeMs');
+        const elBar = document.getElementById('scrubMeBar');
+        if (elP) elP.textContent = Math.max(22, pingNow) + ' ms';
+        if (elMs) elMs.textContent = Math.max(22, pingNow) + ' ms • 0% Loss';
+        if (elBar) elBar.style.transform = 'scaleX(' + Math.max(0.18, 0.94 - prog * 0.74).toFixed(3) + ')';
+        const b1 = document.getElementById('lagB1');
+        const b2 = document.getElementById('lagB2');
+        const b3 = document.getElementById('lagB3');
+        const b4 = document.getElementById('lagB4');
+        if (b1) b1.classList.toggle('lit', prog > 0.10);
+        if (b2) b2.classList.toggle('lit', prog > 0.30);
+        if (b3) b3.classList.toggle('lit', prog > 0.52);
+        if (b4) b4.classList.toggle('lit', prog > 0.72);
+      } else if (activeIdx === 2) {
+        const prog = clamp01(localT * 1.25);
+        const elS = document.getElementById('scrubStandbyGb');
+        if (elS) elS.textContent = Math.max(0.4, 8.4 - prog * 8.0).toFixed(1) + ' GB';
+      } else if (activeIdx === 3) {
+        const elC = document.getElementById('scrubCpsVal');
+        if (elC) elC.textContent = Math.round(10 + clamp01(localT * 1.15) * 90) + ' CPS';
+      } else if (activeIdx === 4) {
+        const prog = clamp01(localT * 1.2);
+        const elF = document.getElementById('scrubRbxFps');
+        if (elF) elF.textContent = Math.min(5000, Math.round(240 + prog * 4760));
+        if (rbxGaugeArc) rbxGaugeArc.style.strokeDashoffset = (314.16 * (1 - prog)).toFixed(1);
+      }
+    }
+
+    let animLoopId = 0;
+    function cinemaLoop() {
+      if (!cinemaVisible) { animLoopId = 0; return; }
+      if (window.innerWidth > 920) targetP = computeScrollProgress();
+      const diff = targetP - smoothP;
+      smoothP = reducedMotion ? targetP : (smoothP + diff * 0.13);
+      smoothVel = smoothVel * 0.84 + Math.abs(diff) * 0.16;
+
+      ptrX += (ptrTargetX - ptrX) * 0.08;
+      ptrY += (ptrTargetY - ptrY) * 0.08;
+
+      const hue = sceneConfigs[Math.max(0, curSceneIdx)]?.starHue || '#A78BFA';
+      drawWarpField(smoothVel, hue);
+      applyCinemaState(smoothP, smoothVel);
+
+      animLoopId = requestAnimationFrame(cinemaLoop);
+    }
+
+    function ensureCinemaLoop() {
+      if (!animLoopId && cinemaVisible) animLoopId = requestAnimationFrame(cinemaLoop);
+    }
+
+    if (cinemaSticky && !reducedMotion) {
+      cinemaSticky.addEventListener('pointermove', (e) => {
+        if (window.innerWidth <= 920) return;
+        const r = cinemaSticky.getBoundingClientRect();
+        ptrTargetX = ((e.clientX - r.left) / Math.max(1, r.width) - 0.5) * 2;
+        ptrTargetY = ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2;
+      }, { passive: true });
+      cinemaSticky.addEventListener('pointerleave', () => {
+        ptrTargetX = 0; ptrTargetY = 0;
+      }, { passive: true });
+    }
+
+    window.addEventListener('resize', () => {
+      resizeWarpCanvas();
+      targetP = computeScrollProgress();
+      applyCinemaState(targetP, 0);
+    }, { passive: true });
+
+    function jumpToScene(idx) {
+      if (window.innerWidth <= 920) {
+        manualMobileScene = idx;
+        targetP = (idx + 0.5) / totalScenes;
+        smoothP = targetP;
+        applyCinemaState(smoothP, 0);
+        return;
+      }
+      if (!cinemaEl) return;
+      const topAbs = cinemaEl.getBoundingClientRect().top + window.scrollY;
+      const totalScrollable = Math.max(1, cinemaEl.offsetHeight - window.innerHeight);
+      const destY = topAbs + ((idx + (idx === 0 ? 0.65 : 0.42)) / totalScenes) * totalScrollable;
+      window.scrollTo({ top: destY, behavior: 'smooth' });
+    }
+
+    // Intersection Observers
+    if ('IntersectionObserver' in window) {
+      if (cinemaEl) {
+        new IntersectionObserver((entries) => {
+          cinemaVisible = entries[0].isIntersecting;
+          if (cinemaVisible) ensureCinemaLoop();
+        }, { rootMargin: '140px 0px' }).observe(cinemaEl);
+      }
+
+      const io = new IntersectionObserver((entries) => {
+        for (let i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            entries[i].target.classList.add('in-view');
+            io.unobserve(entries[i].target);
+          }
+        }
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.build-reveal').forEach(el => io.observe(el));
+
+      const siteHeader = document.getElementById('siteHeader');
+      const topSent = document.getElementById('topSentinel');
+      if (topSent) {
+        new IntersectionObserver((e) => {
+          siteHeader.classList.toggle('scrolled', !e[0].isIntersecting);
+        }).observe(topSent);
+      }
+
+      const floatingBar = document.getElementById('floatingBar');
+      const heroEnd = document.getElementById('heroEndSentinel');
+      if (heroEnd) {
+        new IntersectionObserver((e) => {
+          const past = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+          floatingBar.classList.toggle('visible', past);
+        }).observe(heroEnd);
+      }
+    } else {
+      document.querySelectorAll('.build-reveal').forEach(el => el.classList.add('in-view'));
+    }
+
+    targetP = computeScrollProgress();
+    smoothP = targetP;
+    applyCinemaState(smoothP, 0);
+    ensureCinemaLoop();
+
+    // =====================================================================
+    // 3. MINI-LAB CONTROLS
+    // =====================================================================
+    function switchLab(id, btn) {
+      document.querySelectorAll('#lab .sim-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.lab-tab').forEach(b => b.classList.remove('active'));
+      const pane = document.getElementById('lab-' + id);
+      if (pane) pane.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    function runLagSim() {
+      const g = document.getElementById('sbLagGame').value;
+      const me = document.getElementById('sbLagMe').checked;
+      document.getElementById('sbLagLog').textContent =
+        'تم تفعيل TCP NoDelay و QoS DSCP 46 لـ ' + g + ' وتفريغ كاش DNS/ARP' + (me ? ' مع حماية مسار الشرق الأوسط (22ms)!' : '!');
+      document.getElementById('sbLagBadge').textContent = 'شغال • 22ms';
+      document.getElementById('sbLagBadge').style.color = '#38D292';
+      showToast('تمت معاينة MK442 لتخفيف اللاق بنجاح');
+    }
+
+    function resetLagSim() {
+      document.getElementById('sbLagLog').textContent = 'تمت استعادة إعدادات الشبكة والـ DNS وجدار الحماية للوضع الأصلي.';
+      document.getElementById('sbLagBadge').textContent = 'الوضع الأصلي';
+      document.getElementById('sbLagBadge').style.color = '#C6E0FF';
+    }
+
+    function setSbRbx(fps) {
+      document.getElementById('sbRbxVal').textContent = fps + ' FPS';
+      showToast('معاينة: FramerateCap = ' + fps + ' FPS');
+    }
+
+    let sbOvItems = [
+      { id: 'captures', label: '📁 ملفات المقاطع', on: true },
+      { id: 'lag', label: '🌐 MK442 لتخفيف اللاق', on: true },
+      { id: 'ram', label: '🧠 الرام الذكي (Ctrl+F1)', on: true },
+      { id: 'lock', label: '🔒 قفل الماوس (Alt+L)', on: true },
+      { id: 'vol', label: '🔊 مكسر صوت البرامج', on: true }
+    ];
+
+    function renderOvSim() {
+      const host = document.getElementById('sbOvList');
+      if (!host) return;
+      host.innerHTML = '';
+      sbOvItems.forEach((it, idx) => {
+        const row = document.createElement('div');
+        row.className = 'sim-reorder-row';
+        row.innerHTML =
+          '<label style="display:flex;align-items:center;gap:8px;cursor:pointer;">' +
+          '<input type="checkbox" ' + (it.on ? 'checked' : '') + ' onchange="toggleOvSim(' + idx + ')" style="accent-color:#8E74F2;" />' +
+          '<span style="color:' + (it.on ? '#F4F7FE' : '#707B98') + ';">' + it.label + '</span></label>' +
+          '<div style="display:flex;gap:5px;">' +
+          '<button class="sim-arrow-btn" onclick="playStudioSfx(\'switch\', true); moveOvSim(' + idx + ',-1)">▲</button>' +
+          '<button class="sim-arrow-btn" onclick="playStudioSfx(\'switch\', true); moveOvSim(' + idx + ',1)">▼</button></div>';
+        host.appendChild(row);
+      });
+    }
+
+    function toggleOvSim(idx) { playStudioSfx('switch', true); sbOvItems[idx].on = !sbOvItems[idx].on; renderOvSim(); }
+    function moveOvSim(idx, delta) {
+      const n = idx + delta;
+      if (n < 0 || n >= sbOvItems.length) return;
+      const tmp = sbOvItems[idx]; sbOvItems[idx] = sbOvItems[n]; sbOvItems[n] = tmp;
+      renderOvSim();
+    }
+    function resetOvSim() {
+      sbOvItems = [
+        { id: 'captures', label: '📁 ملفات المقاطع', on: true },
+        { id: 'lag', label: '🌐 MK442 لتخفيف اللاق', on: true },
+        { id: 'ram', label: '🧠 الرام الذكي (Ctrl+F1)', on: true },
+        { id: 'lock', label: '🔒 قفل الماوس (Alt+L)', on: true },
+        { id: 'vol', label: '🔊 مكسر صوت البرامج', on: true }
+      ];
+      renderOvSim();
+      showToast('تم إرجاع الترتيب الأصلي لـ Alt + Z');
+    }
+    renderOvSim();
+
+    // Navigation & Toast
+    function openView(name, scrollTop = true) {
+      const home = document.getElementById('view-home');
+      const guide = document.getElementById('view-guide');
+      const navHome = document.getElementById('navHome');
+      const navGuide = document.getElementById('navGuide');
+      const isGuide = name === 'guide';
+      home.classList.toggle('active', !isGuide);
+      guide.classList.toggle('active', isGuide);
+      navHome.classList.toggle('active', !isGuide);
+      navGuide.classList.toggle('active', isGuide);
+      if (isGuide) {
+        if (location.hash !== '#guide') history.replaceState(null, '', '#guide');
+      } else if (location.hash === '#guide') {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+      if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openDocTab(id, btn) {
+      document.querySelectorAll('.doc-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.doc-tab').forEach(b => b.classList.remove('active'));
+      const panel = document.getElementById('doc-' + id);
+      if (panel) panel.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyCode() {
+      playStudioSfx('confirm', true);
+      const code = 'MK442';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code)
+          .then(() => showToast('تم نسخ كود الشوب MK442 — يعطيك العافية 💜'))
+          .catch(() => fallbackCopy(code));
+      } else {
+        fallbackCopy(code);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast('تم نسخ كود الشوب MK442 — يعطيك العافية 💜');
+    }
+  </script>
+</body>
+</html>
